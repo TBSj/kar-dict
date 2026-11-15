@@ -1,0 +1,501 @@
+{
+ "skip": [
+  "l0375",
+  "l0958",
+  "l1463",
+  "l1675",
+  "l1701",
+  "l1702",
+  "g0128",
+  "a0002",
+  "a0060",
+  "a0129",
+  "l1351",
+  "d0024",
+  "d0865",
+  "d1726",
+  "l1779",
+  "a0813",
+  "a1228",
+  "a1242",
+  "a1314",
+  "a1661",
+  "a1783",
+  "l0378",
+  "l1830",
+  "l1831",
+  "l1832"
+ ],
+ "skip_why": {
+  "l0375": "боп: def1 has «частица усиления» (the label spelt out by the parser)",
+  "l0958": "мен: tags «бетл. алм.» = мест. личн.",
+  "l1463": "тын4: the interjection sense «межд. цыц!» is the entry тын1 (its source record corrected, extra M27211)",
+  "l1675": "чокъуракъ1: the label «лит.» stands in чокъуракъ2 as «lit.» (extra M30177)",
+  "l1701": "шагъырей1: «прил. и сущ.» = the Гузеев split into шагъырей1 (сыф.) and шагъырей2 (ат.)",
+  "l1702": "the same",
+  "g0128": "jёнетиу: «жёнет» is the ТСКБЯ base in «и. д. от жёнет», no glue",
+  "a0002": "the book prints «отвлеч. к джабышдырыгъа» (a misprint, no «р»); the corpus has the correct джабышдырыргъа — flagged source_typo_fixed (extra M6686)",
+  "a0129": "the book prints «дётгюрген» (a misprint for джётгюрген); the corpus has the correct word — flagged (extra M7941)",
+  "a0060": "the printed form equals the corpus form (a no-op)",
+  "l1351": "тагъыл: «поcл.» twice in misc1 — the lead's reword M24631",
+  "d0024": "jангк: «джанък(ы)» — the bracket is a bold optional ending of the headword, no declension mark (audit a)",
+  "d0865": "къызылбек: «къызылбек(ле)» — a bold optional plural ending, no declension mark (audit a)",
+  "d1726": "шимирт: «шимирт(и)» — a bold optional ending, no declension mark (audit a)",
+  "l1779": "энишлик: «къармай...» — a KB word with an ellipsis, no label (audit a)",
+  "a0813": "къошакъландыр: the example is «кесинги къошакъландырма!» (a negative imperative), not the reference word (audit a)",
+  "a1228": "сайлау1: «~гъа» = сайлаугъа, a tilde form, not the reference word (audit a)",
+  "a1242": "санау1: the same",
+  "a1314": "сыздырт1: the same (the tilde is the headword сыздыртыргъа)",
+  "a1661": "чанчылт2: the same",
+  "a1783": "эришиу2: the same",
+  "l0378": "борчха: «взаймы, в долг» — the Russian word взаймы, no label (audit a)",
+  "l1830": "ёнгкюч: the same",
+  "l1831": "ёнгкюч: the same",
+  "l1832": "ёнгкючге: the same"
+ },
+ "extra": [
+  {
+   "id": "M27211",
+   "cand": "l1463",
+   "kind": "lead",
+   "entry_id": "e_31805",
+   "word": "тын1",
+   "sids": [
+    27211
+   ],
+   "allowed": [
+    "тын1"
+   ],
+   "ops": [
+    {
+     "op": "src",
+     "word": "тын1",
+     "add_src1": [
+      27211
+     ],
+     "remove_src1": [
+      27212
+     ]
+    }
+   ],
+   "why": "the interjection «цыц!» is sense 1 of record 27211 «тын», not of 27212 «тынаргъа» (the verb тын2 cites that one)"
+  },
+  {
+   "id": "M30177",
+   "cand": "l1675",
+   "kind": "lead",
+   "entry_id": "e_35865",
+   "word": "чокъуракъ2",
+   "sids": [
+    30177
+   ],
+   "allowed": [
+    "чокъуракъ2"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "чокъуракъ2",
+     "field": "misc1",
+     "old": "lit.",
+     "new": "лит."
+    }
+   ],
+   "why": "the label «лит.» in Latin letters (qmos)"
+  },
+  {
+   "id": "M608",
+   "cand": "r0173",
+   "kind": "lead",
+   "entry_id": "e_02075",
+   "word": "айгъырландыр",
+   "sids": [
+    608
+   ],
+   "allowed": [
+    "айгъырландыр"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "айгъырландыр",
+     "field": "tags",
+     "old": "айъгырланыргъа",
+     "new": "айгъырланыргъа"
+    },
+    {
+     "op": "src",
+     "word": "айгъырландыр",
+     "add_flags": [
+      "source_typo_fixed"
+     ]
+    }
+   ],
+   "why": "the book prints «айгырланыргъа» (no «ъ»: a misprint, the article айгъырланыргъа stands on the same page); qmos «айъгырланыргъа»",
+   "scan_text": [
+    "айгъырланыргъа"
+   ]
+  },
+  {
+   "id": "M2668",
+   "cand": "r0283",
+   "kind": "lead",
+   "entry_id": "e_04650",
+   "word": "ачытмакълыкъ",
+   "sids": [
+    2668
+   ],
+   "allowed": [
+    "ачытмакълыкъ"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "ачытмакълыкъ",
+     "field": "tags",
+     "old": "ачтыргъа",
+     "new": "ачытыргъа"
+    },
+    {
+     "op": "src",
+     "word": "ачытмакълыкъ",
+     "add_flags": [
+      "source_typo_fixed"
+     ]
+    }
+   ],
+   "why": "the book prints «отвлеч. к ачтыргъа I, II» (a misprint for ачытыргъа I, II, cf. the line above «ачытдырыргъа I, II понуд. к ачытыргъа I, II»)",
+   "scan_text": [
+    "ачытыргъа"
+   ]
+  },
+  {
+   "id": "M14388",
+   "cand": "r0846",
+   "kind": "lead",
+   "entry_id": "e_18010",
+   "word": "къуудуруу",
+   "sids": [
+    14388
+   ],
+   "allowed": [
+    "къуудуруу"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "къуудуруу",
+     "field": "tags",
+     "old": "къууудурургъа",
+     "new": "къуудурургъа"
+    },
+    {
+     "op": "src",
+     "word": "къуудуруу",
+     "add_flags": [
+      "source_typo_fixed"
+     ]
+    }
+   ],
+   "why": "the book prints «и. д. к къуўудурургъа I, II» with a third «у» (a misprint; the article is къуудурургъа I, II)",
+   "scan_text": [
+    "къуудурургъа"
+   ]
+  },
+  {
+   "id": "M27281",
+   "cand": "r1465",
+   "kind": "lead",
+   "entry_id": "e_31809",
+   "word": "тынгыламакълыкъ",
+   "sids": [
+    27281
+   ],
+   "allowed": [
+    "тынгыламакълыкъ"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "тынгыламакълыкъ",
+     "field": "tags",
+     "old": "тынгларгъа",
+     "new": "тынгыларгъа"
+    },
+    {
+     "op": "src",
+     "word": "тынгыламакълыкъ",
+     "add_flags": [
+      "source_typo_fixed"
+     ]
+    }
+   ],
+   "why": "the book prints «отвлеч. к тыныларгъа» (a misprint for тынгыларгъа; the headword has «нъ»); qmos «тынгларгъа»",
+   "scan_text": [
+    "тынгыларгъа"
+   ]
+  },
+  {
+   "id": "M19686",
+   "cand": "g1041",
+   "kind": "lead",
+   "entry_id": "e_22178",
+   "word": "не1",
+   "sids": [
+    19686
+   ],
+   "allowed": [
+    "не1"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "не1",
+     "field": "misc1",
+     "old": "дажаз",
+     "new": "джаз"
+    }
+   ],
+   "why": "printed «джаз не да ариуду весной всё красиво»: qmos read «дж» as «да»",
+   "scan_text": [
+    "джаз"
+   ]
+  },
+  {
+   "id": "M6686",
+   "cand": "a0002",
+   "kind": "lead",
+   "entry_id": "e_09689",
+   "word": "jабышдырмакълыкъ",
+   "sids": [
+    6686
+   ],
+   "allowed": [
+    "jабышдырмакълыкъ"
+   ],
+   "ops": [
+    {
+     "op": "src",
+     "word": "jабышдырмакълыкъ",
+     "add_flags": [
+      "source_typo_fixed"
+     ]
+    }
+   ],
+   "why": "the book prints «отвлеч. к джабышдырыгъа» (no «р»: a misprint); the corpus keeps джабышдырыргъа"
+  },
+  {
+   "id": "M7941",
+   "cand": "a0129",
+   "kind": "lead",
+   "entry_id": "e_10659",
+   "word": "jётгюр",
+   "sids": [
+    7941
+   ],
+   "allowed": [
+    "jётгюр"
+   ],
+   "ops": [
+    {
+     "op": "src",
+     "word": "jётгюр",
+     "add_flags": [
+      "source_typo_fixed"
+     ]
+    }
+   ],
+   "why": "the book prints «дётгюрген бек къыйнайды» (a misprint for джётгюрген); the corpus keeps the word"
+  },
+  {
+   "id": "M24631",
+   "cand": "l1351",
+   "kind": "lead",
+   "entry_id": "e_28463",
+   "word": "тагъыл",
+   "sids": [
+    24497
+   ],
+   "allowed": [
+    "тагъыл"
+   ],
+   "ops": [
+    {
+     "op": "reword",
+     "word": "тагъыл",
+     "old": "поcл",
+     "new": "посл"
+    }
+   ],
+   "why": "the label «посл.» with a Latin «c», twice in misc1 (qmos)"
+  },
+  {
+   "id": "M97",
+   "cand": "l0277",
+   "kind": "lead",
+   "entry_id": "e_04473",
+   "word": "ахлысызлыкъ",
+   "sids": [
+    2545
+   ],
+   "allowed": [
+    "ахлысызлыкъ"
+   ],
+   "ops": [
+    {
+     "op": "src",
+     "word": "ахлысызлыкъ",
+     "add_flags": [
+      "source_typo_fixed"
+     ]
+    }
+   ],
+   "why": "the book prints «карач. отвлев. к ахлысыз» (a misprint of the label); the corpus keeps «отвлеч.» (audit a)"
+  },
+  {
+   "id": "M13713",
+   "cand": "l0790",
+   "kind": "lead",
+   "entry_id": "e_17199",
+   "word": "къолтукълашдырмакълыкъ",
+   "sids": [
+    13712
+   ],
+   "allowed": [
+    "къолтукълашдырмакълыкъ"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "къолтукълашдырмакълыкъ",
+     "field": "tags",
+     "old": "отвлеч., к",
+     "new": "отвлеч. к"
+    }
+   ],
+   "why": "the comma of qmos «отвелеч, к» went (printed «отвлеч. к»; audit a)"
+  },
+  {
+   "id": "M13876",
+   "cand": "l0812",
+   "kind": "lead",
+   "entry_id": "e_17391",
+   "word": "къош1",
+   "sids": [
+    13876
+   ],
+   "allowed": [
+    "къош1"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "къош1",
+     "field": "tags",
+     "old": "ат.; бот.",
+     "new": "ат."
+    },
+    {
+     "op": "replace",
+     "word": "къош1",
+     "field": "def1",
+     "old": "3) поросль",
+     "new": "3) бот. поросль"
+    }
+   ],
+   "why": "«бот.» is the label of къош III (sense 3 of the merged entry), not of the whole entry (audit a)"
+  },
+  {
+   "id": "M24831",
+   "cand": "l1380",
+   "kind": "lead",
+   "entry_id": "e_28945",
+   "word": "таныш2",
+   "sids": [
+    24831
+   ],
+   "allowed": [
+    "таныш2"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "таныш2",
+     "field": "def1",
+     "old": "знакомый, тж. сущ. известный",
+     "new": "знакомый тж. сущ., известный"
+    }
+   ],
+   "why": "printed «знакомый тж. сущ., известный»: the label belongs to «знакомый» (audit a)"
+  },
+  {
+   "id": "M19542",
+   "cand": "r1023",
+   "kind": "lead",
+   "entry_id": "e_21992",
+   "word": "накъышлан",
+   "sids": [
+    19542
+   ],
+   "allowed": [
+    "накъышлан"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "накъышлан",
+     "field": "tags",
+     "old": "накъышларгъа гъа",
+     "new": "накъышларгъа"
+    }
+   ],
+   "why": "the tail «гъа» of the hyphenated reference word (qmos «накъышлар гьа») after the word was restored (audit a)"
+  },
+  {
+   "id": "M20508",
+   "cand": "r1134",
+   "kind": "lead",
+   "entry_id": "e_23245",
+   "word": "осмакълат",
+   "sids": [
+    20508
+   ],
+   "allowed": [
+    "осмакълат"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "осмакълат",
+     "field": "tags",
+     "old": "осмакъларгъа гъа",
+     "new": "осмакъларгъа"
+    }
+   ],
+   "why": "the same for «осмакълар гьа» (audit a)"
+  },
+  {
+   "id": "M3257",
+   "cand": "",
+   "kind": "lead",
+   "entry_id": "e_05510",
+   "word": "баста",
+   "sids": [
+    3257
+   ],
+   "allowed": [
+    "баста"
+   ],
+   "ops": [
+    {
+     "op": "replace",
+     "word": "баста",
+     "field": "misc1",
+     "old": "посл..",
+     "new": "посл."
+    }
+   ],
+   "why": "qmos «посл..» (a doubled full stop of the label)"
+  }
+ ]
+}

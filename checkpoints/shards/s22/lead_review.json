@@ -1,0 +1,378 @@
+[
+{
+"cand": {
+"id": "r0173",
+"kind": "ref",
+"entry_id": "e_02075",
+"word": "айгъырландыр",
+"field": "tags",
+"old": "айъгырланыргъа",
+"new": "",
+"sid": 608,
+"page": 31,
+"why": "the word after «понуд. к» resolves to no entry",
+"label": "понуд. к"
+},
+"state": "confirmed but no fix derived",
+"printed": "айгырланыргъа"
+},
+{
+"cand": {
+"id": "r0283",
+"kind": "ref",
+"entry_id": "e_04650",
+"word": "ачытмакълыкъ",
+"field": "tags",
+"old": "ачтыргъа",
+"new": "",
+"sid": 2668,
+"page": 101,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "confirmed but no fix derived",
+"printed": "ачтыргъа I, II"
+},
+{
+"cand": {
+"id": "r0846",
+"kind": "ref",
+"entry_id": "e_18010",
+"word": "къуудуруу",
+"field": "tags",
+"old": "къууудурургъа",
+"new": "",
+"sid": 14388,
+"page": 431,
+"why": "the word after «и. д. к» resolves to no entry",
+"label": "и. д. к"
+},
+"state": "confirmed but no fix derived",
+"printed": "къууудурургъа I, II"
+},
+{
+"cand": {
+"id": "g1041",
+"kind": "glue",
+"entry_id": "e_22178",
+"word": "не1",
+"field": "misc1",
+"old": "дажаз",
+"new": "да жаз",
+"sid": 19686,
+"page": 482,
+"why": "two words glued",
+"counts": [
+1,
+17358,
+446,
+2
+]
+},
+"state": "confirmed but no fix derived",
+"printed": "джаз"
+},
+{
+"cand": {
+"id": "r1465",
+"kind": "ref",
+"entry_id": "e_31809",
+"word": "тынгыламакълыкъ",
+"field": "tags",
+"old": "тынгларгъа",
+"new": "",
+"sid": 27281,
+"page": 662,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "confirmed but no fix derived",
+"printed": "тыныларгъа"
+},
+{
+"cand": {
+"id": "r0085",
+"kind": "ref",
+"entry_id": "e_10324",
+"word": "jукъартылмакълыкъ",
+"field": "tags",
+"old": "д",
+"new": "",
+"sid": 8286,
+"page": 255,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "replace: «д» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r0444",
+"kind": "ref",
+"entry_id": "e_09042",
+"word": "гъыжылдатдырыу",
+"field": "tags",
+"old": "гъыжылдатды",
+"new": "",
+"sid": 5890,
+"page": 195,
+"why": "the word after «и. д. к» resolves to no entry",
+"label": "и. д. к"
+},
+"state": "replace: «гъыжылдатды» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r0477",
+"kind": "ref",
+"entry_id": "e_11123",
+"word": "дыгъырдаш",
+"field": "tags",
+"old": "дыгъыр",
+"new": "",
+"sid": 6571,
+"page": 212,
+"why": "the word after «взаимн.-возвр. к» resolves to no entry",
+"label": "взаимн.-возвр. к"
+},
+"state": "replace: «дыгъыр» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r0528",
+"kind": "ref",
+"entry_id": "e_12783",
+"word": "изобретателлик",
+"field": "def1",
+"old": "изобрета",
+"new": "",
+"sid": 9872,
+"page": 296,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "replace: «изобрета» stands 3 times in def1 (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r0552",
+"kind": "ref",
+"entry_id": "e_12993",
+"word": "илгендирмеклик",
+"field": "tags",
+"old": "илгенди",
+"new": "",
+"sid": 10007,
+"page": 299,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "replace: «илгенди» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r1022",
+"kind": "ref",
+"entry_id": "e_21988",
+"word": "накъырдачылыкъ",
+"field": "tags",
+"old": "накъыр",
+"new": "",
+"sid": 19539,
+"page": 479,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "replace: «накъыр» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r1077",
+"kind": "ref",
+"entry_id": "e_22529",
+"word": "огъурсузландырыу",
+"field": "tags",
+"old": "огъурсузланды",
+"new": "",
+"sid": 19974,
+"page": 489,
+"why": "the word after «и. д. к» resolves to no entry",
+"label": "и. д. к"
+},
+"state": "replace: «огъурсузланды» stands 2 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r1082",
+"kind": "ref",
+"entry_id": "e_22612",
+"word": "ойланыш",
+"field": "def1",
+"old": "ойланыр",
+"new": "",
+"sid": 20039,
+"page": 491,
+"why": "the word after «взаимн.-возвр. к» resolves to no entry",
+"label": "взаимн.-возвр. к"
+},
+"state": "replace: «ойланыр» stands 2 times in def1 (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r1221",
+"kind": "ref",
+"entry_id": "e_24881",
+"word": "сагъышланмакълыкъ",
+"field": "tags",
+"old": "сагъышланыр",
+"new": "",
+"sid": 21863,
+"page": 533,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "replace: «сагъышланыр» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r1301",
+"kind": "ref",
+"entry_id": "e_26695",
+"word": "сормакълыкъ",
+"field": "tags",
+"old": "с",
+"new": "",
+"sid": 23242,
+"page": 567,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "replace: «с» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r1321",
+"kind": "ref",
+"entry_id": "e_27637",
+"word": "сылхырланмакълыкъ",
+"field": "tags",
+"old": "сылхырла",
+"new": "",
+"sid": 23961,
+"page": 583,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "replace: «сылхырла» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r1331",
+"kind": "ref",
+"entry_id": "e_27987",
+"word": "сюйген",
+"field": "def1",
+"old": "с",
+"new": "",
+"sid": 24209,
+"page": 589,
+"why": "the word after «прич. от» resolves to no entry",
+"label": "прич. от"
+},
+"state": "replace: «с» stands 1 times in def1 (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "l1411",
+"kind": "labelfix",
+"entry_id": "e_29953",
+"word": "термилиш",
+"field": "tags",
+"old": "воэвр.",
+"new": "возвр.",
+"sid": 25594,
+"page": 624,
+"why": "a misread label (certain)"
+},
+"state": "replace: «воэвр.» stands 0 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r1613",
+"kind": "ref",
+"entry_id": "e_34903",
+"word": "хыршыланмакълыкъ",
+"field": "tags",
+"old": "хыршыланыр",
+"new": "",
+"sid": 29366,
+"page": 716,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "replace: «хыршыланыр» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "r1685",
+"kind": "ref",
+"entry_id": "e_36215",
+"word": "чыкъырдагмакълыкъ",
+"field": "tags",
+"old": "чыкъырдатыр",
+"new": "",
+"sid": 30424,
+"page": 743,
+"why": "the word after «отвлеч. к» resolves to no entry",
+"label": "отвлеч. к"
+},
+"state": "replace: «чыкъырдатыр» stands 1 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "l1736",
+"kind": "labelfix",
+"entry_id": "e_37027",
+"word": "шохайлаш",
+"field": "tags",
+"old": "воэвр.",
+"new": "возвр.",
+"sid": 30960,
+"page": 753,
+"why": "a misread label (certain)"
+},
+"state": "replace: «воэвр.» stands 0 times in tags (whole words: 0)",
+"printed": ""
+},
+{
+"cand": {
+"id": "l1747",
+"kind": "labelfix",
+"entry_id": "e_37385",
+"word": "ыйлыгъыш",
+"field": "tags",
+"old": "воэвр.",
+"new": "возвр.",
+"sid": 31218,
+"page": 758,
+"why": "a misread label (certain)"
+},
+"state": "replace: «воэвр.» stands 0 times in tags (whole words: 0)",
+"printed": ""
+}
+]
