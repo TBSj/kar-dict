@@ -330,23 +330,36 @@ def plan():
         out["variant_new"].append({"item": f, "word": W, "printed": printed or f, "target": Tw[0], "pages": v["pages"],
                                    "src5": v["txt_keys"]})
     ch = dec.get("chat_2026_11_14", {})            # the linguist's answers in chat, 2026-11-14
+    # s21 (the qmos repair, run before s20) renames and merges entries: an answer follows its entry
+    # (jегелишмеклик, a misprint of the book, is jегилишмеклик now)
+    moved = {}
+    f21 = CK / "qa" / "s21_apply.jsonl"
+    if f21.exists():
+        for row in load_jsonl(f21):
+            b, a_ = row.get("before") or {}, row.get("after") or {}
+            if row["action"] == "changed" and b.get("word") and a_.get("word") and b["word"] != a_["word"]:
+                moved[b["word"]] = a_["word"]
+            elif row["action"] == "deleted" and b.get("word") and row.get("merged_into"):
+                moved[b["word"]] = row["merged_into"]
     for r in a["sheet4"]:
+        if r["word"] not in byw and r["word"] in moved and moved[r["word"]] in byw:
+            r = dict(r, word=moved[r["word"]], was=r["word"])
         if r["word"] in ch.get("split_unflag", {}):    # cut by step 3; the linguist approved its text (бла3)
             hits = [x for x in ch["split_unflag"][r["word"]] if "needs_review" in (byw.get(x, {}).get("flags") or [])]
             if hits:
-                out["unflag"].append({"item": r["word"], "words": hits})
+                out["unflag"].append({"item": r.get("was", r["word"]), "words": hits})
             else:
-                out["skip"].append({"sheet": 4, "item": r["word"], "why": "no part of the split entry carries needs_review"})
+                out["skip"].append({"sheet": 4, "item": r.get("was", r["word"]), "why": "no part of the split entry carries needs_review"})
             continue
         same = [r["word"]] if r["word"] in byw else byfold.get(h.fold(r["word"]), [])
         hits = [x for x in same if "needs_review" in (byw[x].get("flags") or [])]
         if r["word"] not in byw and len(hits) > 1:      # renumbered since (бла3 -> бла1 / бла2): which one is unknown
-            out["skip"].append({"sheet": 4, "item": r["word"], "why": f"renumbered since; candidates {hits} — flag kept"})
+            out["skip"].append({"sheet": 4, "item": r.get("was", r["word"]), "why": f"renumbered since; candidates {hits} — flag kept"})
             continue
         if hits:
-            out["unflag"].append({"item": r["word"], "words": hits})
+            out["unflag"].append({"item": r.get("was", r["word"]), "words": hits})
         else:
-            out["skip"].append({"sheet": 4, "item": r["word"], "why": "no entry with this word carries needs_review now"})
+            out["skip"].append({"sheet": 4, "item": r.get("was", r["word"]), "why": "no entry with this word carries needs_review now"})
     out["linguist_new"], out["linguist_gloss"] = [], []
     for w, d in ch.get("new_words", {}).items():   # words in no book of the corpus: the linguist's own
         W = head(w)

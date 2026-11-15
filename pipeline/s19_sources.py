@@ -662,15 +662,30 @@ class SourceRefs:
         if f17.exists():
             for r in load_jsonl(f17):
                 self.kbrs[r["sid"]] = r["page"]
+        f21 = CK / "shards" / "s21" / "lost.json"          # text qmos lost, read from the scan (s21): 121001 …
+        if f21.exists():
+            for r in json.load(open(f21, encoding="utf-8")):
+                self.kbrs[int(r["sid"])] = r["page"]
+        # an article the qmos repair split off its record that is printed on another page than the record's start
+        # (s21: read on the scan) -> {(sid, КБРС headword): page}
+        self.kbrs_fix = {}
+        f21p = CK / "shards" / "s21" / "kbrs_page_fix.json"
+        if f21p.exists():
+            for r in json.load(open(f21p, encoding="utf-8")):
+                self.kbrs_fix[(int(r["sid"]), kfold(r["word1_orig"]))] = r["page"]
 
-    def kbrs_pages(self, sid):
+    def kbrs_pages(self, sid, word1=""):
+        fx = self.kbrs_fix.get((sid, kfold(word1 or "")))
+        if fx:
+            return [fx]
         p = self.kbrs[sid]
         return list(range(p, self.kbrs_end.get(sid, p) + 1))
 
     def of(self, e):
         out = []
         if e.get("dict_id") in ("1", "both"):
-            pages = [p for s in e.get("src1") or [] if int(s) in self.kbrs for p in self.kbrs_pages(int(s))]
+            pages = [p for s in e.get("src1") or [] if int(s) in self.kbrs
+                     for p in self.kbrs_pages(int(s), e.get("word1_orig") or "")]
             out.append("КБРС-1989" + (f" с. {page_runs(pages)}" if pages else ""))
         if e.get("dict_id") in ("2", "both"):
             vols = defaultdict(list)

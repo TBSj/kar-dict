@@ -1,0 +1,26 @@
+{
+ "c0075": {
+  "verdict": "confirm",
+  "printed_head": "джаулашдырыу",
+  "printed_ref": "джаулашдырыргъа",
+  "why": "the skeptic is right (checked on the scan, p. 236 L, 2026-11-15): record 7548 is «джаўлашдырыў и. д. к джаўлашдырыргъа»; the reader matched «джаўлатдырыў» (record 7539). The key is right, the reference is misread"
+ },
+ "c0318": {
+  "verdict": "refute",
+  "why": "the skeptic is right: record 18741 «мен» + «-менлик …» is the article мен-менлик with the key cut at the hyphen, already restored by step 1 (s10, hyphen_restored); no glued article"
+ },
+ "c0320": {
+  "verdict": "refute",
+  "why": "the skeptic is right: record 19276 «муш» + «-мушлукъ …» is the article муш-мушлукъ, already restored by step 1 (s10); no glued article"
+ },
+ "f0027": {
+  "verdict": "confirm",
+  "printed_head": "ынъычхашмакълыкъ",
+  "printed_ref": "ынъычхашыу",
+  "why": "the item asks about «см. ынгычхатыу»; the reader put the word after «отвлеч. к» in printed_ref, his note reads «… отвлеч. к ынъычхашыргъа; см. ынъычхашыў» (and the audit A032 read the same): the см. word is printed ынъычхашыў"
+ },
+ "s19:тырпакъланыргъа": {
+  "verdict": "refute",
+  "why": "the s21 audit (c10 A115, checker and skeptic, p. 663 R at x12): the «п» is the glyph the scan gives «н» in the whole тырнакъ family — the main verb (printed «тырпакъларгъа», corpus тырнакъла) and the reference «отвлеч. к тырпакъларгъа» carry it too; the examples print «тырнакълагъанды», «тырнакълаб»; the article says «страд. к тырнакъларгъа»; qmos read тырнакъланыргъа — right. (The fix p27331 had come back from the s19 reading; this stops it.)"
+ }
+}

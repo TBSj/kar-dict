@@ -1,0 +1,9981 @@
+[
+{
+"kind": "garbled",
+"sid": 457,
+"key": "азарлатыргъа",
+"word": "азарлашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 27,
+"corpus": [
+"азарлаш"
+],
+"already": [
+"азарлаш"
+],
+"label": "взаимн.",
+"ref": "азарларгъа"
+},
+{
+"kind": "garbled",
+"sid": 1853,
+"key": "ариулатыргъа",
+"word": "ариулашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 73,
+"corpus": [
+"ариулаш"
+],
+"already": [
+"ариулаш"
+],
+"label": "взаимн.",
+"ref": "ариуларгъа"
+},
+{
+"kind": "garbled",
+"sid": 1877,
+"key": "аркъалатыргъа",
+"word": "аркъалашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 74,
+"corpus": [
+"аркъалаш"
+],
+"already": [
+"аркъалаш"
+],
+"label": "взаимн.",
+"ref": "аркъаларгъа"
+},
+{
+"kind": "garbled",
+"sid": 5667,
+"key": "гузабалатыргъа",
+"word": "гузабалашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 191,
+"corpus": [
+"гузабалаш"
+],
+"already": [
+"гузабалаш"
+],
+"label": "взаимн.",
+"ref": "гузабаларгъа"
+},
+{
+"kind": "garbled",
+"sid": 6510,
+"key": "дууулдатыргъа",
+"word": "дууулдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 210,
+"corpus": [
+"дууулдаш"
+],
+"already": [
+"дууулдаш"
+],
+"label": "взаимн.",
+"ref": "дууулдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 6533,
+"key": "дыбылдатыргъа",
+"word": "дыбылдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 211,
+"corpus": [
+"дыбылдаш"
+],
+"already": [
+"дыбылдаш"
+],
+"label": "взаимн-",
+"ref": "дыбылдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 6541,
+"key": "дыбырдатыргъа",
+"word": "дыбырдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 211,
+"corpus": [
+"дыбырдаш"
+],
+"already": [
+"дыбырдаш"
+],
+"label": "взаимн.",
+"ref": "дыбырдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 6551,
+"key": "дыбыртлатыргъа",
+"word": "дыбыртлашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 211,
+"corpus": [
+"дыбыртлаш"
+],
+"already": [
+"дыбыртлаш"
+],
+"label": "взаимн.",
+"ref": "дыбыртларгъа"
+},
+{
+"kind": "garbled",
+"sid": 6921,
+"key": "джаланлатыргъа",
+"word": "джаланлашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 220,
+"corpus": [
+"jаланлаш"
+],
+"already": [
+"jаланлаш"
+],
+"label": "взаимн.",
+"ref": "джаланларгъа"
+},
+{
+"kind": "garbled",
+"sid": 9109,
+"key": "ёлчелетирге",
+"word": "елчелеширге",
+"why": "reciprocal_t_for_sh",
+"page": 277,
+"corpus": [
+"ёлчелеш"
+],
+"already": [
+"ёлчелеш"
+],
+"label": "взаимн.",
+"ref": "елчелерге"
+},
+{
+"kind": "garbled",
+"sid": 9173,
+"key": "ёпкелетирге",
+"word": "епкелеширге",
+"why": "reciprocal_t_for_sh",
+"page": 279,
+"corpus": [
+"ёпкелеш"
+],
+"already": [
+"ёпкелеш"
+],
+"label": "взаимн.",
+"ref": "епкелерге"
+},
+{
+"kind": "garbled",
+"sid": 9695,
+"key": "зууулдатыргъа",
+"word": "зууулдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 291,
+"corpus": [
+"зууулдаш"
+],
+"already": [
+"зууулдаш"
+],
+"label": "взаимн.",
+"ref": "зууулдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 9719,
+"key": "зыгъырдатыргъа",
+"word": "зыгъырдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 291,
+"corpus": [
+"зыгъырдаш"
+],
+"already": [
+"зыгъырдаш"
+],
+"label": "взаимн.",
+"ref": "зыгъырдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 11155,
+"key": "кёзюулетирге",
+"word": "кезюулеширге",
+"why": "reciprocal_t_for_sh",
+"page": 338,
+"corpus": [
+"кёзюулеш"
+],
+"already": [
+"кёзюулеш"
+],
+"label": "взаимн.",
+"ref": "кезюулерге"
+},
+{
+"kind": "garbled",
+"sid": 12153,
+"key": "кюкюретирге",
+"word": "кюкюреширге",
+"why": "reciprocal_t_for_sh",
+"page": 362,
+"corpus": [
+"кюкюреш"
+],
+"already": [
+"кюкюреш"
+],
+"label": "взаимн.",
+"ref": "кюкюрерге"
+},
+{
+"kind": "garbled",
+"sid": 12729,
+"key": "къайытыргъа",
+"word": "къайышыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 380,
+"corpus": [
+"къайыш"
+],
+"already": [
+"къайыш"
+],
+"label": "взаимн.",
+"ref": "къаяргъа"
+},
+{
+"kind": "garbled",
+"sid": 13441,
+"key": "къаугъалатыргъа",
+"word": "къаугъалашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 403,
+"corpus": [
+"къаугъалаш"
+],
+"already": [
+"къаугъалаш"
+],
+"label": "взаимн.",
+"ref": "къаугъаларгъа"
+},
+{
+"kind": "garbled",
+"sid": 14177,
+"key": "къурулдатыргъа",
+"word": "къурулдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 426,
+"corpus": [
+"къурулдаш"
+],
+"already": [
+"къурулдаш"
+],
+"label": "взаимн.",
+"ref": "къурулдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 14219,
+"key": "къурутургъа",
+"word": "къурушургъа",
+"why": "reciprocal_t_for_sh",
+"page": 427,
+"corpus": [
+"къуруш3"
+],
+"already": [
+"къуруш3"
+],
+"label": "взаимн.",
+"ref": "къурургъа"
+},
+{
+"kind": "garbled",
+"sid": 14342,
+"key": "къууалатыргъа",
+"word": "къууалашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 430,
+"corpus": [
+"къууалаш"
+],
+"already": [
+"къууалаш"
+],
+"label": "взаимн.",
+"ref": "къууаларгъа"
+},
+{
+"kind": "garbled",
+"sid": 14378,
+"key": "къуугъунлатыргъа",
+"word": "къуугъунлашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 431,
+"corpus": [
+"къуугъунлаш"
+],
+"already": [
+"къуугъунлаш"
+],
+"label": "взаимн.",
+"ref": "къуугъунларгъа"
+},
+{
+"kind": "garbled",
+"sid": 14462,
+"key": "къучакълатыргъа",
+"word": "къучакълашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 433,
+"corpus": [
+"къучакълаш"
+],
+"already": [
+"къучакълаш"
+],
+"label": "взаимн.",
+"ref": "къучакъларгъа"
+},
+{
+"kind": "garbled",
+"sid": 14702,
+"key": "къыйпатыргъа",
+"word": "къыйпашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 440,
+"corpus": [
+"къыйпаш"
+],
+"already": [
+"къыйпаш"
+],
+"label": "взаимн.",
+"ref": "къыйпаргъа"
+},
+{
+"kind": "garbled",
+"sid": 18509,
+"key": "марлатыргъа",
+"word": "марлашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 461,
+"corpus": [
+"марлаш"
+],
+"already": [
+"марлаш"
+],
+"label": "взаимн.",
+"ref": "марларгъа"
+},
+{
+"kind": "garbled",
+"sid": 19288,
+"key": "мушулдатыргъа",
+"word": "мушулдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 474,
+"corpus": [
+"мушулдаш"
+],
+"already": [
+"мушулдаш"
+],
+"label": "взаимн.",
+"ref": "мушулдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 21418,
+"key": "пысылдатыргъа",
+"word": "пысылдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 522,
+"corpus": [
+"пысылдаш"
+],
+"already": [
+"пысылдаш"
+],
+"label": "взаимн.",
+"ref": "пысылдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 22115,
+"key": "сандыратыргъа",
+"word": "сандырашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 540,
+"corpus": [
+"сандыраш"
+],
+"already": [
+"сандыраш"
+],
+"label": "взаимн.",
+"ref": "сандыраргъа"
+},
+{
+"kind": "garbled",
+"sid": 22694,
+"key": "сериуюнлетирге",
+"word": "сериуюнлеширге",
+"why": "reciprocal_t_for_sh",
+"page": 554,
+"corpus": [
+"сериуюнлеш"
+],
+"already": [
+"сериуюнлеш"
+],
+"label": "взаимн.",
+"ref": "сериуюнлерге"
+},
+{
+"kind": "garbled",
+"sid": 22723,
+"key": "серметирге",
+"word": "сермеширге",
+"why": "reciprocal_t_for_sh",
+"page": 554,
+"corpus": [
+"сермеш1"
+],
+"already": [
+"сермеш1"
+],
+"label": "взаимн.",
+"ref": "сермерге"
+},
+{
+"kind": "garbled",
+"sid": 23225,
+"key": "сопалатыргъа",
+"word": "сопалашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 566,
+"corpus": [
+"сопалаш"
+],
+"already": [
+"сопалаш"
+],
+"label": "взаимн.",
+"ref": "сопаларгъа"
+},
+{
+"kind": "garbled",
+"sid": 23643,
+"key": "суусутургъа",
+"word": "суусушургъа",
+"why": "reciprocal_t_for_sh",
+"page": 576,
+"corpus": [
+"суусуш"
+],
+"already": [
+"суусуш"
+],
+"label": "взаимн.",
+"ref": "суусургъа"
+},
+{
+"kind": "garbled",
+"sid": 23655,
+"key": "сууукъсуратыргъа",
+"word": "сууукъсурашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 577,
+"corpus": [
+"сууукъсураш"
+],
+"already": [
+"сууукъсураш"
+],
+"label": "взаимн.",
+"ref": "сууукъсураргъа"
+},
+{
+"kind": "garbled",
+"sid": 23678,
+"key": "сууутдурургъа",
+"word": "сууушдурургъа",
+"why": "reciprocal_t_for_sh",
+"page": 577,
+"corpus": [
+"сууушдур"
+],
+"already": [
+"сууушдур"
+],
+"label": "взаимн.",
+"ref": "сууургъа"
+},
+{
+"kind": "garbled",
+"sid": 23681,
+"key": "сууутургъа",
+"word": "сууушургъа",
+"why": "reciprocal_t_for_sh",
+"page": 577,
+"corpus": [
+"суууш"
+],
+"already": [
+"суууш"
+],
+"label": "взаимн.",
+"ref": "сууургъа"
+},
+{
+"kind": "garbled",
+"sid": 23948,
+"key": "сылджыратыргъа",
+"word": "сылджырашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 583,
+"corpus": [
+"сылжыраш"
+],
+"already": [
+"сылжыраш"
+],
+"label": "взаимн.",
+"ref": "сылджыраргъа"
+},
+{
+"kind": "garbled",
+"sid": 24386,
+"key": "табалатыргъа",
+"word": "табалашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 593,
+"corpus": [
+"табалат",
+"табалаш"
+],
+"already": [
+"табалаш"
+],
+"label": "взаимн.",
+"ref": "табаларгъа"
+},
+{
+"kind": "garbled",
+"sid": 25649,
+"key": "терслетирге",
+"word": "терслеширге",
+"why": "reciprocal_t_for_sh",
+"page": 625,
+"corpus": [
+"терслеш"
+],
+"already": [
+"терслеш"
+],
+"label": "взаимн.",
+"ref": "терслерге"
+},
+{
+"kind": "garbled",
+"sid": 26560,
+"key": "топалатыргъа",
+"word": "топалашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 645,
+"corpus": [
+"топалаш"
+],
+"already": [
+"топалаш"
+],
+"label": "взаимн.",
+"ref": "топаларгъа"
+},
+{
+"kind": "garbled",
+"sid": 26592,
+"key": "топулдатыргъа",
+"word": "топулдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 646,
+"corpus": [
+"топулдаш"
+],
+"already": [
+"топулдаш"
+],
+"label": "взаимн.",
+"ref": "топулдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 27359,
+"key": "тырнатыргъа",
+"word": "тырнашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 663,
+"corpus": [
+"тырнаш"
+],
+"already": [
+"тырнаш"
+],
+"label": "взаимн.",
+"ref": "тырнаргъа"
+},
+{
+"kind": "garbled",
+"sid": 28207,
+"key": "учхалатыргъа",
+"word": "учхалашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 691,
+"corpus": [
+"учхалаш"
+],
+"already": [
+"учхалаш"
+],
+"label": "взаимн.",
+"ref": "учхаларгъа"
+},
+{
+"kind": "garbled",
+"sid": 28357,
+"key": "файдалатыргъа",
+"word": "файдалашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 694,
+"corpus": [
+"файдалаш"
+],
+"already": [
+"файдалаш"
+],
+"label": "взаимн.",
+"ref": "файдаларгъа"
+},
+{
+"kind": "garbled",
+"sid": 28989,
+"key": "хахайлатыргъа",
+"word": "хахайлашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 709,
+"corpus": [
+"хахайлаш"
+],
+"already": [
+"хахайлаш"
+],
+"label": "взаимн.",
+"ref": "хахайларгъа"
+},
+{
+"kind": "garbled",
+"sid": 29387,
+"key": "хырылдатыргъа",
+"word": "хырылдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 717,
+"corpus": [
+"хырылдаш"
+],
+"already": [
+"хырылдаш"
+],
+"label": "взаимн.",
+"ref": "хырылдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 29814,
+"key": "чарлатыргъа",
+"word": "чарлашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 727,
+"corpus": [
+"чарлаш"
+],
+"already": [
+"чарлаш"
+],
+"label": "взаимн.",
+"ref": "чарларгъа"
+},
+{
+"kind": "garbled",
+"sid": 30030,
+"key": "чёгелетирге",
+"word": "чегелеширге",
+"why": "reciprocal_t_for_sh",
+"page": 732,
+"corpus": [
+"чёгелеш"
+],
+"already": [
+"чёгелеш"
+],
+"label": "взаимн.",
+"ref": "чегелерге"
+},
+{
+"kind": "garbled",
+"sid": 30311,
+"key": "чупулдатыргъа",
+"word": "чупулдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 738,
+"corpus": [
+"чупулдаш"
+],
+"already": [
+"чупулдаш"
+],
+"label": "взаимн.",
+"ref": "чупулдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 30490,
+"key": "чыпылдатыргъа",
+"word": "чыпылдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 744,
+"corpus": [
+"чыпылдаш"
+],
+"already": [
+"чыпылдаш"
+],
+"label": "взаимн.",
+"ref": "чыпылдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 31093,
+"key": "шыбырдатыргъа",
+"word": "шыбырдашыргъа",
+"why": "reciprocal_t_for_sh",
+"page": 755,
+"corpus": [
+"шыбырдаш"
+],
+"already": [
+"шыбырдаш"
+],
+"label": "взаимн.",
+"ref": "шыбырдаргъа"
+},
+{
+"kind": "garbled",
+"sid": 31540,
+"key": "эзиретирге",
+"word": "эзиреширге",
+"why": "reciprocal_t_for_sh",
+"page": 764,
+"corpus": [
+"эзиреш"
+],
+"already": [
+"эзиреш"
+],
+"label": "взаимн.",
+"ref": "эзирерге"
+},
+{
+"kind": "garbled",
+"sid": 32406,
+"key": "юркютюрге",
+"word": "юркюшюрге",
+"why": "reciprocal_t_for_sh",
+"page": 785,
+"corpus": [
+"юркюш"
+],
+"already": [
+"юркюш"
+],
+"label": "взаимн.",
+"ref": "юркерге"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 493,
+"key": "азгъынлашдырыргъа",
+"word": "азгъынлатдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 28,
+"corpus": [
+"азгъынлашдыр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "азгъынлатыргъа",
+"ref_fixed": "азгъынлашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 495,
+"key": "азгъынлашмакълыкъ",
+"word": "азгъынлатмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 28,
+"corpus": [
+"азгъынлашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "азгъынлатыргъа",
+"ref_fixed": "азгъынлашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 749,
+"key": "айыблашмакълыкъ",
+"word": "айыблатмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 37,
+"corpus": [
+"айыблашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "айыблатыргъа",
+"ref_fixed": "айыблашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 1036,
+"key": "акъырынлатмакълыкъ",
+"word": "акъырынлатыргъа",
+"why": "derivation_stem_mismatch",
+"page": 46,
+"corpus": [
+"акъырынлашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "акъырынлашыргъа",
+"key_fixed": "акъырынлашмакълыкъ",
+"letters": "ш->т"
+},
+{
+"kind": "ref_typo",
+"sid": 1038,
+"key": "акъырынлатыу",
+"word": "акъырынлатыргъа",
+"why": "derivation_stem_mismatch",
+"page": 46,
+"corpus": [
+"акъырынлашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "акъырынлашыргъа",
+"key_fixed": "акъырынлашыу",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 1203,
+"key": "алджашдырыргъа",
+"word": "алджатдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 51,
+"corpus": [
+"алжашдыр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "алджатыргъа",
+"ref_fixed": "алджашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 1464,
+"key": "амансыныу",
+"word": "амансыныргъа",
+"why": "derivation_stem_mismatch",
+"page": 62,
+"corpus": [
+"амансыныу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "аманмыныргъа",
+"key_fixed": "аманмыныу",
+"letters": "м->с"
+},
+{
+"kind": "ref_typo",
+"sid": 1779,
+"key": "аралашдырмакълыкъ",
+"word": "аралашдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 71,
+"corpus": [
+"аралашдырмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "аралатдырыргъа",
+"key_fixed": "аралатдырмакълыкъ",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 1782,
+"key": "аралашдырыу",
+"word": "аралашдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 71,
+"corpus": [
+"аралашдырыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "аралатдырыргъа",
+"key_fixed": "аралатдырыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 1786,
+"key": "аралашыу",
+"word": "аралатыу",
+"why": "derivation_stem_mismatch",
+"page": 71,
+"corpus": [
+"аралашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "аралатыргъа",
+"ref_fixed": "аралашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 1854,
+"key": "ариулашыу",
+"word": "ариулашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 73,
+"corpus": [
+"ариулашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "ариулатыргъа",
+"key_fixed": "ариулатыу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 1876,
+"key": "аркъалашмакълыкъ",
+"word": "аркъалашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 74,
+"corpus": [
+"аркъалашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "аркъалатыргъа",
+"key_fixed": "аркъалатмакълыкъ",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 2337,
+"key": "аталышыу",
+"word": "атылышыу",
+"why": "derivation_stem_mismatch",
+"page": 91,
+"corpus": [
+"атылышыу"
+],
+"already": [
+"атылышыу"
+],
+"label": "и. д.",
+"ref": "атылышыргъа",
+"ref_fixed": "аталышыргъа",
+"letters": "ы->а"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 2858,
+"key": "аякълашдырыргъа",
+"word": "аякълатдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 107,
+"corpus": [
+"аякълашдыр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "аякълатыргъа",
+"ref_fixed": "аякълашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 2860,
+"key": "аякълашмакълыкъ",
+"word": "аякълатмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 107,
+"corpus": [
+"аякълашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "аякълатыргъа",
+"ref_fixed": "аякълашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 2906,
+"key": "аяусузлатыу",
+"word": "аяусуэлатыу",
+"why": "derivation_stem_mismatch",
+"page": 108,
+"corpus": [
+"аяусузлатыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "аяусуэлатыргъа",
+"ref_fixed": "аяусузлатыргъа",
+"letters": "э->з"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 3050,
+"key": "байлатмакълыкъ",
+"word": "байлашмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 114,
+"corpus": [
+"байлашмакълыкъ"
+],
+"already": [
+"байлашмакълыкъ"
+],
+"label": "отвлеч.",
+"ref": "байлашыргъа",
+"ref_fixed": "байлатыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "ref_typo",
+"sid": 3508,
+"key": "бекленмеклик",
+"word": "бекленирге",
+"why": "derivation_stem_mismatch",
+"page": 131,
+"corpus": [
+"бекленмеклик"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "беклинирге",
+"key_fixed": "беклинмеклик",
+"letters": "и->е"
+},
+{
+"kind": "garbled",
+"sid": 4345,
+"key": "богъоулатыргъа",
+"word": "бугъоулатыргъа",
+"why": "derivation_stem_mismatch",
+"page": 165,
+"corpus": [
+"бугъоулат"
+],
+"already": [
+"бугъоулат"
+],
+"label": "понуд.",
+"ref": "бугъоуларгъа",
+"ref_fixed": "богъоуларгъа",
+"letters": "у->о"
+},
+{
+"kind": "ref_typo",
+"sid": 5668,
+"key": "гузабалашыу",
+"word": "гузабалашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 191,
+"corpus": [
+"гузабалашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "гузабалатыргъа",
+"key_fixed": "гузабалатыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 6080,
+"key": "дезинфекцииланнган",
+"word": "дезинфекцияланнган",
+"why": "derivation_stem_mismatch",
+"page": 200,
+"corpus": [
+"дезинфекцияланнган"
+],
+"already": [
+"дезинфекцияланнган"
+],
+"label": "прич.",
+"ref": "дезинфекцияланыргъа",
+"ref_fixed": "дезинфекцииланыргъа",
+"letters": "я->и"
+},
+{
+"kind": "ref_typo",
+"sid": 6495,
+"key": "дуруссунуу",
+"word": "дуруссунургъа",
+"why": "derivation_stem_mismatch",
+"page": 210,
+"corpus": [
+"дуруссунуу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "дуруслунургъа",
+"key_fixed": "дуруслунуу",
+"letters": "л->с"
+},
+{
+"kind": "ref_typo",
+"sid": 6511,
+"key": "дууулдашыу",
+"word": "дууулдашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 210,
+"corpus": [
+"дууулдашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "дууулдатыргъа",
+"key_fixed": "дууулдатыу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 6712,
+"key": "джагъалашдырмакълыкъ",
+"word": "джагъалашдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 215,
+"corpus": [
+"jагъалашдырмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "джагъалатдырыргъа",
+"key_fixed": "джагъалатдырмакълыкъ",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 6713,
+"key": "джагъалашдыртыргъа",
+"word": "джагъалашдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 215,
+"corpus": [
+"jагъалашдырт"
+],
+"already": [],
+"label": "понуд.",
+"ref": "джагъалатдырыргъа",
+"key_fixed": "джагъалатдыртыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 7056,
+"key": "джамлайтыргъа",
+"word": "джампайтыргъа",
+"why": "derivation_stem_mismatch",
+"page": 222,
+"corpus": [
+"jампайт"
+],
+"already": [
+"jампайт"
+],
+"label": "понуд.",
+"ref": "джампайыргъа",
+"ref_fixed": "джамлайыргъа",
+"letters": "п->л"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 7127,
+"key": "джанлатыу",
+"word": "джанлашыу",
+"why": "derivation_stem_mismatch",
+"page": 225,
+"corpus": [
+"jанлашыу1"
+],
+"already": [
+"jанлашыу1"
+],
+"label": "и. д.",
+"ref": "джанлашыргъа",
+"ref_fixed": "джанлатыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled",
+"sid": 7358,
+"key": "джардыргыу",
+"word": "джардыртыу",
+"why": "derivation_stem_mismatch",
+"page": 231,
+"corpus": [
+"jардыртыу"
+],
+"already": [
+"jардыртыу"
+],
+"label": "и. д.",
+"ref": "джардыртыргъа",
+"ref_fixed": "джардыргыргъа",
+"letters": "т->г"
+},
+{
+"kind": "garbled",
+"sid": 7548,
+"key": "джаулашдырыу",
+"word": "джаулатдырыу",
+"why": "derivation_stem_mismatch",
+"page": 236,
+"corpus": [
+"jаулашдырыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "джаулатдырыргъа",
+"ref_fixed": "джаулашдырыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 7551,
+"key": "джаулашыу",
+"word": "джаулатыу",
+"why": "derivation_stem_mismatch",
+"page": 236,
+"corpus": [
+"jаулашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "джаулатыргъа",
+"ref_fixed": "джаулашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 7635,
+"key": "джашыртыргьа",
+"word": "джашырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 239,
+"corpus": [
+"jашыртыргъа"
+],
+"already": [],
+"label": "понуд.",
+"ref": "джашмрыргъа",
+"key_fixed": "джашмртыргъа",
+"letters": "м->ы"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 7654,
+"key": "джаякълатмакълыкъ",
+"word": "джаякълашмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 239,
+"corpus": [
+"jаякълашмакълыкъ"
+],
+"already": [
+"jаякълашмакълыкъ"
+],
+"label": "отвлеч.",
+"ref": "джаякълашыргъа",
+"ref_fixed": "джаякълатыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 7656,
+"key": "джаякълатыу",
+"word": "джаякълашыу",
+"why": "derivation_stem_mismatch",
+"page": 239,
+"corpus": [
+"jаякълашыу"
+],
+"already": [
+"jаякълашыу"
+],
+"label": "и. д.",
+"ref": "джаякълашыргъа",
+"ref_fixed": "джаякълатыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 7685,
+"key": "джегелишмеклик",
+"word": "джегилишмеклик",
+"why": "derivation_stem_mismatch",
+"page": 240,
+"corpus": [
+"jегилишмеклик"
+],
+"already": [
+"jегилишмеклик"
+],
+"label": "отвлеч.",
+"ref": "джегилиширге",
+"ref_fixed": "джегелиширге",
+"letters": "и->е"
+},
+{
+"kind": "garbled",
+"sid": 7720,
+"key": "джелемлеу",
+"word": "джелимлеу",
+"why": "derivation_stem_mismatch",
+"page": 241,
+"corpus": [
+"jелимлеу"
+],
+"already": [
+"jелимлеу"
+],
+"label": "и. д.",
+"ref": "джелимлерге",
+"ref_fixed": "джелемлерге",
+"letters": "и->е"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 7905,
+"key": "джёбелетмеклик",
+"word": "джебелешмеклик",
+"why": "derivation_stem_mismatch",
+"page": 246,
+"corpus": [
+"jёбелешмеклик"
+],
+"already": [
+"jёбелешмеклик"
+],
+"label": "отвлеч.",
+"ref": "джебелеширге",
+"ref_fixed": "джебелетирге",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 7923,
+"key": "джёнгерснниу",
+"word": "дженгерсиниу",
+"why": "derivation_stem_mismatch",
+"page": 246,
+"corpus": [
+"jёнгерсиниу"
+],
+"already": [
+"jёнгерсиниу"
+],
+"label": "и. д.",
+"ref": "дженгерсинирге",
+"ref_fixed": "дженгерсннирге",
+"letters": "и->н"
+},
+{
+"kind": "garbled",
+"sid": 7971,
+"key": "джибитдкриу",
+"word": "джибитдириу",
+"why": "derivation_stem_mismatch",
+"page": 247,
+"corpus": [
+"jибитдириу"
+],
+"already": [
+"jибитдириу"
+],
+"label": "и. д.",
+"ref": "джибитдирирге",
+"ref_fixed": "джибитдкрирге",
+"letters": "и->к"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 8095,
+"key": "джокълашмакълыкъ",
+"word": "джокълатмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 250,
+"corpus": [
+"jокълашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "джокълатыргъа",
+"ref_fixed": "джокълашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 8128,
+"key": "джомакълатдырыргъа",
+"word": "джомакъландырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 252,
+"corpus": [
+"jомакълатдыр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "джомакъланыргъа",
+"ref_fixed": "джомакълатыргъа",
+"letters": "н->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 8182,
+"key": "джоралашыу",
+"word": "джоралатыу",
+"why": "derivation_stem_mismatch",
+"page": 253,
+"corpus": [
+"jоралашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "джоралатыргъа",
+"ref_fixed": "джоралашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 8295,
+"key": "джукъарашыу",
+"word": "джукъарышыу",
+"why": "derivation_stem_mismatch",
+"page": 256,
+"corpus": [
+"jукъарашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "джукъарышыргъа",
+"ref_fixed": "джукъарашыргъа",
+"letters": "ы->а"
+},
+{
+"kind": "garbled",
+"sid": 8822,
+"key": "джырмылындырыу",
+"word": "джырмыландырыу",
+"why": "derivation_stem_mismatch",
+"page": 268,
+"corpus": [
+"jырмыландырыу"
+],
+"already": [
+"jырмыландырыу"
+],
+"label": "и. д.",
+"ref": "джырмыландырыргъа",
+"ref_fixed": "джырмылындырыргъа",
+"letters": "а->ы"
+},
+{
+"kind": "ref_typo",
+"sid": 9057,
+"key": "ёкюндюрюрге",
+"word": "екюнюрге",
+"why": "derivation_stem_mismatch",
+"page": 276,
+"corpus": [
+"ёкюндюр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "юкюнюрге",
+"key_fixed": "юкюндюрюрге",
+"letters": "ю->е"
+},
+{
+"kind": "ref_typo",
+"sid": 9064,
+"key": "ёкюнюшюрге",
+"word": "екюнюрге",
+"why": "derivation_stem_mismatch",
+"page": 276,
+"corpus": [
+"ёкюнюш1"
+],
+"already": [],
+"label": "взаимн.",
+"ref": "юкюнюрге",
+"key_fixed": "юкюнюшюрге",
+"letters": "ю->е"
+},
+{
+"kind": "garbled",
+"sid": 9147,
+"key": "ёнгелитиу",
+"word": "енгелетиу",
+"why": "derivation_stem_mismatch",
+"page": 278,
+"corpus": [
+"ёнгелетиу"
+],
+"already": [
+"ёнгелетиу"
+],
+"label": "и. д.",
+"ref": "енгелетирге",
+"ref_fixed": "енгелитирге",
+"letters": "е->и"
+},
+{
+"kind": "garbled",
+"sid": 9167,
+"key": "ёнкелеу",
+"word": "епкелеу",
+"why": "derivation_stem_mismatch",
+"page": 279,
+"corpus": [
+"ёпкелеу"
+],
+"already": [
+"ёпкелеу"
+],
+"label": "и. д.",
+"ref": "епкелерге",
+"ref_fixed": "енкелерге",
+"letters": "п->н"
+},
+{
+"kind": "ref_typo",
+"sid": 9171,
+"key": "ёпкелешдирирге",
+"word": "епкелеширге",
+"why": "derivation_stem_mismatch",
+"page": 279,
+"corpus": [
+"ёпкелешдир"
+],
+"already": [],
+"label": "понуд.",
+"ref": "епкелетирге",
+"key_fixed": "епкелетдирирге",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 9176,
+"key": "ёпкелешмеклик",
+"word": "епкелеширге",
+"why": "derivation_stem_mismatch",
+"page": 279,
+"corpus": [
+"ёпкелешмеклик"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "епкелетирге",
+"key_fixed": "епкелетмеклик",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 9202,
+"key": "ёлелешдириу",
+"word": "ерелешдириу",
+"why": "derivation_stem_mismatch",
+"page": 280,
+"corpus": [
+"ёрелешдириу"
+],
+"already": [
+"ёрелешдириу"
+],
+"label": "и. д.",
+"ref": "ерелешдирирге",
+"ref_fixed": "елелешдирирге",
+"letters": "р->л"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 9472,
+"key": "залимлеидириу",
+"word": "залимлендириу",
+"why": "derivation_stem_mismatch",
+"page": 285,
+"corpus": [
+"залимлендириу"
+],
+"already": [
+"залимлендириу"
+],
+"label": "и. д.",
+"ref": "залимлендирирге",
+"ref_fixed": "залимлеидирирге",
+"letters": "н->и"
+},
+{
+"kind": "ref_typo",
+"sid": 9720,
+"key": "зыгъырдашыу",
+"word": "зыгъырдашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 291,
+"corpus": [
+"зыгъырдашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "зыгъырдатыргъа",
+"key_fixed": "зыгъырдатыу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 9954,
+"key": "ийменсиниу",
+"word": "ийменсинирге",
+"why": "derivation_stem_mismatch",
+"page": 298,
+"corpus": [
+"ийменсиниу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "иймеисинирге",
+"key_fixed": "иймеисиниу",
+"letters": "и->н"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 9961,
+"key": "ийнакълатдырыу",
+"word": "ийнакълатдырыр",
+"why": "derivation_stem_mismatch",
+"page": 298,
+"corpus": [
+"ийнакълатдырыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "ийнакълатдырыр",
+"ref_fixed": "ийнакълатдырыу",
+"letters": "р->у"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 9969,
+"key": "ийнакълашыу",
+"word": "ийнакълатыу",
+"why": "derivation_stem_mismatch",
+"page": 298,
+"corpus": [
+"ийнакълашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "ийнакълатыргъа",
+"ref_fixed": "ийнакълашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 10133,
+"key": "индустриялау",
+"word": "индустриалау",
+"why": "derivation_stem_mismatch",
+"page": 302,
+"corpus": [
+"индустриялау"
+],
+"already": [],
+"label": "и. д.",
+"ref": "индустриаларгъа",
+"ref_fixed": "индустрияларгъа",
+"letters": "а->я"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 10418,
+"key": "иёгерлешиу",
+"word": "негерлешиу",
+"why": "derivation_stem_mismatch",
+"page": 311,
+"corpus": [
+"нёгерлешиу"
+],
+"already": [
+"нёгерлешиу"
+],
+"label": "и. д.",
+"ref": "негерлеширге",
+"ref_fixed": "иегерлеширге",
+"letters": "н->и"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 10754,
+"key": "келепенлекдирмеклик",
+"word": "келепенлендирмеклик",
+"why": "derivation_stem_mismatch",
+"page": 319,
+"corpus": [
+"келепенлендирмеклик"
+],
+"already": [
+"келепенлендирмеклик"
+],
+"label": "отвлеч.",
+"ref": "келепенлендирирге",
+"ref_fixed": "келепенлекдирирге",
+"letters": "н->к"
+},
+{
+"kind": "ref_typo",
+"sid": 11183,
+"key": "кёксюлдюмлюк",
+"word": "кексюлдюм",
+"why": "derivation_stem_mismatch",
+"page": 338,
+"corpus": [
+"кёксюлдюмлюк"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "кюксюлдюм",
+"key_fixed": "кюксюлдюмлюк",
+"letters": "ю->е"
+},
+{
+"kind": "ref_typo",
+"sid": 12154,
+"key": "кюкюрешиу",
+"word": "кюкюреширге",
+"why": "derivation_stem_mismatch",
+"page": 362,
+"corpus": [
+"кюкюрешиу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "кюкюретирге",
+"key_fixed": "кюкюретиу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 12155,
+"key": "кюкюрешмеклик",
+"word": "кюкюреширге",
+"why": "derivation_stem_mismatch",
+"page": 362,
+"corpus": [
+"кюкюрешмеклик"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "кюкюретирге",
+"key_fixed": "кюкюретмеклик",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 12252,
+"key": "кюрешдирмеклик",
+"word": "кюретдирмеклик",
+"why": "derivation_stem_mismatch",
+"page": 365,
+"corpus": [
+"кюрешдирмеклик"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "кюретдирирге",
+"ref_fixed": "кюрешдирирге",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 12253,
+"key": "кюрешдиртирге",
+"word": "кюретдиртирге",
+"why": "derivation_stem_mismatch",
+"page": 365,
+"corpus": [
+"кюрешдирт"
+],
+"already": [],
+"label": "понуд.",
+"ref": "кюретдирирге",
+"ref_fixed": "кюрешдирирге",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 12321,
+"key": "кючендирирге",
+"word": "кючейдирирге",
+"why": "derivation_stem_mismatch",
+"page": 367,
+"corpus": [
+"кючендир"
+],
+"already": [],
+"label": "понуд.",
+"ref": "кючейирге",
+"ref_fixed": "кюченирге",
+"letters": "й->н"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 12326,
+"key": "кючениширге",
+"word": "кючейиширге",
+"why": "derivation_stem_mismatch",
+"page": 367,
+"corpus": [
+"кючениш"
+],
+"already": [],
+"label": "взаимн.",
+"ref": "кючейирге",
+"ref_fixed": "кюченирге",
+"letters": "й->н"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 12328,
+"key": "кюченмеклик",
+"word": "кючеймеклик",
+"why": "derivation_stem_mismatch",
+"page": 367,
+"corpus": [
+"кюченмеклик"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "кючейирге",
+"ref_fixed": "кюченирге",
+"letters": "й->н"
+},
+{
+"kind": "garbled",
+"sid": 12432,
+"key": "къабыкдыртыу",
+"word": "къабындыртыу",
+"why": "derivation_stem_mismatch",
+"page": 370,
+"corpus": [
+"къабындыртыу"
+],
+"already": [
+"къабындыртыу"
+],
+"label": "и. д.",
+"ref": "къабындыртыргъа",
+"ref_fixed": "къабыкдыртыргъа",
+"letters": "н->к"
+},
+{
+"kind": "ref_typo",
+"sid": 12730,
+"key": "къайышыу",
+"word": "къайышыргъа",
+"why": "derivation_stem_mismatch",
+"page": 380,
+"corpus": [
+"къайышыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къайытыргъа",
+"key_fixed": "къайытыу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 12792,
+"key": "къаландырыргъа",
+"word": "къаланыргъа",
+"why": "derivation_stem_mismatch",
+"page": 381,
+"corpus": [
+"къаландыр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "къалакыргъа",
+"key_fixed": "къалакдырыргъа",
+"letters": "к->н"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 13146,
+"key": "къаратдырыргъа",
+"word": "къарашдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 393,
+"corpus": [
+"къарашдыр"
+],
+"already": [
+"къарашдыр"
+],
+"label": "понуд.",
+"ref": "къарашыргъа",
+"ref_fixed": "къаратыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 13147,
+"key": "къаратмакълыкъ",
+"word": "къарашмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 393,
+"corpus": [
+"къарашмакълыкъ"
+],
+"already": [
+"къарашмакълыкъ"
+],
+"label": "отвлеч.",
+"ref": "къарашыргъа",
+"ref_fixed": "къаратыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 13294,
+"key": "къарыулашыу",
+"word": "къарыулатыу",
+"why": "derivation_stem_mismatch",
+"page": 398,
+"corpus": [
+"къарыулашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къарыулатыргъа",
+"ref_fixed": "къарыулашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 13442,
+"key": "къаугъалашыу",
+"word": "къаугъалашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 403,
+"corpus": [
+"къаугъалашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къаугъалатыргъа",
+"key_fixed": "къаугъалатыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 13680,
+"key": "къолайлашыу",
+"word": "къолайлатыу",
+"why": "derivation_stem_mismatch",
+"page": 411,
+"corpus": [
+"къолайлашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къолайлатыргъа",
+"ref_fixed": "къолайлашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 13715,
+"key": "къолтукълашмакълыкъ",
+"word": "къолтукълатмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 412,
+"corpus": [
+"къолтукълашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "къолтукълатыргъа",
+"ref_fixed": "къолтукълашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 13717,
+"key": "къолтукълатыу",
+"word": "къолтукълашыу",
+"why": "derivation_stem_mismatch",
+"page": 412,
+"corpus": [
+"къолтукълашыу"
+],
+"already": [
+"къолтукълашыу"
+],
+"label": "и. д.",
+"ref": "къолтукълашыргъа",
+"ref_fixed": "къолтукълатыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled",
+"sid": 13848,
+"key": "къоруулашыу",
+"word": "къоруулатыу",
+"why": "derivation_stem_mismatch",
+"page": 416,
+"corpus": [
+"къоруулашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къоруулатыргъа",
+"ref_fixed": "къоруулашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 14103,
+"key": "къурашдырмакълыкъ",
+"word": "къуратдырмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 424,
+"corpus": [
+"къурашдырмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "къуратдырыргъа",
+"ref_fixed": "къурашдырыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 14107,
+"key": "къурашдырыу",
+"word": "къуратдырыу",
+"why": "derivation_stem_mismatch",
+"page": 424,
+"corpus": [
+"къурашдырыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къуратдырыргъа",
+"ref_fixed": "къурашдырыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 14109,
+"key": "къурашыу",
+"word": "къуратыу",
+"why": "derivation_stem_mismatch",
+"page": 424,
+"corpus": [
+"къурашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къуратыргъа",
+"ref_fixed": "къурашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 14178,
+"key": "къурулдашыу",
+"word": "къурулдашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 426,
+"corpus": [
+"къурулдашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къурулдатыргъа",
+"key_fixed": "къурулдатыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 14209,
+"key": "къурушдурмакълыкъ",
+"word": "къурутдурмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 427,
+"corpus": [
+"къурушдурмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "къурутдурургъа",
+"ref_fixed": "къурушдурургъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 14211,
+"key": "къурушдуртургъа",
+"word": "къурутдуртургъа",
+"why": "derivation_stem_mismatch",
+"page": 427,
+"corpus": [
+"къурушдурт"
+],
+"already": [],
+"label": "понуд.",
+"ref": "къурутдурургъа",
+"ref_fixed": "къурушдурургъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 14213,
+"key": "къурушдурулургъа",
+"word": "къурутдурулургъа",
+"why": "derivation_stem_mismatch",
+"page": 427,
+"corpus": [
+"къурушдурул"
+],
+"already": [],
+"label": "страд.",
+"ref": "къурутдурургъа",
+"ref_fixed": "къурушдурургъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 14343,
+"key": "къууалашыу",
+"word": "къууалашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 430,
+"corpus": [
+"къууалашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къууалатыргъа",
+"key_fixed": "къууалатыу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 14379,
+"key": "къуугъунлашыу",
+"word": "къуугъунлашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 431,
+"corpus": [
+"къуугъунлашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къуугъунлатыргъа",
+"key_fixed": "къуугъунлатыу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 14459,
+"key": "къучакълашдырыргъа",
+"word": "къучакълашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 433,
+"corpus": [
+"къучакълашдыр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "къучакълатыргъа",
+"key_fixed": "къучакълатдырыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 14463,
+"key": "къучакълашыу",
+"word": "къучакълашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 433,
+"corpus": [
+"къучакълашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къучакълатыргъа",
+"key_fixed": "къучакълатыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 14695,
+"key": "къыйнамакълыкъ",
+"word": "къыйпамакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 440,
+"corpus": [
+"къыйпамакълыкъ"
+],
+"already": [
+"къыйпамакълыкъ"
+],
+"label": "отвлеч.",
+"ref": "къыйпаргъа",
+"ref_fixed": "къыйнаргъа",
+"letters": "п->н"
+},
+{
+"kind": "garbled",
+"sid": 14703,
+"key": "къыйпашыу",
+"word": "къыйнашыу",
+"why": "derivation_stem_mismatch",
+"page": 440,
+"corpus": [
+"къыйпашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "къыйнашыргъа",
+"ref_fixed": "къыйпашыргъа",
+"letters": "н->п"
+},
+{
+"kind": "ref_typo",
+"sid": 18510,
+"key": "марлашыу",
+"word": "марлашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 461,
+"corpus": [
+"марлашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "марлатыргъа",
+"key_fixed": "марлатыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 19120,
+"key": "мугурлатыргъа",
+"word": "мугурланыргъа",
+"why": "derivation_stem_mismatch",
+"page": 471,
+"corpus": [
+"мугурлаш"
+],
+"already": [],
+"label": "взаимн.",
+"ref": "мугурланыргъа",
+"ref_fixed": "мугурлатыргъа",
+"letters": "н->т"
+},
+{
+"kind": "ref_typo",
+"sid": 19289,
+"key": "мушулдашыу",
+"word": "мушулдашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 474,
+"corpus": [
+"мушулдашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "мушулдатыргъа",
+"key_fixed": "мушулдатыу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 19542,
+"key": "накъышланыргъа",
+"word": "накъышлан",
+"why": "derivation_stem_mismatch",
+"page": 480,
+"corpus": [
+"накъышлан"
+],
+"already": [
+"накъышлан"
+],
+"label": "страд.",
+"ref": "накъышлар",
+"key_fixed": "накъышларыргъа",
+"letters": "р->н"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 20084,
+"key": "ойнатдырыргъа",
+"word": "ойнашдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 492,
+"corpus": [
+"ойнашдыр"
+],
+"already": [
+"ойнашдыр"
+],
+"label": "понуд.",
+"ref": "ойнашыргъа",
+"ref_fixed": "ойнатыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 20192,
+"key": "омакълашыргъа",
+"word": "омакъланыргъа",
+"why": "derivation_stem_mismatch",
+"page": 496,
+"corpus": [
+"омакълаш"
+],
+"already": [],
+"label": "взаимн.",
+"ref": "омакъланыргъа",
+"ref_fixed": "омакълашыргъа",
+"letters": "н->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 20508,
+"key": "осмакълатыргъа",
+"word": "осмакълат",
+"why": "derivation_stem_mismatch",
+"page": 504,
+"corpus": [
+"осмакълат"
+],
+"already": [
+"осмакълат"
+],
+"label": "понуд.",
+"ref": "осмакълар",
+"key_fixed": "осмакъларыргъа",
+"letters": "р->т"
+},
+{
+"kind": "ref_typo",
+"sid": 21986,
+"key": "салкъынланмакълыкъ",
+"word": "салкъынланыргъа",
+"why": "derivation_stem_mismatch",
+"page": 536,
+"corpus": [
+"салкъынланмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "саякъынланыргъа",
+"key_fixed": "саякъынланмакълыкъ",
+"letters": "я->л"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 22041,
+"key": "самаркъаулашыу",
+"word": "самаркъаулатыу",
+"why": "derivation_stem_mismatch",
+"page": 538,
+"corpus": [
+"самаркъаулашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "самаркъаулатыргъа",
+"ref_fixed": "самаркъаулашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 22116,
+"key": "сандырашыу",
+"word": "сандырашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 540,
+"corpus": [
+"сандырашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "сандыратыргъа",
+"key_fixed": "сандыратыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 22693,
+"key": "серкуюнлеу",
+"word": "сериуюнлеу",
+"why": "derivation_stem_mismatch",
+"page": 554,
+"corpus": [
+"сериуюнлеу"
+],
+"already": [
+"сериуюнлеу"
+],
+"label": "и. д.",
+"ref": "сериуюнлерге",
+"ref_fixed": "серкуюнлерге",
+"letters": "и->к"
+},
+{
+"kind": "ref_typo",
+"sid": 22695,
+"key": "сериуюнлешиу",
+"word": "сериуюнлеширге",
+"why": "derivation_stem_mismatch",
+"page": 554,
+"corpus": [
+"сериуюнлешиу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "сериуюнлетирге",
+"key_fixed": "сериуюнлетиу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 22696,
+"key": "сериуюнлешмеклик",
+"word": "сериуюнлеширге",
+"why": "derivation_stem_mismatch",
+"page": 554,
+"corpus": [
+"сериуюнлешмеклик"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "сериуюнлетирге",
+"key_fixed": "сериуюнлетмеклик",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 22719,
+"key": "сермешдириу",
+"word": "серметдириу",
+"why": "derivation_stem_mismatch",
+"page": 554,
+"corpus": [
+"сермешдириу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "серметдирирге",
+"ref_fixed": "сермешдирирге",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 22721,
+"key": "сермешдиртирге",
+"word": "серметдиртирге",
+"why": "derivation_stem_mismatch",
+"page": 554,
+"corpus": [
+"сермешдирт"
+],
+"already": [],
+"label": "понуд.",
+"ref": "серметдирирге",
+"ref_fixed": "сермешдирирге",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 22743,
+"key": "сескеииу",
+"word": "сескениу",
+"why": "derivation_stem_mismatch",
+"page": 555,
+"corpus": [
+"сескениу"
+],
+"already": [
+"сескениу"
+],
+"label": "и. д.",
+"ref": "сескенирге",
+"ref_fixed": "сескеиирге",
+"letters": "н->и"
+},
+{
+"kind": "garbled",
+"sid": 22909,
+"key": "силкииишиу",
+"word": "силкинишиу",
+"why": "derivation_stem_mismatch",
+"page": 559,
+"corpus": [
+"силкинишиу"
+],
+"already": [
+"силкинишиу"
+],
+"label": "и. д.",
+"ref": "силкиниширге",
+"ref_fixed": "силкиииширге",
+"letters": "н->и"
+},
+{
+"kind": "garbled",
+"sid": 23141,
+"key": "сойланашыу",
+"word": "сойланышыу",
+"why": "derivation_stem_mismatch",
+"page": 564,
+"corpus": [
+"сойланышыу"
+],
+"already": [
+"сойланышыу"
+],
+"label": "и. д.",
+"ref": "сойланышыргъа",
+"ref_fixed": "сойланашыргъа",
+"letters": "ы->а"
+},
+{
+"kind": "ref_typo",
+"sid": 23223,
+"key": "сопалашдырыргъа",
+"word": "сопалашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 566,
+"corpus": [
+"сопалашдыр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "сопалатыргъа",
+"key_fixed": "сопалатдырыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 23224,
+"key": "сопалатдырыу",
+"word": "сопалашдырыу",
+"why": "derivation_stem_mismatch",
+"page": 566,
+"corpus": [
+"сопалашдырыу"
+],
+"already": [
+"сопалашдырыу"
+],
+"label": "и. д.",
+"ref": "сопалашдырыргъа",
+"ref_fixed": "сопалатдырыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "ref_typo",
+"sid": 23682,
+"key": "сууушуу",
+"word": "сууушургъа",
+"why": "derivation_stem_mismatch",
+"page": 577,
+"corpus": [
+"сууушуу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "сууутургъа",
+"key_fixed": "сууутуу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 23949,
+"key": "сылджырашыу",
+"word": "сылджырашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 583,
+"corpus": [
+"сылджырашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "сылджыратыргъа",
+"key_fixed": "сылджыратыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 23978,
+"key": "самарлатыргъа",
+"word": "сымарлатыргъа",
+"why": "derivation_stem_mismatch",
+"page": 583,
+"corpus": [
+"сымарлат2"
+],
+"already": [
+"сымарлат2"
+],
+"label": "понуд.",
+"ref": "сымарларгъа",
+"ref_fixed": "самарларгъа",
+"letters": "ы->а"
+},
+{
+"kind": "ref_typo",
+"sid": 24387,
+"key": "табалашыу",
+"word": "табалашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 593,
+"corpus": [
+"табалашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "табалатыргъа",
+"key_fixed": "табалатыу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 24616,
+"key": "таламакълыкъ",
+"word": "таларгъа",
+"why": "derivation_stem_mismatch",
+"page": 598,
+"corpus": [
+"таламакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "галаргъа",
+"key_fixed": "галамакълыкъ",
+"letters": "г->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 24637,
+"key": "талашдырыргъа",
+"word": "талатдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 599,
+"corpus": [
+"талашдыр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "талатыргъа",
+"ref_fixed": "талашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 24641,
+"key": "талашыу",
+"word": "талатыу",
+"why": "derivation_stem_mismatch",
+"page": 599,
+"corpus": [
+"талашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "талатыргъа",
+"ref_fixed": "талашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 24712,
+"key": "тамамланыу",
+"word": "тамамланыргъа",
+"why": "derivation_stem_mismatch",
+"page": 601,
+"corpus": [
+"тамамланыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "таманланыргъа",
+"key_fixed": "таманланыу",
+"letters": "н->м"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 24719,
+"key": "тамамлашыу",
+"word": "тамамлатыу",
+"why": "derivation_stem_mismatch",
+"page": 601,
+"corpus": [
+"тамамлашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "тамамлатыргъа",
+"ref_fixed": "тамамлашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 24807,
+"key": "тансыкълатыргъа",
+"word": "тансыкъларгъа",
+"why": "derivation_stem_mismatch",
+"page": 603,
+"corpus": [
+"тансыкълат"
+],
+"already": [],
+"label": "понуд.",
+"ref": "тансмкъларгъа",
+"key_fixed": "тансмкълатыргъа",
+"letters": "м->ы"
+},
+{
+"kind": "garbled",
+"sid": 24887,
+"key": "тарашдырыргъа",
+"word": "таратдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 605,
+"corpus": [
+"тарашдыр"
+],
+"already": [],
+"label": "понуд.",
+"ref": "таратыргъа",
+"ref_fixed": "тарашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 25650,
+"key": "терслешиу",
+"word": "терслеширге",
+"why": "derivation_stem_mismatch",
+"page": 625,
+"corpus": [
+"терслешиу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "терслетирге",
+"key_fixed": "терслетиу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 25747,
+"key": "тёгереклешдирирге",
+"word": "тегереклетдирирге",
+"why": "derivation_stem_mismatch",
+"page": 627,
+"corpus": [
+"тёгереклешдир"
+],
+"already": [],
+"label": "понуд.",
+"ref": "тегереклетирге",
+"ref_fixed": "тегереклеширге",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 25951,
+"key": "тизгиилетиу",
+"word": "тизгинлетиу",
+"why": "derivation_stem_mismatch",
+"page": 632,
+"corpus": [
+"тизгинлетиу"
+],
+"already": [
+"тизгинлетиу"
+],
+"label": "и. д.",
+"ref": "тизгинлетирге",
+"ref_fixed": "тизгиилетирге",
+"letters": "н->и"
+},
+{
+"kind": "ref_typo",
+"sid": 26170,
+"key": "титилиу",
+"word": "титилирге",
+"why": "derivation_stem_mismatch",
+"page": 637,
+"corpus": [
+"титилиу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "тилилирге",
+"key_fixed": "тилилиу",
+"letters": "л->т"
+},
+{
+"kind": "ref_typo",
+"sid": 26277,
+"key": "тобчуламакълыкъ",
+"word": "тобчуларгъа",
+"why": "derivation_stem_mismatch",
+"page": 639,
+"corpus": [
+"тобчуламакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "трбчуларгъа",
+"key_fixed": "трбчуламакълыкъ",
+"letters": "р->о"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 26340,
+"key": "тозурашмакълыкъ",
+"word": "тозуратмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 641,
+"corpus": [
+"тозурашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "тозуратыргъа",
+"ref_fixed": "тозурашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 26561,
+"key": "топалашыу",
+"word": "топалашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 645,
+"corpus": [
+"топалашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "топалатыргъа",
+"key_fixed": "топалатыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 26663,
+"key": "тохташдырылыргъа",
+"word": "тохтатдырылыргъа",
+"why": "derivation_stem_mismatch",
+"page": 647,
+"corpus": [
+"тохташдырыл"
+],
+"already": [],
+"label": "страд.",
+"ref": "тохтатдырыргъа",
+"ref_fixed": "тохташдырыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 26910,
+"key": "туракълашыу",
+"word": "туракълатыу",
+"why": "derivation_stem_mismatch",
+"page": 652,
+"corpus": [
+"туракълашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "туракълатыргъа",
+"ref_fixed": "туракълашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 27021,
+"key": "тууайлашыу",
+"word": "тууайлатыу",
+"why": "derivation_stem_mismatch",
+"page": 656,
+"corpus": [
+"тууайлашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "тууайлатыргъа",
+"ref_fixed": "тууайлашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 27292,
+"key": "тынгылашмакълыкъ",
+"word": "тынгылатмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 662,
+"corpus": [
+"тынгылашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "тынгылатыргъа",
+"ref_fixed": "тынгылашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 27311,
+"key": "тыпырдашыу",
+"word": "тыпырдатыу",
+"why": "derivation_stem_mismatch",
+"page": 663,
+"corpus": [
+"тыпырдашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "тыпырдатыргъа",
+"ref_fixed": "тыпырдашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 27439,
+"key": "тюбешдирирге",
+"word": "тюбетдирирге",
+"why": "derivation_stem_mismatch",
+"page": 666,
+"corpus": [
+"тюбешдир"
+],
+"already": [],
+"label": "понуд.",
+"ref": "тюбетирге",
+"ref_fixed": "тюбеширге",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 27693,
+"key": "тютюндетдирирге",
+"word": "тютюнлетдирирге",
+"why": "derivation_stem_mismatch",
+"page": 675,
+"corpus": [
+"тютюнлетдир"
+],
+"already": [
+"тютюнлетдир"
+],
+"label": "понуд.",
+"ref": "тютюнлетирге",
+"ref_fixed": "тютюндетирге",
+"letters": "л->д"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 28185,
+"key": "учуидуртуу",
+"word": "учундуртуу",
+"why": "derivation_stem_mismatch",
+"page": 690,
+"corpus": [
+"учундуртуу"
+],
+"already": [
+"учундуртуу"
+],
+"label": "и. д.",
+"ref": "учундуртургъа",
+"ref_fixed": "учуидуртургъа",
+"letters": "н->и"
+},
+{
+"kind": "ref_typo",
+"sid": 28208,
+"key": "учхалашыу",
+"word": "учхалашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 691,
+"corpus": [
+"учхалашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "учхалатыргъа",
+"key_fixed": "учхалатыу",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 28248,
+"key": "ушашдырмакълыкъ",
+"word": "ушашдырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 692,
+"corpus": [
+"ушашдырмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "ушатдырыргъа",
+"key_fixed": "ушатдырмакълыкъ",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 28343,
+"key": "файдалаидырыргъа",
+"word": "файдаландырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 694,
+"corpus": [
+"файдаландыр"
+],
+"already": [
+"файдаландыр"
+],
+"label": "понуд.",
+"ref": "файдаланыргъа",
+"ref_fixed": "файдалаиыргъа",
+"letters": "н->и"
+},
+{
+"kind": "ref_typo",
+"sid": 28344,
+"key": "файдаландырыу",
+"word": "файдаландырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 694,
+"corpus": [
+"файдаландырыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "файдалаидырыргъа",
+"key_fixed": "файдалаидырыу",
+"letters": "и->н"
+},
+{
+"kind": "garbled",
+"sid": 28721,
+"key": "хазарлатыргъа",
+"word": "хазырлатыргъа",
+"why": "derivation_stem_mismatch",
+"page": 700,
+"corpus": [
+"хазырлат"
+],
+"already": [
+"хазырлат"
+],
+"label": "понуд.",
+"ref": "хазырларгъа",
+"ref_fixed": "хазарларгъа",
+"letters": "ы->а"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 28725,
+"key": "хазырлашмакълыкъ",
+"word": "хазырлатмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 700,
+"corpus": [
+"хазырлашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "хазырлатыргъа",
+"ref_fixed": "хазырлашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 28740,
+"key": "хайдалатдырыу",
+"word": "хайдалашдырыу",
+"why": "derivation_stem_mismatch",
+"page": 700,
+"corpus": [
+"хайдалашдырыу"
+],
+"already": [
+"хайдалашдырыу"
+],
+"label": "и. д.",
+"ref": "хайдалашдырыргъа",
+"ref_fixed": "хайдалатдырыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 28764,
+"key": "хаиырландырмакълыкъ",
+"word": "хайырландырмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 701,
+"corpus": [
+"хайырландырмакълыкъ"
+],
+"already": [
+"хайырландырмакълыкъ"
+],
+"label": "отвлеч.",
+"ref": "хайырландырыргъа",
+"ref_fixed": "хаиырландырыргъа",
+"letters": "й->и"
+},
+{
+"kind": "garbled",
+"sid": 28767,
+"key": "хййырландырыргъа",
+"word": "хайырландырыргъа",
+"why": "derivation_stem_mismatch",
+"page": 701,
+"corpus": [
+"хайырландыр"
+],
+"already": [
+"хайырландыр"
+],
+"label": "понуд.",
+"ref": "хайырланыргъа",
+"ref_fixed": "хййырланыргъа",
+"letters": "а->й"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 28990,
+"key": "хахайлатыу",
+"word": "хахайлашыу",
+"why": "derivation_stem_mismatch",
+"page": 709,
+"corpus": [
+"хахайлашыу"
+],
+"already": [
+"хахайлашыу"
+],
+"label": "и. д.",
+"ref": "хахайлашыргъа",
+"ref_fixed": "хахайлатыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 29346,
+"key": "хартламакълыкъ",
+"word": "хыртламакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 716,
+"corpus": [
+"хыртламакълыкъ"
+],
+"already": [
+"хыртламакълыкъ"
+],
+"label": "отвлеч.",
+"ref": "хыртларгъа",
+"ref_fixed": "хартларгъа",
+"letters": "ы->а"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 29596,
+"key": "чайналмакълыкъ",
+"word": "чайпалмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 722,
+"corpus": [
+"чайпалмакълыкъ"
+],
+"already": [
+"чайпалмакълыкъ"
+],
+"label": "отвлеч.",
+"ref": "чайпалыргъа",
+"ref_fixed": "чайналыргъа",
+"letters": "п->н"
+},
+{
+"kind": "ref_typo",
+"sid": 30028,
+"key": "чёгелитиу",
+"word": "чегелитирге",
+"why": "derivation_stem_mismatch",
+"page": 732,
+"corpus": [
+"чёгелетиу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "чегелетирге",
+"key_fixed": "чегелетиу",
+"letters": "е->и"
+},
+{
+"kind": "garbled",
+"sid": 30126,
+"key": "чимдитиу",
+"word": "чимдишиу",
+"why": "derivation_stem_mismatch",
+"page": 734,
+"corpus": [
+"чимдишиу"
+],
+"already": [
+"чимдишиу"
+],
+"label": "и. д.",
+"ref": "чимдиширге",
+"ref_fixed": "чимдитирге",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 30286,
+"key": "чулгъатдырыу",
+"word": "чулгъашдырыу",
+"why": "derivation_stem_mismatch",
+"page": 738,
+"corpus": [
+"чулгъашдырыу"
+],
+"already": [
+"чулгъашдырыу"
+],
+"label": "и. д.",
+"ref": "чулгъашдырыргъа",
+"ref_fixed": "чулгъатдырыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 30289,
+"key": "чулгъатыу",
+"word": "чулгъашыу",
+"why": "derivation_stem_mismatch",
+"page": 738,
+"corpus": [
+"чулгъашыу"
+],
+"already": [
+"чулгъашыу"
+],
+"label": "и. д.",
+"ref": "чулгъашыргъа",
+"ref_fixed": "чулгъатыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "ref_typo",
+"sid": 30310,
+"key": "чупулдашмакълыкъ",
+"word": "чупулдашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 738,
+"corpus": [
+"чупулдашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "чупулдатыргъа",
+"key_fixed": "чупулдатмакълыкъ",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 30312,
+"key": "чупулдашыу",
+"word": "чупулдашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 738,
+"corpus": [
+"чупулдашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "чупулдатыргъа",
+"key_fixed": "чупулдатыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 30936,
+"key": "шоркъулдашмакълыкъ",
+"word": "шоркъулдатмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 752,
+"corpus": [
+"шоркъулдашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "шоркъулдатыргъа",
+"ref_fixed": "шоркъулдашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 31092,
+"key": "шыбырдашмакълыкъ",
+"word": "шыбырдашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 755,
+"corpus": [
+"шыбырдашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "шыбырдатыргъа",
+"key_fixed": "шыбырдатмакълыкъ",
+"letters": "т->ш"
+},
+{
+"kind": "ref_typo",
+"sid": 31094,
+"key": "шыбырдашыу",
+"word": "шыбырдашыргъа",
+"why": "derivation_stem_mismatch",
+"page": 755,
+"corpus": [
+"шыбырдашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "шыбырдатыргъа",
+"key_fixed": "шыбырдатыу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 31179,
+"key": "щаушалтыргъа",
+"word": "шаушалтыргъа",
+"why": "derivation_stem_mismatch",
+"page": 756,
+"corpus": [
+"щаушалт"
+],
+"already": [],
+"label": "понуд.",
+"ref": "шаушалыргъа",
+"ref_fixed": "щаушалыргъа",
+"letters": "ш->щ"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 31201,
+"key": "ызлатыргъа",
+"word": "ызланыргъа",
+"why": "derivation_stem_mismatch",
+"page": 757,
+"corpus": [
+"ызлаш"
+],
+"already": [],
+"label": "и. д.",
+"ref": "ызланыргъа",
+"ref_fixed": "ызлатыргъа",
+"letters": "н->т"
+},
+{
+"kind": "garbled",
+"sid": 31202,
+"key": "ызлашыу",
+"word": "ызлатыу",
+"why": "derivation_stem_mismatch",
+"page": 757,
+"corpus": [
+"ызлашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "ызлатыргъа",
+"ref_fixed": "ызлашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 31272,
+"key": "ынгырдашмакълыкъ",
+"word": "ынгырдатмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 758,
+"corpus": [
+"ынгырдашмакълыкъ"
+],
+"already": [],
+"label": "отвлеч.",
+"ref": "ынгырдатыргъа",
+"ref_fixed": "ынгырдашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 31274,
+"key": "ынгырдашыу",
+"word": "ынгырдатыу",
+"why": "derivation_stem_mismatch",
+"page": 758,
+"corpus": [
+"ынгырдашыу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "ынгырдатыргъа",
+"ref_fixed": "ынгырдашыргъа",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 31281,
+"key": "ыньычхау",
+"word": "ынгычхау",
+"why": "derivation_stem_mismatch",
+"page": 759,
+"corpus": [
+"ынгычхау"
+],
+"already": [
+"ынгычхау"
+],
+"label": "и. д.",
+"ref": "ынгычхаргъа",
+"ref_fixed": "ыньычхаргъа",
+"letters": "г->ь"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 31283,
+"key": "ынгычхатмакълыкъ",
+"word": "ынгычхашмакълыкъ",
+"why": "derivation_stem_mismatch",
+"page": 759,
+"corpus": [
+"ынгычхашмакълыкъ"
+],
+"already": [
+"ынгычхашмакълыкъ"
+],
+"label": "отвлеч.",
+"ref": "ынгычхашыргъа",
+"ref_fixed": "ынгычхатыргъа",
+"letters": "ш->т"
+},
+{
+"kind": "ref_typo",
+"sid": 31541,
+"key": "эзирешиу",
+"word": "эзиреширге",
+"why": "derivation_stem_mismatch",
+"page": 764,
+"corpus": [
+"эзирешиу"
+],
+"already": [],
+"label": "и. д.",
+"ref": "эзиретирге",
+"key_fixed": "эзиретиу",
+"letters": "т->ш"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 31897,
+"key": "эритдирирге",
+"word": "эришдирирге",
+"why": "derivation_stem_mismatch",
+"page": 771,
+"corpus": [
+"эришдир"
+],
+"already": [
+"эришдир"
+],
+"label": "понуд.",
+"ref": "эриширге",
+"ref_fixed": "эритирге",
+"letters": "ш->т"
+},
+{
+"kind": "garbled",
+"sid": 8547,
+"key": "джууулдашыу",
+"word": "зууулдашыу",
+"why": "tskbya_twin",
+"page": 262,
+"corpus": [
+"jууулдашыу"
+],
+"already": [],
+"entry": "jууулдашыу",
+"entry_tags": "и. д. к джуулдашыргъа",
+"twin": "зууулдашыу",
+"twin_tags": "и.д. от зууулдаш",
+"letters": "з->ж"
+},
+{
+"kind": "garbled",
+"sid": 1507,
+"key": "анай",
+"word": "акай",
+"why": "tskbya_twin",
+"page": 64,
+"corpus": [
+"анай"
+],
+"already": [],
+"entry": "анай",
+"entry_tags": "фольк. ласк.",
+"twin": "акай",
+"twin_tags": "ат. фольк.",
+"letters": "к->н"
+},
+{
+"kind": "garbled",
+"sid": 2916,
+"key": "бабай",
+"word": "балай",
+"why": "tskbya_twin",
+"page": 109,
+"corpus": [
+"бабай"
+],
+"already": [],
+"entry": "бабай",
+"entry_tags": "дет.",
+"twin": "балай",
+"twin_tags": "ат. эск.",
+"letters": "л->п"
+},
+{
+"kind": "garbled",
+"sid": 4001,
+"key": "бишген",
+"word": "бишгек",
+"why": "tskbya_twin",
+"page": 152,
+"corpus": [
+"бишген"
+],
+"already": [],
+"entry": "бишген",
+"entry_tags": "",
+"twin": "бишгек",
+"twin_tags": "сыф.",
+"letters": "к->н"
+},
+{
+"kind": "garbled",
+"sid": 4614,
+"key": "буштукълукъ",
+"word": "буттукълукъ",
+"why": "tskbya_twin",
+"page": 172,
+"corpus": [
+"буштукълукъ"
+],
+"already": [],
+"entry": "буштукълукъ",
+"entry_tags": "",
+"twin": "буттукълукъ",
+"twin_tags": "ат.",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 9496,
+"key": "зампик",
+"word": "jампик",
+"why": "tskbya_twin",
+"page": 287,
+"corpus": [
+"зампик"
+],
+"already": [],
+"entry": "зампик",
+"entry_tags": "карач. пренебр.",
+"twin": "jампик2",
+"twin_tags": "хал. сёзл.",
+"letters": "ж->з"
+},
+{
+"kind": "garbled",
+"sid": 9628,
+"key": "зинк",
+"word": "jинк",
+"why": "tskbya_twin",
+"page": 290,
+"corpus": [
+"зинк"
+],
+"already": [],
+"entry": "зинк",
+"entry_tags": "",
+"twin": "jинк",
+"twin_tags": "ат.",
+"letters": "ж->з"
+},
+{
+"kind": "garbled",
+"sid": 10648,
+"key": "каток",
+"word": "хаток",
+"why": "tskbya_twin",
+"page": 316,
+"corpus": [
+"каток"
+],
+"already": [],
+"entry": "каток",
+"entry_tags": "",
+"twin": "хаток",
+"twin_tags": "сыф. къарач.",
+"letters": "х->к"
+},
+{
+"kind": "garbled",
+"sid": 10790,
+"key": "келчи",
+"word": "кебчи",
+"why": "tskbya_twin",
+"page": 321,
+"corpus": [
+"келчи"
+],
+"already": [],
+"entry": "келчи",
+"entry_tags": "",
+"twin": "кебчи2",
+"twin_tags": "ат. разг.",
+"letters": "п->л"
+},
+{
+"kind": "garbled",
+"sid": 11734,
+"key": "комнат",
+"word": "комбат",
+"why": "tskbya_twin",
+"page": 354,
+"corpus": [
+"комнат"
+],
+"already": [],
+"entry": "комнат",
+"entry_tags": "",
+"twin": "комбат",
+"twin_tags": "ат.",
+"letters": "п->н"
+},
+{
+"kind": "garbled",
+"sid": 11988,
+"key": "кубик",
+"word": "кулик",
+"why": "tskbya_twin",
+"page": 359,
+"corpus": [
+"кубик"
+],
+"already": [],
+"entry": "кубик",
+"entry_tags": "",
+"twin": "кулик",
+"twin_tags": "ат.",
+"letters": "л->п"
+},
+{
+"kind": "garbled",
+"sid": 14192,
+"key": "къурун",
+"word": "къуруш",
+"why": "tskbya_twin",
+"page": 426,
+"corpus": [
+"къурун"
+],
+"already": [],
+"entry": "къурун",
+"entry_tags": "парн. к къарын-",
+"twin": "къуруш1",
+"twin_tags": "ат. эск. къ. къурулуш",
+"letters": "ш->н"
+},
+{
+"kind": "garbled",
+"sid": 12071,
+"key": "кыра",
+"word": "хыра",
+"why": "tskbya_twin",
+"page": 360,
+"corpus": [
+"кыра"
+],
+"already": [],
+"entry": "кыра",
+"entry_tags": "",
+"twin": "хыра",
+"twin_tags": "сыф.",
+"letters": "х->к"
+},
+{
+"kind": "garbled",
+"sid": 11221,
+"key": "кёлсюнюрге",
+"word": "кёпсюн",
+"why": "tskbya_twin",
+"page": 340,
+"corpus": [
+"кёлсюн"
+],
+"already": [],
+"entry": "кёлсюн",
+"entry_tags": "карач.",
+"twin": "кёпсюн",
+"twin_tags": "эт.",
+"letters": "п->л"
+},
+{
+"kind": "garbled",
+"sid": 19403,
+"key": "мырышхы",
+"word": "мырышкы",
+"why": "tskbya_twin",
+"page": 477,
+"corpus": [
+"мырышхы"
+],
+"already": [],
+"entry": "мырышхы",
+"entry_tags": "",
+"twin": "мырышкы2",
+"twin_tags": "хал. сёзл. къарач.",
+"letters": "к->х"
+},
+{
+"kind": "garbled",
+"sid": 19407,
+"key": "мыстыларгъа",
+"word": "кыстыла",
+"why": "tskbya_twin",
+"page": 477,
+"corpus": [
+"мыстыла1"
+],
+"already": [],
+"entry": "мыстыла1",
+"entry_tags": "",
+"twin": "кыстыла",
+"twin_tags": "эт. сёл. тил.",
+"letters": "к->м"
+},
+{
+"kind": "garbled",
+"sid": 19568,
+"key": "налтек",
+"word": "налтех",
+"why": "tskbya_twin",
+"page": 480,
+"corpus": [
+"налтек"
+],
+"already": [],
+"entry": "налтек",
+"entry_tags": "балк.",
+"twin": "налтех",
+"twin_tags": "ат.",
+"letters": "х->к"
+},
+{
+"kind": "garbled",
+"sid": 19716,
+"key": "нели",
+"word": "иели",
+"why": "tskbya_twin",
+"page": 483,
+"corpus": [
+"нели"
+],
+"already": [],
+"entry": "нели",
+"entry_tags": "",
+"twin": "иели",
+"twin_tags": "сыф.",
+"letters": "и->н"
+},
+{
+"kind": "garbled",
+"sid": 24853,
+"key": "тапкыр",
+"word": "тапхыр",
+"why": "tskbya_twin",
+"page": 604,
+"corpus": [
+"тапкыр"
+],
+"already": [],
+"entry": "тапкыр",
+"entry_tags": "балк.",
+"twin": "тапхыр1",
+"twin_tags": "ат.",
+"letters": "х->к"
+},
+{
+"kind": "garbled",
+"sid": 26226,
+"key": "тишликлик",
+"word": "шишликлик",
+"why": "tskbya_twin",
+"page": 638,
+"corpus": [
+"тишликлик"
+],
+"already": [],
+"entry": "тишликлик",
+"entry_tags": "",
+"twin": "шишликлик",
+"twin_tags": "ат.",
+"letters": "ш->т"
+},
+{
+"kind": "garbled",
+"sid": 26314,
+"key": "тогъунургъа",
+"word": "тогъуш",
+"why": "tskbya_twin",
+"page": 640,
+"corpus": [
+"тогъун"
+],
+"already": [],
+"entry": "тогъун",
+"entry_tags": "",
+"twin": "тогъуш",
+"twin_tags": "эт. взаимн.-совм. от тогъу",
+"letters": "ш->н"
+},
+{
+"kind": "garbled",
+"sid": 26463,
+"key": "томлукъ",
+"word": "томпукъ",
+"why": "tskbya_twin",
+"page": 644,
+"corpus": [
+"томлукъ"
+],
+"already": [],
+"entry": "томлукъ",
+"entry_tags": "",
+"twin": "томпукъ",
+"twin_tags": "ат.",
+"letters": "п->л"
+},
+{
+"kind": "garbled",
+"sid": 26851,
+"key": "тумалакъ",
+"word": "шумалакъ",
+"why": "tskbya_twin",
+"page": 651,
+"corpus": [
+"тумалакъ"
+],
+"already": [],
+"entry": "тумалакъ",
+"entry_tags": "",
+"twin": "шумалакъ2",
+"twin_tags": "ат.",
+"letters": "ш->т"
+},
+{
+"kind": "garbled",
+"sid": 26852,
+"key": "тумаланыргъа",
+"word": "тумалаш",
+"why": "tskbya_twin",
+"page": 651,
+"corpus": [
+"тумалан1",
+"тумалан2"
+],
+"already": [],
+"entry": "тумалан2",
+"entry_tags": "эт. къарач.",
+"twin": "тумалаш",
+"twin_tags": "эт. взаимн.-совм. от тумала",
+"letters": "ш->н"
+},
+{
+"kind": "garbled",
+"sid": 28037,
+"key": "урунургъа",
+"word": "уруш",
+"why": "tskbya_twin",
+"page": 685,
+"corpus": [
+"урун1",
+"урун2"
+],
+"already": [],
+"entry": "урун2",
+"entry_tags": "эт.",
+"twin": "уруш2",
+"twin_tags": "эт.",
+"letters": "ш->н"
+},
+{
+"kind": "garbled",
+"sid": 28261,
+"key": "ушкол",
+"word": "ушхол",
+"why": "tskbya_twin",
+"page": 692,
+"corpus": [
+"ушкол"
+],
+"already": [],
+"entry": "ушкол",
+"entry_tags": "балк.",
+"twin": "ушхол",
+"twin_tags": "ат. диал.",
+"letters": "х->к"
+},
+{
+"kind": "garbled",
+"sid": 30389,
+"key": "чыгъыныргъа",
+"word": "чыгъыш",
+"why": "tskbya_twin",
+"page": 741,
+"corpus": [
+"чыгъын"
+],
+"already": [],
+"entry": "чыгъын",
+"entry_tags": "",
+"twin": "чыгъыш1",
+"twin_tags": "эт. взаимн.-совм. от чыкъ 2",
+"letters": "ш->н"
+},
+{
+"kind": "garbled",
+"sid": 30450,
+"key": "чынлы",
+"word": "чыплы",
+"why": "tskbya_twin",
+"page": 743,
+"corpus": [
+"чынлы"
+],
+"already": [],
+"entry": "чынлы",
+"entry_tags": "",
+"twin": "чыплы",
+"twin_tags": "сыф.",
+"letters": "п->н"
+},
+{
+"kind": "garbled",
+"sid": 31138,
+"key": "шындым",
+"word": "шындык",
+"why": "tskbya_twin",
+"page": 756,
+"corpus": [
+"шындым"
+],
+"already": [],
+"entry": "шындым",
+"entry_tags": "",
+"twin": "шындык2",
+"twin_tags": "сыф. къарач.",
+"letters": "к->м"
+},
+{
+"kind": "garbled",
+"sid": 31346,
+"key": "ысхындык",
+"word": "ыскындык",
+"why": "tskbya_twin",
+"page": 760,
+"corpus": [
+"ысхындык"
+],
+"already": [],
+"entry": "ысхындык",
+"entry_tags": "балк.",
+"twin": "ыскындык",
+"twin_tags": "ат.",
+"letters": "к->х"
+},
+{
+"kind": "garbled",
+"sid": 31819,
+"key": "энчилетирге",
+"word": "энчилеш",
+"why": "tskbya_twin",
+"page": 769,
+"corpus": [
+"энчилет"
+],
+"already": [],
+"entry": "энчилет",
+"entry_tags": "",
+"twin": "энчилеш",
+"twin_tags": "эт. взаимн. совм. от энчиле",
+"letters": "ш->т"
+},
+{
+"kind": "garbled",
+"sid": 32109,
+"key": "эталон",
+"word": "эшалон",
+"why": "tskbya_twin",
+"page": 777,
+"corpus": [
+"эталон",
+"этап"
+],
+"already": [],
+"entry": "эталон",
+"entry_tags": "",
+"twin": "эшалон",
+"twin_tags": "ат.",
+"letters": "ш->т"
+},
+{
+"kind": "garbled",
+"sid": 32170,
+"key": "эшекчи",
+"word": "этекчи",
+"why": "tskbya_twin",
+"page": 779,
+"corpus": [
+"эшекчи"
+],
+"already": [],
+"entry": "эшекчи",
+"entry_tags": "",
+"twin": "этекчи",
+"twin_tags": "ат. эск.",
+"letters": "т->ш"
+},
+{
+"kind": "garbled",
+"sid": 9319,
+"key": "ёчхеге",
+"word": "ёчкеге",
+"why": "tskbya_twin",
+"page": 282,
+"corpus": [
+"ёчхеге"
+],
+"already": [],
+"entry": "ёчхеге",
+"entry_tags": "балк.",
+"twin": "ёчкеге",
+"twin_tags": "сылт. сёзл.",
+"letters": "к->х"
+},
+{
+"kind": "glued",
+"sid": 461,
+"key": "азатлагъан",
+"word": "азатламакълыкъ",
+"why": "bold_head",
+"page": 27,
+"corpus": [
+"азатлагъан",
+"азатламакълыкъ"
+],
+"already": [
+"азатламакълыкъ"
+],
+"ctx": "освободитель $тж. ист. %@азатламакълыкъ #$отвлеч. к %@азатларгъа#"
+},
+{
+"kind": "glued",
+"sid": 467,
+"key": "азатлаучу",
+"word": "азатлыкъ",
+"why": "bold_head",
+"page": 27,
+"corpus": [
+"азатлаучу",
+"азатлыкъ"
+],
+"already": [
+"азатлыкъ"
+],
+"ctx": "освободитель $тж. ист. %@азатлыкъ #(-гъы) 1)$отвлеч. к %@азат; #2) свобода, воля, независимос"
+},
+{
+"kind": "glued",
+"sid": 601,
+"key": "айгъакълау",
+"word": "айгъакълаучу",
+"why": "bold_head",
+"page": 31,
+"corpus": [
+"айгъакълау",
+"айгъакълаучу"
+],
+"already": [
+"айгъакълаучу"
+],
+"ctx": "тков 2) разоблачение, обличение $кого-чего %@айгъакълаучу #1)$грам. %определение; ~ @сёзле #поясняющие слова 2) $редк"
+},
+{
+"kind": "glued",
+"sid": 606,
+"key": "айгъаксыу",
+"word": "айгъыр",
+"why": "after_reference",
+"page": 31,
+"corpus": [
+"айгъаксыу",
+"айгъыр"
+],
+"already": [
+"айгъыр"
+],
+"ctx": "$и. д.%$к %@айгъакъсыргъа айгьыр 1. #1)$карач. %злой, сердитый; ~ @адам #злой человек 2) неу"
+},
+{
+"kind": "glued",
+"sid": 619,
+"key": "айдаргъа",
+"word": "айдатыргъа",
+"why": "head_in_russian_text",
+"page": 31,
+"corpus": [
+"айда",
+"айдат"
+],
+"already": [
+"айдат"
+],
+"ctx": "гнать $кого; %@мал #~ гнать скот айдатыргъа $понуд. к %@айдаргъа#"
+},
+{
+"kind": "glued",
+"sid": 903,
+"key": "айырылышыу",
+"word": "айырыргъа",
+"why": "bold_head",
+"page": 39,
+"corpus": [
+"айыр1",
+"айыр3",
+"айырылышыу"
+],
+"already": [
+"айыр1",
+"айыр3"
+],
+"ctx": "к %@айырылышыргъа #1) расставание 2) развод @айырыргъа #1) разделять, разъединять, отделять, выделять, обособлять,"
+},
+{
+"kind": "glued",
+"sid": 2370,
+"key": "ауангыча",
+"word": "ауар",
+"why": "after_reference",
+"page": 92,
+"corpus": [
+"ауангыча",
+"ауар"
+],
+"already": [
+"ауар"
+],
+"ctx": "$см.%@ауанача ауар #$то же,что %@авар#"
+},
+{
+"kind": "glued",
+"sid": 2440,
+"key": "аурутургъа",
+"word": "аурутурча",
+"why": "bold_head",
+"page": 93,
+"corpus": [
+"аурут"
+],
+"already": [],
+"ctx": "аправленная хмелем, вызывает головную боль; @аурутурча #больно; @аурутурча урургъа #больно ударить; @аурутхан #а) "
+},
+{
+"kind": "glued",
+"sid": 2515,
+"key": "ауушунмагъан",
+"word": "ауушунмай",
+"why": "bold_head",
+"page": 96,
+"corpus": [
+"ауушунмагъан"
+],
+"already": [],
+"ctx": "бессменный; @ауушунмай #бессменно; @юч сагъатда ауушунабыз #мы сменяемся в три час"
+},
+{
+"kind": "glued",
+"sid": 2681,
+"key": "ачыуландырыргъа",
+"word": "ачыуландырырча",
+"why": "bold_head",
+"page": 101,
+"corpus": [
+"ачыуландыр"
+],
+"already": [],
+"ctx": "; @бек #~ взбесить, вывести из себя $кого; %@ачыуландырырча #возмутительно"
+},
+{
+"kind": "glued",
+"sid": 3839,
+"key": "билинирге",
+"word": "билинирча",
+"why": "bold_head",
+"page": 143,
+"corpus": [
+"билин"
+],
+"already": [],
+"ctx": "$страд. к %@билирге #быть заметным; @билинирча #чтоб было заметно; @къарны болгъаны билинеди #[её] беремен"
+},
+{
+"kind": "glued",
+"sid": 4230,
+"key": "бошамазгъа",
+"word": "бошамайма",
+"why": "bold_head",
+"page": 162,
+"corpus": [
+"бошамазгъа"
+],
+"already": [],
+"ctx": "быть занятым, не иметь времени; @бошамайма #я занят, мне некогда (недосуг) @барыргъа бошамайма #мне не"
+},
+{
+"kind": "glued",
+"sid": 4267,
+"key": "боюнсха",
+"word": "боюнсхала",
+"why": "bold_head",
+"page": 163,
+"corpus": [
+"боюнсха"
+],
+"already": [],
+"ctx": "рма); ~ @салыргъа #эксплуатировать $кого;; %@Боюнсхала #$название созвездия%"
+},
+{
+"kind": "glued",
+"sid": 4318,
+"key": "британлы",
+"word": "британчы",
+"why": "head_in_russian_text",
+"page": 164,
+"corpus": [
+"британлы"
+],
+"already": [],
+"ctx": "британчы $уст. %британец"
+},
+{
+"kind": "glued",
+"sid": 4477,
+"key": "булутланыу",
+"word": "булутлу",
+"why": "after_reference",
+"page": 168,
+"corpus": [
+"булутланыу",
+"булутлу"
+],
+"already": [
+"булутлу"
+],
+"ctx": "$и. д.%$к %@булутланыргъа булутлу #облачный, пасмурный; ~ @кюн #облачный день"
+},
+{
+"kind": "glued",
+"sid": 4976,
+"key": "военщина",
+"word": "вожатый",
+"why": "bold_head",
+"page": 179,
+"corpus": [
+"военщина",
+"вожатый"
+],
+"already": [
+"вожатый"
+],
+"ctx": "военщина $собир. презр. %@вожатый #вожатый $(пионерского отряда) %"
+},
+{
+"kind": "glued",
+"sid": 4985,
+"key": "вокализм",
+"word": "вокалист",
+"why": "bold_head",
+"page": 179,
+"corpus": [
+"вокализм",
+"вокалист"
+],
+"already": [
+"вокалист"
+],
+"ctx": "$лингв. %вокализм @вокалист #вокалист"
+},
+{
+"kind": "glued",
+"sid": 4997,
+"key": "волчанка",
+"word": "вольно",
+"why": "bold_head",
+"page": 179,
+"corpus": [
+"волчанка",
+"вольно"
+],
+"already": [
+"вольно"
+],
+"ctx": "$мед. %волчанка @вольно: #вольно! $(команда)%"
+},
+{
+"kind": "glued",
+"sid": 5739,
+"key": "гыбыдыш",
+"word": "гыбыр",
+"why": "after_reference",
+"page": 192,
+"corpus": [
+"гыбыдыш",
+"гыбыр"
+],
+"already": [
+"гыбыр"
+],
+"ctx": "$балк. то же, что %@гебдеш гыбыр #$карач. %1. необщительный, неуживчивый; ~ @хали #неуживчив"
+},
+{
+"kind": "glued",
+"sid": 6133,
+"key": "демобилизацияланыу",
+"word": "демобилизацияларгъа",
+"why": "bold_head",
+"page": 202,
+"corpus": [
+"демобилизацияла",
+"демобилизацияланыу",
+"демобилизациялау"
+],
+"already": [
+"демобилизацияла"
+],
+"ctx": "ыргъа; аскерден #$~ %демобилизация из армии @демобилизацияларгъа #демобилизовать $кого %@демобилизациялау #$и. д.к %@демобил"
+},
+{
+"kind": "glued",
+"sid": 6133,
+"key": "демобилизацияланыу",
+"word": "демобилизациялау",
+"why": "bold_head",
+"page": 202,
+"corpus": [
+"демобилизацияла",
+"демобилизацияланыу",
+"демобилизациялау"
+],
+"already": [
+"демобилизациялау"
+],
+"ctx": "@демобилизацияларгъа #демобилизовать $кого %@демобилизациялау #$и. д.к %@демобилизацияларгъа #демобилизация; @солдатланы "
+},
+{
+"kind": "glued",
+"sid": 6152,
+"key": "демонстрациялау",
+"word": "демонстрациячы",
+"why": "bold_head",
+"page": 202,
+"corpus": [
+"демонстрациялау",
+"демонстрациячы"
+],
+"already": [
+"демонстрациячы"
+],
+"ctx": ". %@кёргюзиу; сынамны #~ демонстрация опыта @демонстрациячы #демонстрант"
+},
+{
+"kind": "glued",
+"sid": 6228,
+"key": "диаметр",
+"word": "диапазон",
+"why": "bold_head",
+"page": 204,
+"corpus": [
+"диаметр",
+"диапазон"
+],
+"already": [
+"диапазон"
+],
+"ctx": "и #диаметр круга; @Джерни ~и #диаметр Земли @диапазон #диапазон; @билимни ~у #диапазон знаний"
+},
+{
+"kind": "glued",
+"sid": 6336,
+"key": "док",
+"word": "докер",
+"why": "bold_head",
+"page": 206,
+"corpus": [
+"док",
+"докер"
+],
+"already": [
+"докер"
+],
+"ctx": "й; @~да турургъа #стоять в доке $(о судне) %@докер #докер; @ингилиз ~ле #английские докеры"
+},
+{
+"kind": "glued",
+"sid": 6830,
+"key": "джайдырмакълыкъ",
+"word": "джайдыртмакълыкъ",
+"why": "after_reference",
+"page": 218,
+"corpus": [
+"jайдырмакълыкъ",
+"jайдыртмакълыкъ"
+],
+"already": [
+"jайдыртмакълыкъ"
+],
+"ctx": "$отвлеч. к %@джайдырыргъа:#$см. %@джайыу джайдыртмакълыкъ #$отвлеч. к %@джайдыртыргьа#"
+},
+{
+"kind": "glued",
+"sid": 6840,
+"key": "джайлау",
+"word": "джайлаучу",
+"why": "bold_head",
+"page": 218,
+"corpus": [
+"jайлау",
+"jайлаучу"
+],
+"already": [
+"jайлаучу"
+],
+"ctx": "дение лета $(обычно на пастбище со скотом) %@джайлаучу #$карач.: ~ %@джер #место летовки"
+},
+{
+"kind": "glued",
+"sid": 6841,
+"key": "джайлыкъ",
+"word": "джайлыкъда",
+"why": "bold_head",
+"page": 218,
+"corpus": [
+"jайлыкъ",
+"jайлыкъда",
+"jайма1",
+"jаймакълыкъ"
+],
+"already": [
+"jайлыкъда"
+],
+"ctx": "ы къолай болмады #в этом году лето неважное @джайлыкъда #летом, в летнее время; ~ @не сууукъ барды? #какой холод в "
+},
+{
+"kind": "glued",
+"sid": 6841,
+"key": "джайлыкъ",
+"word": "джайма",
+"why": "bold_head",
+"page": 218,
+"corpus": [
+"jайлыкъ",
+"jайлыкъда",
+"jайма1",
+"jаймакълыкъ"
+],
+"already": [
+"jайма1"
+],
+"ctx": " сууукъ барды? #какой холод в летнее время? @джайма #$мус. %джайма $(поминальная еда, раздаваемая бедным, сосед"
+},
+{
+"kind": "glued",
+"sid": 6841,
+"key": "джайлыкъ",
+"word": "джаймакълыкъ",
+"why": "bold_head",
+"page": 218,
+"corpus": [
+"jайлыкъ",
+"jайлыкъда",
+"jайма1",
+"jаймакълыкъ"
+],
+"already": [
+"jаймакълыкъ"
+],
+"ctx": "ваемая бедным, соседям обычно по пятницам) %@джаймакълыкъ #$отвлеч. к %@джаяргъа; #$см.% @джайыу#"
+},
+{
+"kind": "glued",
+"sid": 7167,
+"key": "джаны",
+"word": "джаным-тиним",
+"why": "bold_head",
+"page": 226,
+"corpus": [
+"jаны-тини"
+],
+"already": [],
+"ctx": " адам #человек, отдающий работе всего себя; @джаным-тиним #моё самое любимое"
+},
+{
+"kind": "glued",
+"sid": 7506,
+"key": "джатламалыкъ",
+"word": "джатлау",
+"why": "bold_head",
+"page": 235,
+"corpus": [
+"jатламалыкъ",
+"jатлау"
+],
+"already": [
+"jатлау"
+],
+"ctx": "$отвлеч. к %@джатлама #пологость; покатость @джатлау #лёжка $(место на пастбище, где отдыхает скот); ~ %@талачык"
+},
+{
+"kind": "glued",
+"sid": 7588,
+"key": "джашаргъа",
+"word": "джашарыкъ",
+"why": "bold_head",
+"page": 237,
+"corpus": [
+"jаша",
+"jашасын"
+],
+"already": [],
+"ctx": "къ #нежизнеспособный, обречённый на смерть; @джашарыкъ #жизнеспособный; @джашарыкъ организм #жизнеспособный органи"
+},
+{
+"kind": "glued",
+"sid": 7588,
+"key": "джашаргъа",
+"word": "джашасын",
+"why": "bold_head",
+"page": 237,
+"corpus": [
+"jаша",
+"jашасын"
+],
+"already": [
+"jашасын"
+],
+"ctx": "ешь меньше, живи меньше, но будь свободным; @джашасын #слава!, да здравствует!"
+},
+{
+"kind": "glued",
+"sid": 7854,
+"key": "Джетегейле",
+"word": "джетегейли",
+"why": "bold_head",
+"page": 244,
+"corpus": [
+"jетегейле"
+],
+"already": [],
+"ctx": "$редко %@Джетегейли #$астр. %Большая Медведица; ~ - @джети джулдуз, Темиркъазак"
+},
+{
+"kind": "glued",
+"sid": 8152,
+"key": "джонгурча",
+"word": "джонгурчха",
+"why": "head_in_russian_text",
+"page": 252,
+"corpus": [
+"jонгурча"
+],
+"already": [],
+"ctx": "джонгурчха щёпка; ~ @къобарыргъа #отщепить; ~ @отун къазан къайнатмаз "
+},
+{
+"kind": "glued",
+"sid": 8377,
+"key": "джумдуруу",
+"word": "джумлай",
+"why": "after_reference",
+"page": 258,
+"corpus": [
+"jумдуруу",
+"jумлай"
+],
+"already": [
+"jумлай"
+],
+"ctx": "$и. д.%$к %@джумдурургъа джумлай: ~ муслиман #$рел. %все мусульмане"
+},
+{
+"kind": "glued",
+"sid": 8429,
+"key": "джунчутдурмакълыкъ",
+"word": "джунчутдурургъа",
+"why": "after_reference",
+"page": 259,
+"corpus": [
+"jунчутдур",
+"jунчутдурмакълыкъ"
+],
+"already": [
+"jунчутдур"
+],
+"ctx": "$отвлеч. к %@джунчутду-рургъа джунчутдурургъа #$понуд. к %@джунчутургъа #"
+},
+{
+"kind": "glued",
+"sid": 8430,
+"key": "джунчутдуруу",
+"word": "джунчутмакълыкъ",
+"why": "after_reference",
+"page": 259,
+"corpus": [
+"jунчутдуруу",
+"jунчутмакълыкъ"
+],
+"already": [
+"jунчутмакълыкъ"
+],
+"ctx": "$и. д.%$к %@джунчутдурургъа джунчутмакълыкъ #$отвлеч. к %@джунчутургъа #"
+},
+{
+"kind": "glued",
+"sid": 8666,
+"key": "джыйырма",
+"word": "джыйырмаджыллыкъ",
+"why": "bold_head",
+"page": 264,
+"corpus": [
+"jыйырма",
+"jыйырмаjыллыкъ2"
+],
+"already": [
+"jыйырмаjыллыкъ2"
+],
+"ctx": " одно; @мен ~ны бириме #я человек маленький @джыйырмаджыллыкъ #двадцатилетие"
+},
+{
+"kind": "glued",
+"sid": 8717,
+"key": "Джыланбаш",
+"word": "джыланлы",
+"why": "bold_head",
+"page": 266,
+"corpus": [
+"jыланбаш",
+"jыланлы"
+],
+"already": [
+"jыланлы"
+],
+"ctx": "$миф. %Змей, Змей-Горыныч @джыланлы: $~ %джер #местность, где много змей"
+},
+{
+"kind": "glued",
+"sid": 8836,
+"key": "джыртхычлыкъ",
+"word": "джыртыкъ",
+"why": "bold_head",
+"page": 269,
+"corpus": [
+"jыртхычлыкъ",
+"jыртыкъ1"
+],
+"already": [
+"jыртыкъ1"
+],
+"ctx": " #1)рвачество, стяжательство 2) хищничество @джыртыкъ #рваный; ~ @чурукъла #худые сапоги; ~ @пальтон #изношенное "
+},
+{
+"kind": "glued",
+"sid": 8908,
+"key": "джюзлюлюк",
+"word": "джюзмеклик",
+"why": "bold_head",
+"page": 270,
+"corpus": [
+"jюзлюлюк",
+"jюзмеклик"
+],
+"already": [
+"jюзмеклик"
+],
+"ctx": "юзлю; эки #~ двуличие, лицемерие, ханжество @джюзмеклик #$отвлеч. к %@джюзерге#"
+},
+{
+"kind": "glued",
+"sid": 9031,
+"key": "ёзеклик",
+"word": "езеленирге",
+"why": "bold_head",
+"page": 275,
+"corpus": [
+"ёзеклик",
+"ёзелен"
+],
+"already": [
+"ёзелен"
+],
+"ctx": ")$отвлеч. к %@ёзек; #2) материал для фитиля @ёзеленирге #$страд. к %@ёзелерге#"
+},
+{
+"kind": "glued",
+"sid": 9045,
+"key": "ёксюз",
+"word": "ексюзле",
+"why": "bold_head",
+"page": 275,
+"corpus": [
+"ёксюз"
+],
+"already": [],
+"ctx": "алгъан #осиротелый; ~ @къалыргъа #осиротеть @Ёксюзле #$или %~ @джаны #$уст. %восток; ~ @бала айнымаз #$погов. %с"
+},
+{
+"kind": "glued",
+"sid": 9457,
+"key": "законлау",
+"word": "законлу",
+"why": "after_reference",
+"page": 285,
+"corpus": [
+"законлау",
+"законлу",
+"законлукъ"
+],
+"already": [
+"законлу"
+],
+"ctx": "$и. д.%$к %@законларгъа законлу #1@) #законный, предусмотренный законом; ~ @документ #закон"
+},
+{
+"kind": "glued",
+"sid": 9457,
+"key": "законлау",
+"word": "законлукъ",
+"why": "bold_head",
+"page": 285,
+"corpus": [
+"законлау",
+"законлу",
+"законлукъ"
+],
+"already": [
+"законлукъ"
+],
+"ctx": " узаконенный; ~ @бегим #узаконенное решение @законлукъ #(гъу) 1.$отвлеч. к %@закон; социалист ~ну бегитирге #укреп"
+},
+{
+"kind": "glued",
+"sid": 9502,
+"key": "зампылдау",
+"word": "зампылдауукъ",
+"why": "bold_head",
+"page": 287,
+"corpus": [
+"зампылдау",
+"зампылдауукъ"
+],
+"already": [
+"зампылдауукъ"
+],
+"ctx": "товня; @-~ну къой! #оставь [свою] болтовню! @зампылдауукъ #$карач. груб. %1) болтун || болтливый; ~ @къатын #болтлива"
+},
+{
+"kind": "glued",
+"sid": 9524,
+"key": "запас",
+"word": "запасдагъы",
+"why": "bold_head",
+"page": 287,
+"corpus": [
+"запас",
+"запасдагъы"
+],
+"already": [
+"запасдагъы"
+],
+"ctx": "ле #запасные части; ~ @эшик #запасный выход @запасдагъы #запасной, в запасе; ~ @офицер #офицер запаса"
+},
+{
+"kind": "glued",
+"sid": 9606,
+"key": "звукооператорлукъ",
+"word": "звукоулавливатель",
+"why": "bold_head",
+"page": 289,
+"corpus": [
+"звукооператорлукъ",
+"звукоулавливатель"
+],
+"already": [
+"звукоулавливатель"
+],
+"ctx": "раторский; ~ @курсла #курсы звукооператоров @звукоулавливатель #звукоулавливатель"
+},
+{
+"kind": "glued",
+"sid": 9612,
+"key": "землячество",
+"word": "земноводныйле",
+"why": "bold_head",
+"page": 289,
+"corpus": [
+"землячество",
+"земноводныйле",
+"земснаряд"
+],
+"already": [
+"земноводныйле"
+],
+"ctx": "лячество; ~ @къураргъа #создать землячество @земноводныйле #$зоол. %земноводные @земснаряд #земснаряд"
+},
+{
+"kind": "glued",
+"sid": 9612,
+"key": "землячество",
+"word": "земснаряд",
+"why": "bold_head",
+"page": 289,
+"corpus": [
+"землячество",
+"земноводныйле",
+"земснаряд"
+],
+"already": [
+"земснаряд"
+],
+"ctx": "ячество @земноводныйле #$зоол. %земноводные @земснаряд #земснаряд"
+},
+{
+"kind": "glued",
+"sid": 9614,
+"key": "зенитка",
+"word": "зенитчик",
+"why": "bold_head",
+"page": 289,
+"corpus": [
+"зенитка",
+"зенитчик"
+],
+"already": [
+"зенитчик"
+],
+"ctx": "$разг. %зенитка @зенитчик #(-ги) $воен. %зенитчик"
+},
+{
+"kind": "glued",
+"sid": 9724,
+"key": "зыка",
+"word": "зыккыл",
+"why": "bold_head",
+"page": 291,
+"corpus": [
+"зыка",
+"зыккыл1",
+"зыккыл3"
+],
+"already": [
+"зыккыл1",
+"зыккыл3"
+],
+"ctx": "$бот. %1)горчица дикая 2) кресс-салат @зыккыл #1.рваный, потрёпанный; @юсюнде #~ @палтону #на нём потрёпа"
+},
+{
+"kind": "glued",
+"sid": 9766,
+"key": "зынгырдатыу",
+"word": "зынгырдау",
+"why": "after_reference",
+"page": 292,
+"corpus": [
+"зынгырдатыу",
+"зынгырдау",
+"зынгырдауукъ1",
+"зынгырдауукъ3"
+],
+"already": [
+"зынгырдау"
+],
+"ctx": "$и. д.%$к %@зынгырдатыргъа зынгырдау #1) $и. д.%$к %@зынгырдаргъа; #2) звон 3) звонок;, @телефон"
+},
+{
+"kind": "glued",
+"sid": 9766,
+"key": "зынгырдатыу",
+"word": "зынгырдауукъ",
+"why": "bold_head",
+"page": 292,
+"corpus": [
+"зынгырдатыу",
+"зынгырдау",
+"зынгырдауукъ1",
+"зынгырдауукъ3"
+],
+"already": [
+"зынгырдауукъ1",
+"зынгырдауукъ3"
+],
+"ctx": "3) звонок;, @телефон #$~ %телефонный звонок @зынгырдауукъ #(-гъу) 1.звонок 2. звонкий; ~ @ауаз #звонкий голос; ~ @къу"
+},
+{
+"kind": "glued",
+"sid": 10702,
+"key": "кеберге",
+"word": "кебиб",
+"why": "bold_head",
+"page": 317,
+"corpus": [
+"кеb2"
+],
+"already": [],
+"ctx": "ться на огне; @кюнде ~# сушиться на солнце; @кебиб# @бошаргъа# обсохнуть"
+},
+{
+"kind": "glued",
+"sid": 10779,
+"key": "келишиулюлюк",
+"word": "келишиусюз",
+"why": "head_in_russian_text",
+"page": 321,
+"corpus": [
+"келишиулюлюк",
+"келишиусюз"
+],
+"already": [
+"келишиусюз"
+],
+"ctx": "чивость; @адамла бла #~ уживчивость с людьми келишиусюз 1) неблаговидный, предосудительный; неприемлемый; ~ @иш #не"
+},
+{
+"kind": "glued",
+"sid": 11424,
+"key": "киловатт",
+"word": "киловатт-сагъат",
+"why": "bold_head",
+"page": 347,
+"corpus": [
+"киловатт"
+],
+"already": [],
+"ctx": "$физ. %киловатт; @киловатт-сагъат #киловатт-час; @он #~ десять киловатт"
+},
+{
+"kind": "glued",
+"sid": 11468,
+"key": "кир",
+"word": "кирбет",
+"why": "bold_head",
+"page": 348,
+"corpus": [
+"кир1",
+"кир2",
+"кирбет"
+],
+"already": [
+"кирбет"
+],
+"ctx": "граждать $кого (букв. %не дать грязи сесть) @кирбет #чумазый, с грязным лицом"
+},
+{
+"kind": "glued",
+"sid": 11769,
+"key": "компромисслилик",
+"word": "компромйссность",
+"why": "after_reference",
+"page": 355,
+"corpus": [
+"компромисслилик"
+],
+"already": [],
+"ctx": "(-ги) $отвлеч. к %@компромисс компромйссность#"
+},
+{
+"kind": "glued",
+"sid": 11836,
+"key": "контрамарка",
+"word": "контраст",
+"why": "bold_head",
+"page": 356,
+"corpus": [
+"контрамарка",
+"контраст"
+],
+"already": [
+"контраст"
+],
+"ctx": "контрамарка @контраст #контраст || контрастный; ~ @бояула #контрастные цвета"
+},
+{
+"kind": "glued",
+"sid": 12387,
+"key": "къабдырыу",
+"word": "къабиж",
+"why": "after_reference",
+"page": 369,
+"corpus": [
+"къабдырыу",
+"къабиж"
+],
+"already": [
+"къабиж"
+],
+"ctx": "$и. д.%$к %@къабдырыргъа къабиж: #~ @ат #кляча"
+},
+{
+"kind": "glued",
+"sid": 12622,
+"key": "къайгьырмаз",
+"word": "къайгъырмакълыкъ",
+"why": "bold_head",
+"page": 377,
+"corpus": [
+"къайгъырмаз",
+"къайгъырмакълыкъ"
+],
+"already": [
+"къайгъырмакълыкъ"
+],
+"ctx": "ла эшитгенликге #~ ничего, что люди услышат @къайгъырмакълыкъ #$отвлеч. к %@къайгъырыргъа#"
+},
+{
+"kind": "glued",
+"sid": 12634,
+"key": "къайгъырыучу",
+"word": "къайгъысыз",
+"why": "head_in_russian_text",
+"page": 377,
+"corpus": [
+"къайгъырыучу",
+"къайгъысыз1",
+"къайгъысыз2"
+],
+"already": [
+"къайгъысыз1",
+"къайгъысыз2"
+],
+"ctx": "заботливый; участливый къайгъысыз 1) спокойный || спокойно; @о джанына ~быз #за него мы споко"
+},
+{
+"kind": "glued",
+"sid": 12745,
+"key": "къакланыргъа",
+"word": "къакъланнган",
+"why": "bold_head",
+"page": 380,
+"corpus": [
+"къакълан"
+],
+"already": [],
+"ctx": "ся; @тютюнде #~ коптиться $(напр. о рыбе); %@къакьланнган #вяленый"
+},
+{
+"kind": "glued",
+"sid": 12835,
+"key": "къалкъаргъа",
+"word": "къалкъгъан",
+"why": "bold_head",
+"page": 383,
+"corpus": [
+"къалкъ"
+],
+"already": [],
+"ctx": "алкъды# снулая рыба всплыла на поверхность; @къалкъгъан# а) плавающий на поверхности, не тонущий; б) парящий, парив"
+},
+{
+"kind": "glued",
+"sid": 12964,
+"key": "къандагъай",
+"word": "къандес",
+"why": "after_reference",
+"page": 387,
+"corpus": [
+"къандагъай1",
+"къандес",
+"къандис"
+],
+"already": [
+"къандес"
+],
+"ctx": "II$то же, что %@клапа къандес #$балк. то же, что %@къайдес къандис #$карач. то же, что %@"
+},
+{
+"kind": "glued",
+"sid": 12964,
+"key": "къандагъай",
+"word": "къандис",
+"why": "after_reference",
+"page": 387,
+"corpus": [
+"къандагъай1",
+"къандес",
+"къандис"
+],
+"already": [
+"къандис"
+],
+"ctx": "%@клапа къандес #$балк. то же, что %@къайдес къандис #$карач. то же, что %@къайдес; #~ @оюн #игра в дужку курицы"
+},
+{
+"kind": "glued",
+"sid": 13654,
+"key": "къозуучу",
+"word": "къозучу",
+"why": "head_in_russian_text",
+"page": 409,
+"corpus": [
+"къозуучу",
+"къозучу"
+],
+"already": [
+"къозучу"
+],
+"ctx": "$карач. %насмешник; подстрекатель къозучу пастух ягнят, пасущий ягнят"
+},
+{
+"kind": "glued",
+"sid": 14125,
+"key": "къурейт",
+"word": "къурейш",
+"why": "bold_head",
+"page": 424,
+"corpus": [
+"къурейт",
+"къурейш"
+],
+"already": [
+"къурейш"
+],
+"ctx": "$возглас, которым подгоняют табун %@къурейш: #~ @бий #$уст. %князь знатного рода"
+},
+{
+"kind": "glued",
+"sid": 14194,
+"key": "къурургъа",
+"word": "къурурукъ",
+"why": "bold_head",
+"page": 426,
+"corpus": [
+"къуру1"
+],
+"already": [],
+"ctx": "еклери къуруб къалгъандыла #побеги отмерли; @къурурукъ #$или %@къуруб къаллыкъ #проклятый, злополучный; @къуруб ке"
+},
+{
+"kind": "glued",
+"sid": 14194,
+"key": "къурургъа",
+"word": "къурусун",
+"why": "bold_head",
+"page": 426,
+"corpus": [
+"къуру1"
+],
+"already": [],
+"ctx": "@къуруб кетерик! #чтоб ты [он] провалился!; @къурусун# @ол! #будь он неладен!; @гюнахы къурусун! #$рел. %царство "
+},
+{
+"kind": "glued",
+"sid": 14325,
+"key": "къутхарыу",
+"word": "къутхарыучу",
+"why": "head_in_russian_text",
+"page": 429,
+"corpus": [
+"къутхарыу",
+"къутхарыучу"
+],
+"already": [
+"къутхарыучу"
+],
+"ctx": " 2) выручка, освобождение, вызволение $кого %къутхарыучу спаситель; освободитель"
+},
+{
+"kind": "glued",
+"sid": 14344,
+"key": "къууалеж",
+"word": "къууалежлик",
+"why": "bold_head",
+"page": 430,
+"corpus": [
+"къууалеж",
+"къууалежлик"
+],
+"already": [
+"къууалежлик"
+],
+"ctx": "долговязый @къууалежлик #(-ги) $отвлеч. к %@къууалеж #"
+},
+{
+"kind": "glued",
+"sid": 14492,
+"key": "къуюлушуу",
+"word": "къуюм",
+"why": "after_reference",
+"page": 433,
+"corpus": [
+"къуюлушуу",
+"къуюм"
+],
+"already": [
+"къуюм"
+],
+"ctx": "$и. д.%$к %@къуюлушургъа къуюм: бир #~ столько, сколько надо на один раз налить; @бир #~ @"
+},
+{
+"kind": "glued",
+"sid": 14642,
+"key": "къыйдыргъан",
+"word": "къыйдыргъыч",
+"why": "head_in_russian_text",
+"page": 439,
+"corpus": [
+"къыйдыргъан",
+"къыйдыргъыч"
+],
+"already": [
+"къыйдыргъыч"
+],
+"ctx": "рный, витиеватый; ~ @стиль #витиеватый стиль къыйдыргъыч 1) склонный к вычурности (витиеватости); ~ @адам #человек, "
+},
+{
+"kind": "glued",
+"sid": 14652,
+"key": "къыйдырыу",
+"word": "къыйма",
+"why": "bold_head",
+"page": 439,
+"corpus": [
+"къыйдырыу",
+"къыйма"
+],
+"already": [
+"къыйма"
+],
+"ctx": "@сёзню #~ иносказание, аллегория $(в речи) %@къыйма #$этн. %кыйма $(колбаса из мелко рубленного мяса, заправлен"
+},
+{
+"kind": "glued",
+"sid": 14854,
+"key": "къыммакълыкь",
+"word": "къымп",
+"why": "after_reference",
+"page": 444,
+"corpus": [
+"къыммакълыкъ",
+"къымп"
+],
+"already": [
+"къымп"
+],
+"ctx": "$отвлеч. к %@къымаргъа къымп: ~ деме! #не смей пикнуть!, тихо!, не двигайся!; ~ @этдирме"
+},
+{
+"kind": "glued",
+"sid": 18010,
+"key": "лё",
+"word": "ле-ле",
+"why": "bold_head",
+"page": 452,
+"corpus": [
+"лё"
+],
+"already": [],
+"ctx": "$карач.: %@лё-лё #$возглас, которым понукают осла%"
+},
+{
+"kind": "glued",
+"sid": 18741,
+"key": "мен",
+"word": "менлик",
+"why": "head_in_russian_text",
+"page": 465,
+"corpus": [
+"мен-менлик"
+],
+"already": [],
+"ctx": "-менлик зазнайство, высокомерие, самоуверенность"
+},
+{
+"kind": "glued",
+"sid": 18927,
+"key": "минералогия",
+"word": "минерге",
+"why": "bold_head",
+"page": 468,
+"corpus": [
+"мин",
+"минералогия"
+],
+"already": [],
+"ctx": "минералогия @минерге #1)влезать, забираться; подниматься; @терекге #~ влезть на "
+},
+{
+"kind": "glued",
+"sid": 19276,
+"key": "муш",
+"word": "мушлукъ",
+"why": "head_in_russian_text",
+"page": 474,
+"corpus": [
+"муш-мушлукъ"
+],
+"already": [],
+"ctx": "-мушлукъ (-гъу) $отвлеч. к %@муш-муш#"
+},
+{
+"kind": "glued",
+"sid": 19826,
+"key": "номерленирге",
+"word": "номерленнген",
+"why": "bold_head",
+"page": 485,
+"corpus": [
+"номерлен"
+],
+"already": [],
+"ctx": ".-возвр. к %@номерлерге #быть нумерованным; @номерленнген #нумерованный"
+},
+{
+"kind": "glued",
+"sid": 19877,
+"key": "нюрлениу",
+"word": "нюрленмеклик",
+"why": "after_reference",
+"page": 486,
+"corpus": [
+"нюрлениу",
+"нюрленмеклик"
+],
+"already": [
+"нюрленмеклик"
+],
+"ctx": "$и. д.%$к %@нюрленирге нюрленмеклик #$отвлеч. к %@нюрленирге #"
+},
+{
+"kind": "glued",
+"sid": 20116,
+"key": "оккупацияланыргъа",
+"word": "оккупациялар",
+"why": "bold_head",
+"page": 493,
+"corpus": [
+"оккупациялан"
+],
+"already": [],
+"ctx": "$страд, от %@оккупациялар#@гъа; оккупацияланнган джер #оккупированная территория"
+},
+{
+"kind": "glued",
+"sid": 20166,
+"key": "олсагъатда",
+"word": "олсагъатдан",
+"why": "head_in_russian_text",
+"page": 495,
+"corpus": [
+"олсагъатда"
+],
+"already": [],
+"ctx": "олсагъатдан $то же, что %@олсагъат#"
+},
+{
+"kind": "glued",
+"sid": 20607,
+"key": "оюлушуу",
+"word": "оюм",
+"why": "after_reference",
+"page": 507,
+"corpus": [
+"оюлушуу",
+"оюм"
+],
+"already": [
+"оюм"
+],
+"ctx": "$и. д.%$к %@оюлушургъа оюм #1) мысль $ж; %@менде бир ~ барды #у меня есть одна мысль; "
+},
+{
+"kind": "glued",
+"sid": 21641,
+"key": "рекордсмен",
+"word": "рекордчу",
+"why": "head_in_russian_text",
+"page": 527,
+"corpus": [
+"рекордсмен"
+],
+"already": [],
+"ctx": "рекордчу $спорт, %рекордсмен; @дуния #~ мировой рекордсмен; @джюзюуд"
+},
+{
+"kind": "glued",
+"sid": 21996,
+"key": "салпы",
+"word": "салпыкъулакъ",
+"why": "head_in_russian_text",
+"page": 536,
+"corpus": [
+"салпы",
+"салпыкъулакъ"
+],
+"already": [
+"салпыкъулакъ"
+],
+"ctx": "ид; @~сы салыныб кетди #он ушёл помрачневший салпыкъулакъ $пренебр. %вислоухий, лопоухий"
+},
+{
+"kind": "glued",
+"sid": 22177,
+"key": "сапа",
+"word": "сапал",
+"why": "after_pair_hyphen",
+"page": 541,
+"corpus": [
+"сапа",
+"сапал"
+],
+"already": [
+"сапал"
+],
+"ctx": "$парн. к %@хапа-сапал #штрипка; ~ @салыргъа #пришить штрипки $(к штанинам брюк); "
+},
+{
+"kind": "glued",
+"sid": 22250,
+"key": "сарынламакълыкъ",
+"word": "сарынларгъа",
+"why": "head_in_russian_text",
+"page": 543,
+"corpus": [
+"сарынла",
+"сарынламакълыкъ"
+],
+"already": [
+"сарынла"
+],
+"ctx": "$отвлеч. к %@сарынларгъа #сарынларгъа оплакивать $кого; %@ёлгеннге #~ оплакивать умершего"
+},
+{
+"kind": "glued",
+"sid": 22290,
+"key": "сатыр",
+"word": "сатырла",
+"why": "bold_head",
+"page": 543,
+"corpus": [
+"сатыр"
+],
+"already": [],
+"ctx": "$уст. %ряд; @Сатырла #$топонимическое название%"
+},
+{
+"kind": "glued",
+"sid": 22797,
+"key": "сёзчюлюк",
+"word": "секдюрмеклик",
+"why": "bold_head",
+"page": 557,
+"corpus": [
+"сёзчюлюк",
+"сёкдюрмеклик"
+],
+"already": [
+"сёкдюрмеклик"
+],
+"ctx": "отвлеч. к %@сёзчю #интриганство, склочность @сёкдюрмеклик #I, II$отвлеч. к %@сёкдюрюрге #I, II"
+},
+{
+"kind": "glued",
+"sid": 23769,
+"key": "сызаргъа",
+"word": "сызгъа",
+"why": "bold_head",
+"page": 579,
+"corpus": [
+"сыз2",
+"сыз3",
+"сызгъа"
+],
+"already": [
+"сызгъа"
+],
+"ctx": "сызыб башларгъа #начинать врать; завираться @сызгъа #чёрточка, риска"
+},
+{
+"kind": "glued",
+"sid": 23791,
+"key": "сыздырыу",
+"word": "сызлама",
+"why": "after_reference",
+"page": 579,
+"corpus": [
+"сыздырыу1",
+"сызлама1"
+],
+"already": [
+"сызлама1"
+],
+"ctx": "$и. д.%$к %@сыздырыргъа сызлама #ломота, нытьё"
+},
+{
+"kind": "glued",
+"sid": 24391,
+"key": "табан",
+"word": "табанламакълыкъ",
+"why": "bold_head",
+"page": 593,
+"corpus": [
+"табан",
+"табанламакълыкъ"
+],
+"already": [
+"табанламакълыкъ"
+],
+"ctx": "II$спец. %боёк $(ударника затвора ружья) %@табанламакълыкъ #$отвлеч. к %@табанларгъа #"
+},
+{
+"kind": "glued",
+"sid": 24392,
+"key": "табанларгъа",
+"word": "табанлатмакълыкъ",
+"why": "bold_head",
+"page": 593,
+"corpus": [
+"табанла",
+"табанлатмакълыкъ"
+],
+"already": [
+"табанлатмакълыкъ"
+],
+"ctx": "лягать [ся]; брыкать [ся]; бить ногой @табанлатмакълыкъ #$отвлеч. к %@табанлатыргъа #"
+},
+{
+"kind": "glued",
+"sid": 24544,
+"key": "тайгъалакъ",
+"word": "тайгъаларгъа",
+"why": "bold_head",
+"page": 597,
+"corpus": [
+"тайгъала",
+"тайгъалакъ"
+],
+"already": [
+"тайгъала"
+],
+"ctx": "скользкий @тайгъаларгъа #скользить; поскользнуться"
+},
+{
+"kind": "glued",
+"sid": 24882,
+"key": "таратыргъа",
+"word": "таратыу",
+"why": "after_reference",
+"page": 605,
+"corpus": [
+"тарат",
+"таратыу"
+],
+"already": [
+"таратыу"
+],
+"ctx": "$понуд. к %@тараргъа таратыу #$и. д.%$к %@таратыргъа #"
+},
+{
+"kind": "glued",
+"sid": 25039,
+"key": "татлыланыргьа",
+"word": "татлыланыу",
+"why": "bold_head",
+"page": 609,
+"corpus": [
+"татлыланыргъа",
+"татлыланыу"
+],
+"already": [
+"татлыланыу"
+],
+"ctx": "говорить слащаво @татлыланыу #$и. д.к %@татлыланыргьа #"
+},
+{
+"kind": "glued",
+"sid": 25527,
+"key": "тепсукъа",
+"word": "теп-тенг",
+"why": "after_reference",
+"page": 622,
+"corpus": [
+"теп-тенг",
+"тепсукъа"
+],
+"already": [
+"теп-тенг"
+],
+"ctx": "$то же, что %@тесукъа теп-тенг #точь-в-точь; тютелька в тютельку, как раз; ~ @юлюшле #сове"
+},
+{
+"kind": "glued",
+"sid": 25787,
+"key": "тёленмезлик",
+"word": "телерге",
+"why": "head_in_russian_text",
+"page": 628,
+"corpus": [
+"тёле",
+"тёленмезлик"
+],
+"already": [
+"тёле"
+],
+"ctx": "безвозмездный; ~ @ссуда #безвозвратная ссуда тёлерге платить, оплачивать $что; %погашать $что; %расплачиваться; "
+},
+{
+"kind": "glued",
+"sid": 26463,
+"key": "томлукъ",
+"word": "томник",
+"why": "bold_head",
+"page": 644,
+"corpus": [
+"томлукъ"
+],
+"already": [],
+"ctx": "(-гъу) @томник#; @эки ~# двухтомник"
+},
+{
+"kind": "glued",
+"sid": 26605,
+"key": "торий",
+"word": "тормоз",
+"why": "bold_head",
+"page": 646,
+"corpus": [
+"торий",
+"тормоз"
+],
+"already": [
+"тормоз"
+],
+"ctx": "торий $(химический элемент) %@тормоз #тормоз || тормозной; $~ %@этерге, ~ салыргъа, ~гъа басаргъ"
+},
+{
+"kind": "glued",
+"sid": 27180,
+"key": "тыкъ",
+"word": "тыкълама",
+"why": "head_in_russian_text",
+"page": 659,
+"corpus": [
+"тыкъ-тыкълама1"
+],
+"already": [],
+"ctx": "-тыкълама битком набитый; $~ %@болургъа #набиться битком; ~ @этерге #"
+},
+{
+"kind": "glued",
+"sid": 27462,
+"key": "тюбюне",
+"word": "тюбюнге",
+"why": "bold_head",
+"page": 667,
+"corpus": [
+"тюбюне"
+],
+"already": [],
+"ctx": " #я подмял его под себя $(напр. в борьбе); %@тюбюнге #под тебя, под себя $(%$2 л%$.) %2) вниз; ~ @тюшерге #а)поп"
+},
+{
+"kind": "glued",
+"sid": 27819,
+"key": "узалышыу",
+"word": "узатдырыргъа",
+"why": "after_reference",
+"page": 679,
+"corpus": [
+"узалышыу",
+"узатдыр"
+],
+"already": [
+"узатдыр"
+],
+"ctx": "$и. д.%$к %@узалышыргъа узатдырыргъа #$понуд.%$к %@узатыргъа; джашчыкъгъа айт да, китабны ары би"
+},
+{
+"kind": "glued",
+"sid": 27820,
+"key": "узатдырыу",
+"word": "узатмакълыкъ",
+"why": "after_reference",
+"page": 679,
+"corpus": [
+"узатдырыу",
+"узатмакълыкъ"
+],
+"already": [
+"узатмакълыкъ"
+],
+"ctx": "$и. д.%$к %@узатдырыргъа узатмакълыкъ #$отвлеч. к %@узатыргъа; къол #~ протягивание руки $(для пр"
+},
+{
+"kind": "glued",
+"sid": 28042,
+"key": "уручу",
+"word": "уручулукъ",
+"why": "bold_head",
+"page": 686,
+"corpus": [
+"уручу",
+"уручулукъ"
+],
+"already": [
+"уручулукъ"
+],
+"ctx": "е джукъламаз #$погов. %вор по ночам не спит @уручулукъ #(-гъу) $отвлеч. к %@уручу #воровство"
+},
+{
+"kind": "glued",
+"sid": 28196,
+"key": "учуртуу",
+"word": "учурургъа",
+"why": "after_reference",
+"page": 690,
+"corpus": [
+"учур",
+"учуртуу"
+],
+"already": [
+"учур"
+],
+"ctx": "$и. д.%$к %@учуртургъа учурургъа #1) $понуд. к %@учаргъа; #2) катать, качать $кого; %@бек #~"
+},
+{
+"kind": "glued",
+"sid": 28564,
+"key": "фокуслу",
+"word": "фокуслулукъ",
+"why": "bold_head",
+"page": 697,
+"corpus": [
+"фокуслу",
+"фокуслулукъ"
+],
+"already": [
+"фокуслулукъ"
+],
+"ctx": ", с причудами; $~ %@адам #капризный человек @фокуслулукъ #(-гъу) $отвлеч. к %@фокуслу #"
+},
+{
+"kind": "glued",
+"sid": 28565,
+"key": "фокусник",
+"word": "фокусчу",
+"why": "after_reference",
+"page": 697,
+"corpus": [
+"фокусник",
+"фокусчу"
+],
+"already": [
+"фокусчу"
+],
+"ctx": "(ги@) #$то же,что %@фокусчу фокусчу #фокусник"
+},
+{
+"kind": "glued",
+"sid": 28661,
+"key": "фуражка",
+"word": "фургон",
+"why": "bold_head",
+"page": 699,
+"corpus": [
+"фуражка",
+"фургон"
+],
+"already": [
+"фургон"
+],
+"ctx": "фуражка @фургон #фургон || фургонный"
+},
+{
+"kind": "glued",
+"sid": 28837,
+"key": "халкъ",
+"word": "халкъ-демократиялыкъ",
+"why": "bold_head",
+"page": 703,
+"corpus": [
+"халкъ",
+"халкъ-демократиялыкъ"
+],
+"already": [
+"халкъ-демократиялыкъ"
+],
+"ctx": "$посл. %кто любит народ, того и народ любит @халкъ-демократиялыкъ #народно-демократический; ~ @къуралыш #народно-демократичес"
+},
+{
+"kind": "glued",
+"sid": 28944,
+"key": "хасеблеу",
+"word": "хасебли",
+"why": "after_reference",
+"page": 708,
+"corpus": [
+"хасеблеу",
+"хасепли"
+],
+"already": [
+"хасепли"
+],
+"ctx": "$карач. и. д. к %@хасеблерге хасебли #$карач. %1. предприимчивый; ~ @адам #предприимчивый челове"
+},
+{
+"kind": "glued",
+"sid": 28982,
+"key": "хахай",
+"word": "хахайламакълыкъ",
+"why": "after_pair_hyphen",
+"page": 709,
+"corpus": [
+"хахай",
+"хахайламакълыкъ"
+],
+"already": [
+"хахайламакълыкъ"
+],
+"ctx": "$парн. к %@къычырыкъ-хахайламакълыкъ #$отвлеч. к %@хахайларгъа #"
+},
+{
+"kind": "glued",
+"sid": 28983,
+"key": "хахайларгъа",
+"word": "хахайлатдырыргъа",
+"why": "bold_head",
+"page": 709,
+"corpus": [
+"хахайла",
+"хахайлатдыр"
+],
+"already": [
+"хахайлатдыр"
+],
+"ctx": " панику; @дуниягъа #~ кричать на всю округу @хахайлатдырыргъа #$понуд. к %@хахайлатыргъа #"
+},
+{
+"kind": "glued",
+"sid": 29004,
+"key": "химизация",
+"word": "химизациялау",
+"why": "bold_head",
+"page": 709,
+"corpus": [
+"химизация",
+"химизациялау"
+],
+"already": [
+"химизациялау"
+],
+"ctx": "эм автоматизация #химизация и автоматизация @химизациялау #химизация"
+},
+{
+"kind": "glued",
+"sid": 29330,
+"key": "хыппиллениу",
+"word": "хыппырыкъ",
+"why": "after_reference",
+"page": 716,
+"corpus": [
+"хыппиллениу",
+"хыппырыкъ"
+],
+"already": [
+"хыппырыкъ"
+],
+"ctx": "$и. д. %$к %@хыппилленирге хыппырыкъ #(гъы) мокрота; ~ @атаргъа #отхаркаться; ~ @атыу #отхаркива"
+},
+{
+"kind": "glued",
+"sid": 29538,
+"key": "чагъымсызлыкъ",
+"word": "чагъында",
+"why": "after_reference",
+"page": 720,
+"corpus": [
+"чагъымсызлыкъ",
+"чагъында"
+],
+"already": [
+"чагъында"
+],
+"ctx": "(гъы) $отвлеч. к %@чагъымсыз чагъында #вовремя, в своё время, своевременно"
+},
+{
+"kind": "glued",
+"sid": 30104,
+"key": "чийсилли",
+"word": "чийсиллик",
+"why": "head_in_russian_text",
+"page": 734,
+"corpus": [
+"чийсилли",
+"чийсиллик"
+],
+"already": [
+"чийсиллик"
+],
+"ctx": "ъянами; незрелый; сырой; ~ @иш #сырая работа чийсиллик (ги) $отвлеч. к %@чийсил#"
+},
+{
+"kind": "glued",
+"sid": 30363,
+"key": "чыгъармакълыкъ",
+"word": "чыгъармачылыкъ",
+"why": "bold_head",
+"page": 741,
+"corpus": [
+"чыгъармакълыкъ",
+"чыгъармачылыкъ"
+],
+"already": [
+"чыгъармачылыкъ"
+],
+"ctx": "слухов; @джангы зат #$~ %изобретение нового @чыгъармачылыкъ #(-гъы) [литературное] творчество; сочинительство $уст. || "
+},
+{
+"kind": "glued",
+"sid": 30636,
+"key": "шайтан",
+"word": "шайтан-ибилис",
+"why": "after_reference",
+"page": 748,
+"corpus": [
+"шайтан-jин",
+"шайтан-ибилис",
+"шайтанлы"
+],
+"already": [
+"шайтан-ибилис"
+],
+"ctx": "-джин $то же, что %@шайтан-джек шайтан-ибилис #$то же, что %@шайтан-джек шайтанлы #1) придурковатый, глуп"
+},
+{
+"kind": "glued",
+"sid": 30636,
+"key": "шайтан",
+"word": "шайтанлы",
+"why": "after_reference",
+"page": 748,
+"corpus": [
+"шайтан-jин",
+"шайтан-ибилис",
+"шайтанлы"
+],
+"already": [
+"шайтанлы"
+],
+"ctx": "жек шайтан-ибилис #$то же, что %@шайтан-джек шайтанлы #1) придурковатый, глуповатый 2) вспыльчивый; $~ %@шайтаннг"
+},
+{
+"kind": "glued",
+"sid": 31169,
+"key": "шыхырдау",
+"word": "шыхырт",
+"why": "after_reference",
+"page": 756,
+"corpus": [
+"шыхырдау",
+"шыхырт"
+],
+"already": [
+"шыхырт"
+],
+"ctx": "$и. д.%$к %@шыхырдаргъа шыхырт #$балк. то же, что %@шыкъырт#"
+},
+{
+"kind": "glued",
+"sid": 31403,
+"key": "ышара",
+"word": "ышармай-кюлмей",
+"why": "bold_head",
+"page": 761,
+"corpus": [
+"ышара",
+"ышармай-кюлмей"
+],
+"already": [
+"ышармай-кюлмей"
+],
+"ctx": " знак; ~ @этерге #сделать жест, подать знак @ышармай-кюлмей #серьёзно, без тени улыбки"
+},
+{
+"kind": "glued",
+"sid": 31500,
+"key": "эгиз",
+"word": "эгизлик",
+"why": "reference_is_head",
+"page": 763,
+"corpus": [
+"эгиз2",
+"эгизлик"
+],
+"already": [
+"эгизлик"
+],
+"ctx": "@II#$см. %@эгизлик (-ги) #$отвлеч. к %@эгиз #@I#"
+},
+{
+"kind": "glued",
+"sid": 31718,
+"key": "эмен",
+"word": "эменлик",
+"why": "bold_head",
+"page": 767,
+"corpus": [
+"эм1",
+"эмен",
+"эменлик"
+],
+"already": [
+"эменлик"
+],
+"ctx": "ва; ~ @ичириу #дубление; ~ @ичген #дублёный @эменлик (-ги) #$отвлеч. к %@эмен эмерге 1) #сосать $что; %@эмиб алы"
+},
+{
+"kind": "glued",
+"sid": 31718,
+"key": "эмен",
+"word": "эмерге",
+"why": "after_reference",
+"page": 767,
+"corpus": [
+"эм1",
+"эмен",
+"эменлик"
+],
+"already": [],
+"ctx": " #дублёный @эменлик (-ги) #$отвлеч. к %@эмен эмерге 1) #сосать $что; %@эмиб алыргъа #высосать; @эмиб турургъа #"
+},
+{
+"kind": "glued",
+"sid": 32109,
+"key": "эталон",
+"word": "этап",
+"why": "bold_head",
+"page": 777,
+"corpus": [
+"эталон",
+"этап"
+],
+"already": [
+"этап"
+],
+"ctx": "эталон @этап #этап || этапный"
+},
+{
+"kind": "glued",
+"sid": 32191,
+"key": "эшитирге",
+"word": "эшитир-эшитмез",
+"why": "bold_head",
+"page": 780,
+"corpus": [
+"эшит"
+],
+"already": [],
+"ctx": " бир хапар эшитдим #я услышал одну новость; @эшитир-эшитмез#... как только услышал...; @къыйырын бир эшитгенме #я краем"
+},
+{
+"kind": "glued",
+"sid": 32246,
+"key": "юй",
+"word": "юйге",
+"why": "bold_head",
+"page": 781,
+"corpus": [
+"юй"
+],
+"already": [],
+"ctx": "; @юйде ким барды? #кто в доме?; кто дома?; @юйге #домой; @кел юйге! #а) заходи в дом!; б) добро пожаловать в"
+},
+{
+"kind": "glued",
+"sid": 32282,
+"key": "юйренчеклик",
+"word": "юйрерге",
+"why": "bold_head",
+"page": 783,
+"corpus": [
+"юйре",
+"юйренчеклик"
+],
+"already": [
+"юйре"
+],
+"ctx": "$балк. то же, что %юренчеклик @юйрерге #1)увеличиваться, расти; плодиться; @мал юйрегенди #скот ра"
+},
+{
+"kind": "glued",
+"sid": 32300,
+"key": "юйсюзлюк",
+"word": "юйсюзча",
+"why": "bold_head",
+"page": 783,
+"corpus": [
+"юйсюзлюк-кюнсюзлюк",
+"юйсюзча"
+],
+"already": [
+"юйсюзча"
+],
+"ctx": " (-по) нищета; ~ @сынаргъа #испытать нищету @юйсюзча #как чужой"
+},
+{
+"kind": "glued",
+"sid": 32304,
+"key": "юйюгюу",
+"word": "юйюкдюртюрге",
+"why": "after_reference",
+"page": 783,
+"corpus": [
+"юйюгюу",
+"юйюкдюрт"
+],
+"already": [
+"юйюкдюрт"
+],
+"ctx": "$и. д.%$к %@юйюгюрге юйюкдюртюрге #$понуд. к %@юйюкдюрюрге #"
+},
+{
+"kind": "garbled",
+"sid": 496,
+"key": "азгъынлатыргъа",
+"word": "азгъынлашыргъа",
+"why": "order_break",
+"page": 28,
+"corpus": [
+"азгъынлаш"
+],
+"already": [
+"азгъынлаш"
+],
+"prev": "азгъынлашмакълыкъ",
+"next": "азгъынлатыу"
+},
+{
+"kind": "garbled",
+"sid": 497,
+"key": "азгъынлатыу",
+"word": "азгъынлашыу",
+"why": "order_break",
+"page": 28,
+"corpus": [
+"азгъынлашыу"
+],
+"already": [
+"азгъынлашыу"
+],
+"prev": "азгъынлатыргъа",
+"next": "азгъынлы"
+},
+{
+"kind": "garbled",
+"sid": 997,
+"key": "ахтларгъа",
+"word": "актларгъа",
+"why": "order_break",
+"page": 42,
+"corpus": [
+"актла"
+],
+"already": [
+"актла"
+],
+"prev": "актланнган",
+"next": "актлау"
+},
+{
+"kind": "garbled",
+"sid": 1038,
+"key": "акъырынлатыу",
+"word": "акъырынлашыу",
+"why": "order_break",
+"page": 46,
+"corpus": [
+"акъырынлашыу"
+],
+"already": [
+"акъырынлашыу"
+],
+"prev": "акъырынлашыргъа",
+"next": "акъырынлыкъ"
+},
+{
+"kind": "garbled",
+"sid": 1140,
+"key": "алгъышчы",
+"word": "алгьышчы",
+"why": "order_break",
+"page": 50,
+"corpus": [
+"алгъышчы"
+],
+"already": [
+"алгъышчы"
+],
+"prev": "алгъышлыкъ",
+"next": "алгюзюр"
+},
+{
+"kind": "garbled",
+"sid": 1205,
+"key": "алджатмакълыкъ",
+"word": "алджашмакълыкъ",
+"why": "order_break",
+"page": 51,
+"corpus": [
+"алджашмакълыкъ"
+],
+"already": [
+"алджашмакълыкъ"
+],
+"prev": "алджашдырыу",
+"next": "алджашыргъа"
+},
+{
+"kind": "garbled",
+"sid": 1781,
+"key": "аралатдырыргъа",
+"word": "аралашдырыргъа",
+"why": "order_break",
+"page": 71,
+"corpus": [
+"аралашдыр"
+],
+"already": [
+"аралашдыр"
+],
+"prev": "аралашдырыб",
+"next": "аралашдырыу"
+},
+{
+"kind": "garbled",
+"sid": 1783,
+"key": "аралатмакълыкъ",
+"word": "аралашмакълыкъ",
+"why": "order_break",
+"page": 71,
+"corpus": [
+"аралашмакълыкъ"
+],
+"already": [
+"аралашмакълыкъ"
+],
+"prev": "аралашдырыу",
+"next": "аралашыб"
+},
+{
+"kind": "garbled",
+"sid": 1785,
+"key": "аралатыргъа",
+"word": "аралашыргъа",
+"why": "order_break",
+"page": 71,
+"corpus": [
+"аралаш1"
+],
+"already": [
+"аралаш1"
+],
+"prev": "аралашыб",
+"next": "аралашыу"
+},
+{
+"kind": "garbled",
+"sid": 1875,
+"key": "аркъалау",
+"word": "аркьалау",
+"why": "order_break",
+"page": 74,
+"corpus": [
+"аркъалау"
+],
+"already": [
+"аркъалау"
+],
+"prev": "аркъалатыу",
+"next": "аркъалашмакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 2208,
+"key": "аталыргъа",
+"word": "ашалыргъа",
+"why": "order_break",
+"page": 87,
+"corpus": [
+"атал"
+],
+"already": [],
+"prev": "атылыкъ",
+"next": "аталыу"
+},
+{
+"kind": "garbled",
+"sid": 2209,
+"key": "аталыу",
+"word": "ашалыу",
+"why": "order_break",
+"page": 87,
+"corpus": [
+"аталыу"
+],
+"already": [],
+"prev": "аталыргъа",
+"next": "атамакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 2861,
+"key": "аякълатыргъа",
+"word": "аякълашыргъа",
+"why": "order_break",
+"page": 107,
+"corpus": [
+"аякълаш"
+],
+"already": [
+"аякълаш"
+],
+"prev": "аякълашмакълыкъ",
+"next": "аякълы"
+},
+{
+"kind": "garbled",
+"sid": 3126,
+"key": "балдыргъан",
+"word": "балдыргьан",
+"why": "order_break",
+"page": 116,
+"corpus": [
+"балдыргъан"
+],
+"already": [
+"балдыргъан"
+],
+"prev": "балдыраджюз",
+"next": "бал"
+},
+{
+"kind": "garbled",
+"sid": 3761,
+"key": "библнотекачы",
+"word": "библиотекачы",
+"why": "order_break",
+"page": 140,
+"corpus": [
+"библиотекачы"
+],
+"already": [
+"библиотекачы"
+],
+"prev": "библиотека",
+"next": "библия"
+},
+{
+"kind": "garbled",
+"sid": 4342,
+"key": "бугъой",
+"word": "бугьой",
+"why": "order_break",
+"page": 165,
+"corpus": [
+"бугъой"
+],
+"already": [
+"бугъой"
+],
+"prev": "бугъей",
+"next": "бугъоу"
+},
+{
+"kind": "garbled",
+"sid": 4343,
+"key": "бугъоу",
+"word": "бугьоу",
+"why": "order_break",
+"page": 165,
+"corpus": [
+"бугъоу"
+],
+"already": [
+"бугъоу"
+],
+"prev": "бугъой",
+"next": "богъоуларгъа"
+},
+{
+"kind": "garbled",
+"sid": 6534,
+"key": "дыбылдатыу",
+"word": "дыбылдашыу",
+"why": "order_break",
+"page": 211,
+"corpus": [
+"дыбылдашыу"
+],
+"already": [
+"дыбылдашыу"
+],
+"prev": "дыбылдатыргъа",
+"next": "дыбыл"
+},
+{
+"kind": "garbled",
+"sid": 6542,
+"key": "дыбырдатыу",
+"word": "дыбырдашыу",
+"why": "order_break",
+"page": 211,
+"corpus": [
+"дыбырдашыу"
+],
+"already": [
+"дыбырдашыу"
+],
+"prev": "дыбырдатыргъа",
+"next": "дыбыр"
+},
+{
+"kind": "garbled",
+"sid": 6552,
+"key": "дыбыртлатыу",
+"word": "дыбыртлашыу",
+"why": "order_break",
+"page": 211,
+"corpus": [
+"дыбыртлашыу"
+],
+"already": [
+"дыбыртлашыу"
+],
+"prev": "дыбыртлатыргъа",
+"next": "дыгалас"
+},
+{
+"kind": "garbled",
+"sid": 6973,
+"key": "джалгъашдырыргъа",
+"word": "джалгьашдырыргъа",
+"why": "order_break",
+"page": 221,
+"corpus": [
+"jалгъашдыр"
+],
+"already": [
+"jалгъашдыр"
+],
+"prev": "джалгъашдыртыу",
+"next": "джалгъашдырыу"
+},
+{
+"kind": "garbled",
+"sid": 6974,
+"key": "джалгъашдырыу",
+"word": "джалгьашдырыу",
+"why": "order_break",
+"page": 221,
+"corpus": [
+"jалгъашдырыу"
+],
+"already": [
+"jалгъашдырыу"
+],
+"prev": "джалгъашдырыргъа",
+"next": "джалгъатмакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 6975,
+"key": "джалгъатмакълыкъ",
+"word": "джалгъашмакълыкъ",
+"why": "order_break",
+"page": 221,
+"corpus": [
+"jалгъашмакълыкъ"
+],
+"already": [
+"jалгъашмакълыкъ"
+],
+"prev": "джалгъашдырыу",
+"next": "джалгъашынмакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 7125,
+"key": "джанлатмакълыкъ",
+"word": "джанлашмакълыкъ",
+"why": "order_break",
+"page": 225,
+"corpus": [
+"jанлашмакълыкъ"
+],
+"already": [
+"jанлашмакълыкъ"
+],
+"prev": "джанлаусуз",
+"next": "джанлашыргъа"
+},
+{
+"kind": "garbled",
+"sid": 7546,
+"key": "джаулатдырмакълыкъ",
+"word": "джаулашдырмакълыкъ",
+"why": "order_break",
+"page": 236,
+"corpus": [
+"jаулашдырмакълыкъ"
+],
+"already": [
+"jаулашдырмакълыкъ"
+],
+"prev": "джаулаучулукъ",
+"next": "джаулатдырыргъа"
+},
+{
+"kind": "garbled",
+"sid": 7547,
+"key": "джаулатдырыргъа",
+"word": "джаулашдырыргъа",
+"why": "order_break",
+"page": 236,
+"corpus": [
+"jаулашдыр"
+],
+"already": [
+"jаулашдыр"
+],
+"prev": "джаулатдырмакълыкъ",
+"next": "джаулашдырыу"
+},
+{
+"kind": "garbled",
+"sid": 7549,
+"key": "джаулатмакълыкъ",
+"word": "джаулашмакълыкъ",
+"why": "order_break",
+"page": 236,
+"corpus": [
+"jаулашмакълыкъ"
+],
+"already": [
+"jаулашмакълыкъ"
+],
+"prev": "джаулашдырыу",
+"next": "джаулатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 7550,
+"key": "джаулатыргъа",
+"word": "джаулашыргъа",
+"why": "order_break",
+"page": 236,
+"corpus": [
+"jаулаш"
+],
+"already": [
+"jаулаш"
+],
+"prev": "джаулатмакълыкъ",
+"next": "джаулашыу"
+},
+{
+"kind": "garbled",
+"sid": 7652,
+"key": "джаякълатыу",
+"word": "джаякьлатыу",
+"why": "order_break",
+"page": 239,
+"corpus": [
+"jаякълатыу"
+],
+"already": [
+"jаякълатыу"
+],
+"prev": "джаякълатыргъа",
+"next": "джаякълау"
+},
+{
+"kind": "garbled",
+"sid": 7655,
+"key": "джаякълашыргъа",
+"word": "джаякьлашыргъа",
+"why": "order_break",
+"page": 239,
+"corpus": [
+"jаякълаш"
+],
+"already": [
+"jаякълаш"
+],
+"prev": "джаякълатмакълыкъ",
+"next": "джаякълатыу"
+},
+{
+"kind": "garbled",
+"sid": 7916,
+"key": "джёнетирге",
+"word": "дженеширге",
+"why": "order_break",
+"page": 246,
+"corpus": [
+"jёнеш"
+],
+"already": [
+"jёнеш"
+],
+"prev": "джёнеу",
+"next": "джёнешиу"
+},
+{
+"kind": "garbled",
+"sid": 7980,
+"key": "джибитирге",
+"word": "джибиширге",
+"why": "order_break",
+"page": 248,
+"corpus": [
+"jибиш"
+],
+"already": [
+"jибиш"
+],
+"prev": "джибиу",
+"next": "джибишиу"
+},
+{
+"kind": "garbled",
+"sid": 8180,
+"key": "джоралатмакълыкъ",
+"word": "джоралашмакълыкъ",
+"why": "order_break",
+"page": 253,
+"corpus": [
+"jоралашмакълыкъ"
+],
+"already": [
+"jоралашмакълыкъ"
+],
+"prev": "джоралау",
+"next": "джоралатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 8181,
+"key": "джоралатыргъа",
+"word": "джоралашыргъа",
+"why": "order_break",
+"page": 253,
+"corpus": [
+"jоралаш"
+],
+"already": [
+"jоралаш"
+],
+"prev": "джоралатмакълыкъ",
+"next": "джоралашыу"
+},
+{
+"kind": "garbled",
+"sid": 8546,
+"key": "джууулдатыргъа",
+"word": "джууулдашыргъа",
+"why": "order_break",
+"page": 261,
+"corpus": [
+"jууулдаш"
+],
+"already": [
+"jууулдаш"
+],
+"prev": "джууулдашмакълыкъ",
+"next": "джууулдашыу"
+},
+{
+"kind": "garbled",
+"sid": 8861,
+"key": "джырылдатыргъа",
+"word": "джырылдашыргъа",
+"why": "order_break",
+"page": 269,
+"corpus": [
+"jырылдаш"
+],
+"already": [
+"jырылдаш"
+],
+"prev": "джырылдауукъ",
+"next": "джырылдашыу"
+},
+{
+"kind": "garbled",
+"sid": 9174,
+"key": "ёпкелетиу",
+"word": "епкелешиу",
+"why": "order_break",
+"page": 279,
+"corpus": [
+"ёпкелешиу"
+],
+"already": [
+"ёпкелешиу"
+],
+"prev": "ёпкелетирге",
+"next": "ёпкелешиучю"
+},
+{
+"kind": "garbled",
+"sid": 9313,
+"key": "ёчешеиз",
+"word": "ечешсиз",
+"why": "order_break",
+"page": 282,
+"corpus": [
+"ёчешсиз"
+],
+"already": [
+"ёчешсиз"
+],
+"prev": "ёчешмеклик",
+"next": "ёчешсизлик"
+},
+{
+"kind": "garbled",
+"sid": 9953,
+"key": "иймеисинирге",
+"word": "ийменсинирге",
+"why": "order_break",
+"page": 298,
+"corpus": [
+"ийменсин"
+],
+"already": [
+"ийменсин"
+],
+"prev": "ийменсиндириу",
+"next": "ийменсиниу"
+},
+{
+"kind": "garbled",
+"sid": 9965,
+"key": "ийнакълау",
+"word": "ийнакьлау",
+"why": "order_break",
+"page": 298,
+"corpus": [
+"ийнакълау"
+],
+"already": [
+"ийнакълау"
+],
+"prev": "ийнакълатыу",
+"next": "ийнакълатдырыргъа"
+},
+{
+"kind": "garbled",
+"sid": 9966,
+"key": "ийнакълатдырыргъа",
+"word": "ийнакълашдырыргъа",
+"why": "order_break",
+"page": 298,
+"corpus": [
+"ийнакълашдыр"
+],
+"already": [
+"ийнакълашдыр"
+],
+"prev": "ийнакълау",
+"next": "ийнакълатдырыу"
+},
+{
+"kind": "garbled",
+"sid": 9967,
+"key": "ийнакълатдырыу",
+"word": "ийнакълашдырыу",
+"why": "order_break",
+"page": 298,
+"corpus": [
+"ийнакълашдырыу"
+],
+"already": [
+"ийнакълашдырыу"
+],
+"prev": "ийнакълатдырыргъа",
+"next": "ийнакълатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 9968,
+"key": "ийнакълатыргъа",
+"word": "ийнакълашыргъа",
+"why": "order_break",
+"page": 298,
+"corpus": [
+"ийнакълаш"
+],
+"already": [
+"ийнакълаш"
+],
+"prev": "ийнакълатдырыу",
+"next": "ийнакълашыу"
+},
+{
+"kind": "garbled",
+"sid": 11153,
+"key": "кёзюулетдирирге",
+"word": "кезюулешдирирге",
+"why": "order_break",
+"page": 338,
+"corpus": [
+"кёзюулешдир"
+],
+"already": [
+"кёзюулешдир"
+],
+"prev": "кёзюулеу",
+"next": "кёзюулешдириу"
+},
+{
+"kind": "garbled",
+"sid": 11156,
+"key": "кёзюулетиу",
+"word": "кезюулешиу",
+"why": "order_break",
+"page": 338,
+"corpus": [
+"кёзюулешиу"
+],
+"already": [
+"кёзюулешиу"
+],
+"prev": "кёзюулетирге",
+"next": "кёзюулю"
+},
+{
+"kind": "garbled",
+"sid": 12250,
+"key": "кюретдирирге",
+"word": "кюрешдирирге",
+"why": "order_break",
+"page": 365,
+"corpus": [
+"кюрешдир"
+],
+"already": [
+"кюрешдир"
+],
+"prev": "кюреш",
+"next": "кюретдириу"
+},
+{
+"kind": "garbled",
+"sid": 12251,
+"key": "кюретдириу",
+"word": "кюрешдириу",
+"why": "order_break",
+"page": 365,
+"corpus": [
+"кюрешдириу"
+],
+"already": [
+"кюрешдириу"
+],
+"prev": "кюретдирирге",
+"next": "кюрешдирмеклик"
+},
+{
+"kind": "garbled",
+"sid": 12255,
+"key": "кюретирге",
+"word": "кюреширге",
+"why": "order_break",
+"page": 365,
+"corpus": [
+"кюреш1"
+],
+"already": [
+"кюреш1"
+],
+"prev": "кюрешдиртиу",
+"next": "кюрешиу"
+},
+{
+"kind": "garbled",
+"sid": 12373,
+"key": "къабартыча",
+"word": "кьабартыча",
+"why": "order_break",
+"page": 369,
+"corpus": [
+"къабартыча"
+],
+"already": [
+"къабартыча"
+],
+"prev": "къабартылы",
+"next": "къабарты"
+},
+{
+"kind": "garbled",
+"sid": 12431,
+"key": "къабындыртыргъа",
+"word": "кьабындыртыргъа",
+"why": "order_break",
+"page": 370,
+"corpus": [
+"къабындырт"
+],
+"already": [
+"къабындырт"
+],
+"prev": "къабындыртмакълыкъ",
+"next": "къабыкдыртыу"
+},
+{
+"kind": "garbled",
+"sid": 12674,
+"key": "къайнау",
+"word": "кьайнау",
+"why": "order_break",
+"page": 378,
+"corpus": [
+"къайнау"
+],
+"already": [
+"къайнау"
+],
+"prev": "къайнатыучу",
+"next": "къайнатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 12675,
+"key": "къайнатыргъа",
+"word": "къайнашыргъа",
+"why": "order_break",
+"page": 378,
+"corpus": [
+"къайнаш"
+],
+"already": [
+"къайнаш"
+],
+"prev": "къайнау",
+"next": "къайнашыу"
+},
+{
+"kind": "garbled",
+"sid": 13215,
+"key": "къартгуна",
+"word": "кьартгуна",
+"why": "order_break",
+"page": 396,
+"corpus": [
+"къартгуна"
+],
+"already": [
+"къартгуна"
+],
+"prev": "къарталы",
+"next": "къартгуналыкъ"
+},
+{
+"kind": "garbled",
+"sid": 13293,
+"key": "къарыулатыргъа",
+"word": "къарыулашыргъа",
+"why": "order_break",
+"page": 398,
+"corpus": [
+"къарыулаш"
+],
+"already": [
+"къарыулаш"
+],
+"prev": "къарыулашмакълыкъ",
+"next": "къарыулашыу"
+},
+{
+"kind": "garbled",
+"sid": 13414,
+"key": "къатышдырыргъа",
+"word": "кьатышдырыргъа",
+"why": "order_break",
+"page": 402,
+"corpus": [
+"къатышдыр"
+],
+"already": [
+"къатышдыр"
+],
+"prev": "къатышдырылыу",
+"next": "къатышдырьгу"
+},
+{
+"kind": "garbled",
+"sid": 13528,
+"key": "къашаныргъа",
+"word": "кьашаныргъа",
+"why": "order_break",
+"page": 405,
+"corpus": [
+"къашан"
+],
+"already": [
+"къашан"
+],
+"prev": "кьашанмакълыкъ",
+"next": "къашаныу"
+},
+{
+"kind": "garbled",
+"sid": 13529,
+"key": "къашаныу",
+"word": "кьашаныу",
+"why": "order_break",
+"page": 405,
+"corpus": [
+"къашаныу"
+],
+"already": [
+"къашаныу"
+],
+"prev": "къашаныргъа",
+"next": "къаш"
+},
+{
+"kind": "garbled",
+"sid": 13679,
+"key": "къолайлатыргъа",
+"word": "къолайлашыргъа",
+"why": "order_break",
+"page": 411,
+"corpus": [
+"къолайлаш"
+],
+"already": [
+"къолайлаш"
+],
+"prev": "къолайлау",
+"next": "къолайлашыу"
+},
+{
+"kind": "garbled",
+"sid": 13845,
+"key": "къоруулау",
+"word": "кьоруулау",
+"why": "order_break",
+"page": 416,
+"corpus": [
+"къоруулау"
+],
+"already": [
+"къоруулау"
+],
+"prev": "къоруулатыу",
+"next": "къоруулаучу"
+},
+{
+"kind": "garbled",
+"sid": 13846,
+"key": "къоруулаучу",
+"word": "кьоруулаучу",
+"why": "order_break",
+"page": 416,
+"corpus": [
+"къоруулаучу"
+],
+"already": [
+"къоруулаучу"
+],
+"prev": "къоруулау",
+"next": "къоруулатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 13847,
+"key": "къоруулатыргъа",
+"word": "къоруулашыргъа",
+"why": "order_break",
+"page": 416,
+"corpus": [
+"къоруулаш"
+],
+"already": [
+"къоруулаш"
+],
+"prev": "къоруулаучу",
+"next": "къоруулашыу"
+},
+{
+"kind": "garbled",
+"sid": 13945,
+"key": "къоянчы",
+"word": "кьоянчы",
+"why": "order_break",
+"page": 419,
+"corpus": [
+"къоянчы"
+],
+"already": [
+"къоянчы"
+],
+"prev": "къоянчакъ",
+"next": "къоянчылыкъ"
+},
+{
+"kind": "garbled",
+"sid": 14104,
+"key": "къурашдырылыргьа",
+"word": "кьурашдырылыргъа",
+"why": "order_break",
+"page": 424,
+"corpus": [
+"къурашдырылыргъа"
+],
+"already": [
+"къурашдырылыргъа"
+],
+"prev": "къурашдырмакълыкъ",
+"next": "къурашдырылыу"
+},
+{
+"kind": "garbled",
+"sid": 14105,
+"key": "къурашдырылыу",
+"word": "кьурашдырылыу",
+"why": "order_break",
+"page": 424,
+"corpus": [
+"къурашдырылыу"
+],
+"already": [
+"къурашдырылыу"
+],
+"prev": "къурашдырылыргьа",
+"next": "къуратдырыргъа"
+},
+{
+"kind": "garbled",
+"sid": 14106,
+"key": "къуратдырыргъа",
+"word": "къурашдырыргъа",
+"why": "order_break",
+"page": 424,
+"corpus": [
+"къурашдыр"
+],
+"already": [
+"къурашдыр"
+],
+"prev": "къурашдырылыу",
+"next": "къурашдырыу"
+},
+{
+"kind": "garbled",
+"sid": 14107,
+"key": "къурашдырыу",
+"word": "кьурашдырыу",
+"why": "order_break",
+"page": 424,
+"corpus": [
+"къурашдырыу"
+],
+"already": [
+"къурашдырыу"
+],
+"prev": "къуратдырыргъа",
+"next": "къуратыргъа"
+},
+{
+"kind": "garbled",
+"sid": 14108,
+"key": "къуратыргъа",
+"word": "къурашыргъа",
+"why": "order_break",
+"page": 424,
+"corpus": [
+"къураш"
+],
+"already": [
+"къураш"
+],
+"prev": "къурашдырыу",
+"next": "къурашыу"
+},
+{
+"kind": "garbled",
+"sid": 14156,
+"key": "кьуртха",
+"word": "кьуртха",
+"why": "order_break",
+"page": 425,
+"corpus": [
+"къуртха"
+],
+"already": [
+"къуртха"
+],
+"prev": "къурту",
+"next": "къуртхалыкъ"
+},
+{
+"kind": "garbled",
+"sid": 14213,
+"key": "къурушдурулургъа",
+"word": "кьурушдурулургъа",
+"why": "order_break",
+"page": 427,
+"corpus": [
+"къурушдурул"
+],
+"already": [
+"къурушдурул"
+],
+"prev": "къурушдуртуу",
+"next": "къурушдурулуу"
+},
+{
+"kind": "garbled",
+"sid": 14214,
+"key": "къурушдурулуу",
+"word": "кьурушдурулуу",
+"why": "order_break",
+"page": 427,
+"corpus": [
+"къурушдурулуу"
+],
+"already": [
+"къурушдурулуу"
+],
+"prev": "къурушдурулургъа",
+"next": "къурутдурургъа"
+},
+{
+"kind": "garbled",
+"sid": 14215,
+"key": "къурутдурургъа",
+"word": "къурушдурургъа",
+"why": "order_break",
+"page": 427,
+"corpus": [
+"къурушдур"
+],
+"already": [
+"къурушдур"
+],
+"prev": "къурушдурулуу",
+"next": "къурутдуруу"
+},
+{
+"kind": "garbled",
+"sid": 14216,
+"key": "къурутдуруу",
+"word": "къурушдуруу",
+"why": "order_break",
+"page": 427,
+"corpus": [
+"къурушдуруу"
+],
+"already": [
+"къурушдуруу"
+],
+"prev": "къурутдурургъа",
+"next": "къурутмакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 14217,
+"key": "къурутмакълыкъ",
+"word": "къурушмакълыкъ",
+"why": "order_break",
+"page": 427,
+"corpus": [
+"къурушмакълыкъ1"
+],
+"already": [
+"къурушмакълыкъ1"
+],
+"prev": "къурутдуруу",
+"next": "къурутмакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 14218,
+"key": "къурутмакълыкъ",
+"word": "къурушмакълыкъ",
+"why": "order_break",
+"page": 427,
+"corpus": [
+"къурушмакълыкъ2"
+],
+"already": [
+"къурушмакълыкъ2"
+],
+"prev": "къурутмакълыкъ",
+"next": "къурутургъа"
+},
+{
+"kind": "garbled",
+"sid": 14220,
+"key": "къурутургъа",
+"word": "къурушургъа",
+"why": "order_break",
+"page": 427,
+"corpus": [
+"къуруш2"
+],
+"already": [
+"къуруш2"
+],
+"prev": "къурутургъа",
+"next": "къурутуу"
+},
+{
+"kind": "garbled",
+"sid": 14228,
+"key": "къурчланыу",
+"word": "кьурчланыу",
+"why": "order_break",
+"page": 428,
+"corpus": [
+"къурчланыу"
+],
+"already": [
+"къурчланыу"
+],
+"prev": "къурчланыргъа",
+"next": "къурчлукъ"
+},
+{
+"kind": "garbled",
+"sid": 14340,
+"key": "къууалау",
+"word": "кьууалау",
+"why": "order_break",
+"page": 430,
+"corpus": [
+"къууалау"
+],
+"already": [
+"къууалау"
+],
+"prev": "кьууалатыу",
+"next": "кьууалаучу"
+},
+{
+"kind": "garbled",
+"sid": 14461,
+"key": "къучакълатмакълыкъ",
+"word": "къучакълашмакълыкъ",
+"why": "order_break",
+"page": 433,
+"corpus": [
+"къучакълашмакълыкъ"
+],
+"already": [
+"къучакълашмакълыкъ"
+],
+"prev": "къучакълашдырыу",
+"next": "къучакълатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 14508,
+"key": "къыдыртыу",
+"word": "кьыдыртыу",
+"why": "order_break",
+"page": 434,
+"corpus": [
+"къыдыртыу"
+],
+"already": [
+"къыдыртыу"
+],
+"prev": "къыдыртыргъа",
+"next": "къыдырыргъа"
+},
+{
+"kind": "garbled",
+"sid": 14509,
+"key": "къыдырыргъа",
+"word": "кьыдырыргъа",
+"why": "order_break",
+"page": 434,
+"corpus": [
+"къыдыр"
+],
+"already": [
+"къыдыр"
+],
+"prev": "къыдыртыу",
+"next": "къдырышыргъа"
+},
+{
+"kind": "garbled",
+"sid": 14683,
+"key": "къыйнашыу",
+"word": "кьыйнашыу",
+"why": "order_break",
+"page": 440,
+"corpus": [
+"къыйнашыу"
+],
+"already": [
+"къыйнашыу"
+],
+"prev": "къыйнашыргъа",
+"next": "къыйпаймакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 14685,
+"key": "къыйнайтыргъа",
+"word": "къыйпайтыргъа",
+"why": "order_break",
+"page": 440,
+"corpus": [
+"къыйпайт"
+],
+"already": [
+"къыйпайт"
+],
+"prev": "къыйпаймакълыкъ",
+"next": "къыйпайыргъа"
+},
+{
+"kind": "garbled",
+"sid": 14690,
+"key": "къыйпалакыргъа",
+"word": "къыйпаланыргъа",
+"why": "order_break",
+"page": 440,
+"corpus": [
+"къыйпалан1"
+],
+"already": [
+"къыйпалан1"
+],
+"prev": "къыйпаланмакълыкъ",
+"next": "къыйпаланыу"
+},
+{
+"kind": "garbled",
+"sid": 14693,
+"key": "къыйпалау",
+"word": "кьыйпалау",
+"why": "order_break",
+"page": 440,
+"corpus": [
+"къыйпалау"
+],
+"already": [
+"къыйпалау"
+],
+"prev": "къыйпаларгъа",
+"next": "къыйпалыргьа"
+},
+{
+"kind": "garbled",
+"sid": 14694,
+"key": "къыйпалыргьа",
+"word": "кьыйпалыргъа",
+"why": "order_break",
+"page": 440,
+"corpus": [
+"къыйпалыргъа"
+],
+"already": [
+"къыйпалыргъа"
+],
+"prev": "къыйпалау",
+"next": "къыйнамакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 14701,
+"key": "къыйпау",
+"word": "кьыйпау",
+"why": "order_break",
+"page": 440,
+"corpus": [
+"къыйпау"
+],
+"already": [
+"къыйпау"
+],
+"prev": "кьыйпатыу",
+"next": "къыйпатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 14908,
+"key": "къынгырланыу",
+"word": "кьынгырланыу",
+"why": "order_break",
+"page": 445,
+"corpus": [
+"къынгырланыу"
+],
+"already": [
+"къынгырланыу"
+],
+"prev": "къынгырланыб",
+"next": "къынгыр"
+},
+{
+"kind": "garbled",
+"sid": 19120,
+"key": "мугурлатыргъа",
+"word": "мугурлашыргъа",
+"why": "order_break",
+"page": 471,
+"corpus": [
+"мугурлаш"
+],
+"already": [
+"мугурлаш"
+],
+"prev": "мугурлашмакьлыкъ",
+"next": "мугурлашыу"
+},
+{
+"kind": "garbled",
+"sid": 22039,
+"key": "самаркъаулау",
+"word": "самаркьаулау",
+"why": "order_break",
+"page": 538,
+"corpus": [
+"самаркъаулау"
+],
+"already": [
+"самаркъаулау"
+],
+"prev": "самаркъаулатыу",
+"next": "самаркъаулатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 22040,
+"key": "самаркъаулатыргъа",
+"word": "самаркъаулашыргъа",
+"why": "order_break",
+"page": 538,
+"corpus": [
+"самаркъаулаш"
+],
+"already": [
+"самаркъаулаш"
+],
+"prev": "самаркъаулау",
+"next": "самаркъаулашыу"
+},
+{
+"kind": "garbled",
+"sid": 22147,
+"key": "сансызлыкъ",
+"word": "сансызлыкь",
+"why": "order_break",
+"page": 540,
+"corpus": [
+"сансызлыкъ"
+],
+"already": [
+"сансызлыкъ"
+],
+"prev": "сансызлау",
+"next": "сансыз"
+},
+{
+"kind": "garbled",
+"sid": 22347,
+"key": "саулукъсуз",
+"word": "саулукьсуз",
+"why": "order_break",
+"page": 545,
+"corpus": [
+"саулукъсуз"
+],
+"already": [
+"саулукъсуз"
+],
+"prev": "саулукъ",
+"next": "саулукъсузлукъ"
+},
+{
+"kind": "garbled",
+"sid": 22718,
+"key": "серметдирирге",
+"word": "сермешдирирге",
+"why": "order_break",
+"page": 554,
+"corpus": [
+"сермешдир"
+],
+"already": [
+"сермешдир"
+],
+"prev": "сермеш",
+"next": "сермешдириу"
+},
+{
+"kind": "garbled",
+"sid": 22720,
+"key": "серметдирмеклик",
+"word": "сермешдирмеклик",
+"why": "order_break",
+"page": 554,
+"corpus": [
+"сермешдирмеклик"
+],
+"already": [
+"сермешдирмеклик"
+],
+"prev": "сермешдириу",
+"next": "сермешдиртирге"
+},
+{
+"kind": "garbled",
+"sid": 23226,
+"key": "сопалатыу",
+"word": "сопалашыу",
+"why": "order_break",
+"page": 566,
+"corpus": [
+"сопалашыу"
+],
+"already": [
+"сопалашыу"
+],
+"prev": "сопалатыргъа",
+"next": "соппа"
+},
+{
+"kind": "garbled",
+"sid": 23277,
+"key": "соруулатыргъа",
+"word": "соруулашыргъа",
+"why": "order_break",
+"page": 568,
+"corpus": [
+"соруулаш"
+],
+"already": [
+"соруулаш"
+],
+"prev": "соруулау",
+"next": "соруулу"
+},
+{
+"kind": "garbled",
+"sid": 23682,
+"key": "сууушуу",
+"word": "сууутуу",
+"why": "order_break",
+"page": 577,
+"corpus": [
+"сууушуу"
+],
+"already": [],
+"prev": "сууутургъа",
+"next": "суууу"
+},
+{
+"kind": "garbled",
+"sid": 24149,
+"key": "сыфатсызлыкъ",
+"word": "сыфатсызлыкь",
+"why": "order_break",
+"page": 587,
+"corpus": [
+"сыфатсызлыкъ"
+],
+"already": [
+"сыфатсызлыкъ"
+],
+"prev": "сыфатсыз",
+"next": "сыфат"
+},
+{
+"kind": "garbled",
+"sid": 24369,
+"key": "таба",
+"word": "шаба",
+"why": "order_break",
+"page": 593,
+"corpus": [
+"таба1"
+],
+"already": [],
+"prev": "таб",
+"next": "таба"
+},
+{
+"kind": "garbled",
+"sid": 24370,
+"key": "таба",
+"word": "шаба",
+"why": "order_break",
+"page": 593,
+"corpus": [
+"таба2"
+],
+"already": [],
+"prev": "таба",
+"next": "табагъа"
+},
+{
+"kind": "garbled",
+"sid": 24639,
+"key": "талатмакълыкъ",
+"word": "талашмакълыкъ",
+"why": "order_break",
+"page": 599,
+"corpus": [
+"талашмакълыкъ"
+],
+"already": [
+"талашмакълыкъ"
+],
+"prev": "талашдырыу",
+"next": "талатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 24640,
+"key": "талатыргъа",
+"word": "талашыргъа",
+"why": "order_break",
+"page": 599,
+"corpus": [
+"талаш"
+],
+"already": [
+"талаш"
+],
+"prev": "талатмакълыкъ",
+"next": "талашыу"
+},
+{
+"kind": "garbled",
+"sid": 24718,
+"key": "тамамлатыргъа",
+"word": "тамамлашыргъа",
+"why": "order_break",
+"page": 601,
+"corpus": [
+"тамамлаш"
+],
+"already": [
+"тамамлаш"
+],
+"prev": "тамамлаучу",
+"next": "тамамлашыу"
+},
+{
+"kind": "garbled",
+"sid": 24797,
+"key": "танка",
+"word": "тапка",
+"why": "order_break",
+"page": 602,
+"corpus": [
+"танка"
+],
+"already": [],
+"prev": "танк",
+"next": "танкачы"
+},
+{
+"kind": "garbled",
+"sid": 25719,
+"key": "тёбелетирге",
+"word": "тебелеширге",
+"why": "order_break",
+"page": 626,
+"corpus": [
+"тёбелеш"
+],
+"already": [
+"тёбелеш"
+],
+"prev": "тёбелеу",
+"next": "тёбелешиу"
+},
+{
+"kind": "garbled",
+"sid": 26558,
+"key": "топалатдырыргъа",
+"word": "топалашдырыргъа",
+"why": "order_break",
+"page": 645,
+"corpus": [
+"топалашдыр"
+],
+"already": [
+"топалашдыр"
+],
+"prev": "топалау",
+"next": "топалатдырыу"
+},
+{
+"kind": "garbled",
+"sid": 26559,
+"key": "топалатдырыу",
+"word": "топалашдырыу",
+"why": "order_break",
+"page": 645,
+"corpus": [
+"топалашдырыу"
+],
+"already": [
+"топалашдырыу"
+],
+"prev": "топалатдырыргъа",
+"next": "топалатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 26596,
+"key": "топуракъбаш",
+"word": "топуракьбаш",
+"why": "order_break",
+"page": 646,
+"corpus": [
+"топуракъбаш"
+],
+"already": [
+"топуракъбаш"
+],
+"prev": "топуракъ",
+"next": "топуракълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 26907,
+"key": "туракълатдырыргъа",
+"word": "туракълашдырыргъа",
+"why": "order_break",
+"page": 652,
+"corpus": [
+"туракълашдыр"
+],
+"already": [
+"туракълашдыр"
+],
+"prev": "туракълау",
+"next": "туракълатдырыу"
+},
+{
+"kind": "garbled",
+"sid": 26908,
+"key": "туракълатдырыу",
+"word": "туракълашдырыу",
+"why": "order_break",
+"page": 652,
+"corpus": [
+"туракълашдырыу"
+],
+"already": [
+"туракълашдырыу"
+],
+"prev": "туракълатдырыргъа",
+"next": "туракълатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 26909,
+"key": "туракълатыргъа",
+"word": "туракълашыргъа",
+"why": "order_break",
+"page": 652,
+"corpus": [
+"туракълаш"
+],
+"already": [
+"туракълаш"
+],
+"prev": "туракълатдырыу",
+"next": "туракълашыу"
+},
+{
+"kind": "garbled",
+"sid": 26932,
+"key": "туркмеича",
+"word": "туркменча",
+"why": "order_break",
+"page": 652,
+"corpus": [
+"туркменча"
+],
+"already": [
+"туркменча"
+],
+"prev": "туркменли",
+"next": "туркъ"
+},
+{
+"kind": "garbled",
+"sid": 27020,
+"key": "тууайлатыргъа",
+"word": "тууайлашыргъа",
+"why": "order_break",
+"page": 656,
+"corpus": [
+"тууайлаш"
+],
+"already": [
+"тууайлаш"
+],
+"prev": "тууайлау",
+"next": "тууайлашыу"
+},
+{
+"kind": "garbled",
+"sid": 27165,
+"key": "тыкъдырыргъа",
+"word": "тыкьдырыргъа",
+"why": "order_break",
+"page": 659,
+"corpus": [
+"тыкъдыр"
+],
+"already": [
+"тыкъдыр"
+],
+"prev": "тыкъдыртыу",
+"next": "тыкъдырыу"
+},
+{
+"kind": "garbled",
+"sid": 27166,
+"key": "тыкъдырыу",
+"word": "тыкьдырыу",
+"why": "order_break",
+"page": 659,
+"corpus": [
+"тыкъдырыу"
+],
+"already": [
+"тыкъдырыу"
+],
+"prev": "тыкъдырыргъа",
+"next": "тыкъбочха"
+},
+{
+"kind": "garbled",
+"sid": 27185,
+"key": "тыкъырдатыу",
+"word": "тыкьырдатыу",
+"why": "order_break",
+"page": 660,
+"corpus": [
+"тыкъырдатыу"
+],
+"already": [
+"тыкъырдатыу"
+],
+"prev": "тыкъырдатыргъа",
+"next": "тыкъырдау"
+},
+{
+"kind": "garbled",
+"sid": 27186,
+"key": "тыкъырдау",
+"word": "тыкьырдау",
+"why": "order_break",
+"page": 660,
+"corpus": [
+"тыкъырдау"
+],
+"already": [
+"тыкъырдау"
+],
+"prev": "тыкъырдатыу",
+"next": "тыкъыр"
+},
+{
+"kind": "garbled",
+"sid": 27263,
+"key": "тынчлыкъсыз",
+"word": "тынчлыкьсыз",
+"why": "order_break",
+"page": 661,
+"corpus": [
+"тынчлыкъсыз1",
+"тынчлыкъсыз2"
+],
+"already": [
+"тынчлыкъсыз1",
+"тынчлыкъсыз2"
+],
+"prev": "тынчлыкъ",
+"next": "тынчлыкъсызлыкъ"
+},
+{
+"kind": "garbled",
+"sid": 27303,
+"key": "тылыр",
+"word": "тыпыр",
+"why": "order_break",
+"page": 662,
+"corpus": [
+"тыпыр"
+],
+"already": [
+"тыпыр"
+],
+"prev": "тыпыл",
+"next": "тыпырдамакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 27310,
+"key": "тыпырдатыргъа",
+"word": "тыпырдашыргъа",
+"why": "order_break",
+"page": 663,
+"corpus": [
+"тыпырдаш"
+],
+"already": [
+"тыпырдаш"
+],
+"prev": "тыпырдау",
+"next": "тыпырдашыу"
+},
+{
+"kind": "garbled",
+"sid": 28096,
+"key": "ууакълау",
+"word": "ууакьлау",
+"why": "order_break",
+"page": 688,
+"corpus": [
+"ууакълау"
+],
+"already": [
+"ууакълау"
+],
+"prev": "ууакълатыу",
+"next": "ууакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 28206,
+"key": "учхалауукъ",
+"word": "учхалауукь",
+"why": "order_break",
+"page": 691,
+"corpus": [
+"учхалауукъ"
+],
+"already": [
+"учхалауукъ"
+],
+"prev": "учхалау",
+"next": "учхалатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 28358,
+"key": "файдалатыу",
+"word": "файдалашыу",
+"why": "order_break",
+"page": 694,
+"corpus": [
+"файдалашыу"
+],
+"already": [
+"файдалашыу"
+],
+"prev": "файдалатыргъа",
+"next": "файдалы"
+},
+{
+"kind": "garbled",
+"sid": 29249,
+"key": "хыйласызлыкъ",
+"word": "хыйласызлыкь",
+"why": "order_break",
+"page": 714,
+"corpus": [
+"хыйласызлыкъ"
+],
+"already": [
+"хыйласызлыкъ"
+],
+"prev": "хыйласыз",
+"next": "хыйла"
+},
+{
+"kind": "garbled",
+"sid": 29386,
+"key": "хырылдауукъ",
+"word": "хырылдауукь",
+"why": "order_break",
+"page": 717,
+"corpus": [
+"хырылдауукъ"
+],
+"already": [
+"хырылдауукъ"
+],
+"prev": "хырылдау",
+"next": "хырылдатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 29388,
+"key": "хырылдатыу",
+"word": "хырылдашыу",
+"why": "order_break",
+"page": 717,
+"corpus": [
+"хырылдашыу"
+],
+"already": [
+"хырылдашыу"
+],
+"prev": "хырылдатыргъа",
+"next": "хырыс"
+},
+{
+"kind": "garbled",
+"sid": 30284,
+"key": "чулгъау",
+"word": "чулгьау",
+"why": "order_break",
+"page": 738,
+"corpus": [
+"чулгъау1",
+"чулгъау2"
+],
+"already": [
+"чулгъау1",
+"чулгъау2"
+],
+"prev": "чулгъатыу",
+"next": "чулгъашдырыргъа"
+},
+{
+"kind": "garbled",
+"sid": 30285,
+"key": "чулгъашдырыргъа",
+"word": "чулгьашдырыргъа",
+"why": "order_break",
+"page": 738,
+"corpus": [
+"чулгъашдыр"
+],
+"already": [
+"чулгъашдыр"
+],
+"prev": "чулгъау",
+"next": "чулгъатдырыу"
+},
+{
+"kind": "garbled",
+"sid": 30287,
+"key": "чулгъатмакълыкъ",
+"word": "чулгъашмакълыкъ",
+"why": "order_break",
+"page": 738,
+"corpus": [
+"чулгъашмакълыкъ"
+],
+"already": [
+"чулгъашмакълыкъ"
+],
+"prev": "чулгъатдырыу",
+"next": "чулгъатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 30288,
+"key": "чулгъатыргъа",
+"word": "чулгъашыргъа",
+"why": "order_break",
+"page": 738,
+"corpus": [
+"чулгъаш"
+],
+"already": [
+"чулгъаш"
+],
+"prev": "чулгъатмакълыкъ",
+"next": "чулгъатыу"
+},
+{
+"kind": "garbled",
+"sid": 30398,
+"key": "чыдамсызлыкъ",
+"word": "чыдамсызлыкь",
+"why": "order_break",
+"page": 742,
+"corpus": [
+"чыдамсызлыкъ"
+],
+"already": [
+"чыдамсызлыкъ"
+],
+"prev": "чыдамсыз",
+"next": "чыдам"
+},
+{
+"kind": "garbled",
+"sid": 30422,
+"key": "чыкъырдатдырыргъа",
+"word": "чыкьырдатдырыргъа",
+"why": "order_break",
+"page": 743,
+"corpus": [
+"чыкъырдатдыр"
+],
+"already": [
+"чыкъырдатдыр"
+],
+"prev": "чыкъырдаргъа",
+"next": "чыкъырдатдырыу"
+},
+{
+"kind": "garbled",
+"sid": 30423,
+"key": "чыкъырдатдырыу",
+"word": "чыкьырдатдырыу",
+"why": "order_break",
+"page": 743,
+"corpus": [
+"чыкъырдатдырыу"
+],
+"already": [
+"чыкъырдатдырыу"
+],
+"prev": "чыкъырдатдырыргъа",
+"next": "чыкъырдагмакълыкъ"
+},
+{
+"kind": "garbled",
+"sid": 30430,
+"key": "чыкъырт",
+"word": "чыкьырт",
+"why": "order_break",
+"page": 743,
+"corpus": [
+"чыкъырт2"
+],
+"already": [
+"чыкъырт2"
+],
+"prev": "чыкъырт",
+"next": "чыкъыртлы"
+},
+{
+"kind": "garbled",
+"sid": 31200,
+"key": "ызлатмакълыкъ",
+"word": "ызлашмакълыкъ",
+"why": "order_break",
+"page": 757,
+"corpus": [
+"ызлашмакълыкъ"
+],
+"already": [
+"ызлашмакълыкъ"
+],
+"prev": "ызлаучулукъ",
+"next": "ызлатыргъа"
+},
+{
+"kind": "garbled",
+"sid": 31201,
+"key": "ызлатыргъа",
+"word": "ызлашыргъа",
+"why": "order_break",
+"page": 757,
+"corpus": [
+"ызлаш"
+],
+"already": [
+"ызлаш"
+],
+"prev": "ызлатмакълыкъ",
+"next": "ызлашыу"
+},
+{
+"kind": "garbled",
+"sid": 31273,
+"key": "ынгырдатыргъа",
+"word": "ынгырдашыргъа",
+"why": "order_break",
+"page": 758,
+"corpus": [
+"ынгырдаш"
+],
+"already": [
+"ынгырдаш"
+],
+"prev": "ынгырдашмакълыкъ",
+"next": "ынгырдашыу"
+},
+{
+"kind": "garbled",
+"sid": 31284,
+"key": "ынгычхатыргъа",
+"word": "ынгычхашыргъа",
+"why": "order_break",
+"page": 759,
+"corpus": [
+"ынгычхаш"
+],
+"already": [
+"ынгычхаш"
+],
+"prev": "ынгычхатмакълыкъ",
+"next": "ынгычхатыу"
+},
+{
+"kind": "garbled",
+"sid": 31804,
+"key": "энлетирге",
+"word": "энлеширге",
+"why": "order_break",
+"page": 769,
+"corpus": [
+"энлет"
+],
+"already": [],
+"prev": "энлеу",
+"next": "энлетиу"
+},
+{
+"kind": "garbled",
+"sid": 31805,
+"key": "энлетиу",
+"word": "энлешиу",
+"why": "order_break",
+"page": 769,
+"corpus": [
+"энлетиу"
+],
+"already": [],
+"prev": "энлетирге",
+"next": "энлетмеклик"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 20762,
+"key": "паралатыргъа",
+"word": "паралашыргъа",
+"why": "merged_pair",
+"page": 511,
+"corpus": [
+"паралат"
+],
+"already": [],
+"pair": [
+20762,
+20763
+],
+"entry": "паралат"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 20763,
+"key": "паралатыргъа",
+"word": "паралашыргъа",
+"why": "merged_pair",
+"page": 511,
+"corpus": [
+"паралат"
+],
+"already": [],
+"pair": [
+20762,
+20763
+],
+"entry": "паралат"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 20764,
+"key": "паралатыу",
+"word": "паралашыу",
+"why": "merged_pair",
+"page": 511,
+"corpus": [
+"паралатыу"
+],
+"already": [],
+"pair": [
+20764,
+20765
+],
+"entry": "паралатыу"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 20765,
+"key": "паралатыу",
+"word": "паралашыу",
+"why": "merged_pair",
+"page": 511,
+"corpus": [
+"паралатыу"
+],
+"already": [],
+"pair": [
+20764,
+20765
+],
+"entry": "паралатыу"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 29788,
+"key": "чапыртыргъа",
+"word": "чапыршыргъа",
+"why": "merged_pair",
+"page": 727,
+"corpus": [
+"чапырт"
+],
+"already": [],
+"pair": [
+29788,
+29789
+],
+"entry": "чапырт"
+},
+{
+"kind": "garbled_or_ref",
+"sid": 29789,
+"key": "чапыртыргъа",
+"word": "чапыршыргъа",
+"why": "merged_pair",
+"page": 727,
+"corpus": [
+"чапырт"
+],
+"already": [],
+"pair": [
+29788,
+29789
+],
+"entry": "чапырт"
+},
+{
+"kind": "garbled",
+"sid": 1036,
+"key": "акъырынлатмакълыкъ",
+"word": "акъырынлашмакълыкъ",
+"why": "own_sh_form",
+"page": 46,
+"corpus": [
+"акъырынлашмакълыкъ"
+],
+"already": [
+"акъырынлашмакълыкъ"
+],
+"form": "акъырынлашыргъа"
+},
+{
+"kind": "garbled",
+"sid": 1526,
+"key": "анархиялыкъ",
+"word": "анархиялыкъ",
+"why": "s0a_copy",
+"page": 64,
+"corpus": [],
+"already": [],
+"twin": [
+1523
+]
+},
+{
+"kind": "garbled",
+"sid": 7163,
+"key": "джанында",
+"word": "джанында",
+"why": "s0a_copy",
+"page": 225,
+"corpus": [],
+"already": [],
+"twin": [
+7161
+]
+},
+{
+"kind": "garbled",
+"sid": 7239,
+"key": "джангыртындан",
+"word": "джангыртындан",
+"why": "s0a_copy",
+"page": 228,
+"corpus": [],
+"already": [],
+"twin": [
+7236
+]
+},
+{
+"kind": "garbled",
+"sid": 7928,
+"key": "джёрмеленмеклик",
+"word": "джермелешмеклик",
+"why": "s0a_copy",
+"page": 246,
+"corpus": [],
+"already": [],
+"twin": [
+7924
+]
+},
+{
+"kind": "garbled",
+"sid": 8193,
+"key": "джоргъалатыргъа",
+"word": "джоргъалашыргъа",
+"why": "recip_t_label",
+"page": 253,
+"corpus": [
+"jоргъалаш"
+],
+"already": [
+"jоргъалаш"
+]
+},
+{
+"kind": "garbled",
+"sid": 8714,
+"key": "джыламсыратыргъа",
+"word": "джыламсырашыргъа",
+"why": "recip_t_label",
+"page": 265,
+"corpus": [
+"jыламсыраш"
+],
+"already": [
+"jыламсыраш"
+]
+},
+{
+"kind": "garbled",
+"sid": 8750,
+"key": "джылтыратыргъа",
+"word": "джылтырашыргъа",
+"why": "recip_t_label",
+"page": 267,
+"corpus": [
+"jылтыраш"
+],
+"already": [
+"jылтыраш"
+]
+},
+{
+"kind": "garbled",
+"sid": 12526,
+"key": "къадаулатыргъа",
+"word": "къадаулашыргъа",
+"why": "recip_t_label",
+"page": 374,
+"corpus": [
+"къадаулаш"
+],
+"already": [
+"къадаулаш"
+]
+},
+{
+"kind": "garbled",
+"sid": 13038,
+"key": "къангкъылдатмакълыкъ",
+"word": "къангкъылдашмакълыкъ",
+"why": "s0a_copy",
+"page": 389,
+"corpus": [],
+"already": [],
+"twin": [
+13036
+]
+},
+{
+"kind": "garbled",
+"sid": 20759,
+"key": "паралатдырыргъа",
+"word": "паралашдырыргъа",
+"why": "s0a_copy",
+"page": 511,
+"corpus": [],
+"already": [],
+"twin": [
+20758
+]
+},
+{
+"kind": "garbled",
+"sid": 20761,
+"key": "паралатдырыу",
+"word": "паралашдырыу",
+"why": "s0a_copy",
+"page": 511,
+"corpus": [],
+"already": [],
+"twin": [
+20760
+]
+},
+{
+"kind": "garbled",
+"sid": 20767,
+"key": "паралау",
+"word": "паралау",
+"why": "s0a_copy",
+"page": 511,
+"corpus": [],
+"already": [],
+"twin": [
+20766
+]
+},
+{
+"kind": "garbled",
+"sid": 25085,
+"key": "таукеллетирге",
+"word": "таукеллеширге",
+"why": "recip_t_label",
+"page": 610,
+"corpus": [
+"таукеллеш"
+],
+"already": [
+"таукеллеш"
+]
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "азарлатыргъа",
+"word": "азарлашыргъа",
+"why": "s19_verified",
+"page": 27,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "айгъаксыу",
+"word": "айгъыр",
+"why": "s19_verified",
+"page": 31,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "айдаргъа",
+"word": "айдатыргъа",
+"why": "s19_verified",
+"page": 31,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "айырылышыу",
+"word": "айырыргъа",
+"why": "s19_verified",
+"page": 40,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "ахтларгъа",
+"word": "актларгъа",
+"why": "s19_verified",
+"page": 42,
+"column": "L",
+"verified": true
+},
+{
+"kind": "lost",
+"sid": null,
+"key": "",
+"word": "акъылланыргъа",
+"why": "s19_verified",
+"page": 45,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "акъырьшлатыргъа",
+"word": "акъырынлатыргъа",
+"why": "s19_verified",
+"page": 46,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "анткъаргъыш",
+"word": "ант-къаргъыш",
+"why": "s19_verified",
+"page": 66,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "аппа",
+"word": "аппа-акъ",
+"why": "s19_verified",
+"page": 69,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "аркъалатыргъа",
+"word": "аркъалашыргъа",
+"why": "s19_verified",
+"page": 74,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "асхтыу",
+"word": "асхтыу",
+"why": "s19_verified",
+"page": 82,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "беремени",
+"word": "берет",
+"why": "s19_verified",
+"page": 134,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "мелъхумлукъ",
+"word": "мелъхумлукъ",
+"why": "s19_verified",
+"page": 464,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "богъоуларгъа",
+"word": "богъоуларгъа",
+"why": "s19_verified",
+"page": 165,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "булутланыу",
+"word": "булутлу",
+"why": "s19_verified",
+"page": 168,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "гагарам",
+"word": "гагарак",
+"why": "s19_verified",
+"page": 181,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "гыбыдыш",
+"word": "гыбыр",
+"why": "s19_verified",
+"page": 192,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "демобилизацияланыу",
+"word": "демобилизацияларгъа",
+"why": "s19_verified",
+"page": 202,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "деменьили",
+"word": "деменьили",
+"why": "s19_verified",
+"page": 201,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "дууадаткъы",
+"word": "дууадакъ",
+"why": "s19_verified",
+"page": 210,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "дурусларгъа",
+"word": "дуруссуз",
+"why": "s19_verified",
+"page": 210,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джайыгъырга",
+"word": "джайыгъырга",
+"why": "s19_verified",
+"page": 218,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джаланлатыргъа",
+"word": "джаланлашыргъа",
+"why": "s19_verified",
+"page": 220,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джамлайтыргъа",
+"word": "джампайтыргъа",
+"why": "s19_verified",
+"page": 222,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джаныу",
+"word": "джаныуар",
+"why": "s19_verified",
+"page": 226,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "джашаргъа",
+"word": "джашасын",
+"why": "s19_verified",
+"page": 238,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джаякълатмакълыкъ",
+"word": "джаякълашмакълыкъ",
+"why": "s19_verified",
+"page": 239,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "джез",
+"word": "джезама",
+"why": "s19_verified",
+"page": 240,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "джёбелеучю",
+"word": "джебелеширге",
+"why": "s19_verified",
+"page": 246,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джёнетирге",
+"word": "дженеширге",
+"why": "s19_verified",
+"page": 246,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джибитирге",
+"word": "джибиширге",
+"why": "s19_verified",
+"page": 248,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "джунчутдурмакълыкъ",
+"word": "джунчутдурургъа",
+"why": "s19_verified",
+"page": 259,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джууулдатыргъа",
+"word": "джууулдашыргъа",
+"why": "s19_verified",
+"page": 261,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джыз",
+"word": "джыж",
+"why": "s19_verified",
+"page": 263,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "Джыланбаш",
+"word": "джыланлы",
+"why": "s19_verified",
+"page": 266,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "джыртхычлыкъ",
+"word": "джыртыкъ",
+"why": "s19_verified",
+"page": 269,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джырылдатыргъа",
+"word": "джырылдашыргъа",
+"why": "s19_verified",
+"page": 269,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "джкжлетиу",
+"word": "джюклетиу",
+"why": "s19_verified",
+"page": 271,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "ёзеклик",
+"word": "езеленирге",
+"why": "s19_verified",
+"page": 275,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "ёлчелетирге",
+"word": "елчелеширге",
+"why": "s19_verified",
+"page": 277,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "ёчешеиз",
+"word": "ечешсиз",
+"why": "s19_verified",
+"page": 282,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "законлау",
+"word": "законлу",
+"why": "s19_verified",
+"page": 285,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "зал",
+"word": "зап",
+"why": "s19_verified",
+"page": 287,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "зыка",
+"word": "зыккыл",
+"why": "s19_verified",
+"page": 291,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "ишленмегек",
+"word": "ишленмеген",
+"why": "s19_verified",
+"page": 310,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "келепенлекдирмеклик",
+"word": "келепенлендирмеклик",
+"why": "s19_verified",
+"page": 319,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "келишиулюлюк",
+"word": "келишиусюз",
+"why": "s19_verified",
+"page": 321,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "кир",
+"word": "кирбет",
+"why": "s19_verified",
+"page": 348,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "кюретирге",
+"word": "кюреширге",
+"why": "s19_verified",
+"page": 365,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "кючейирге",
+"word": "кюченирге",
+"why": "s19_verified",
+"page": 367,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "къайгъырыучу",
+"word": "къайгъысыз",
+"why": "s19_verified",
+"page": 377,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "къайнатыргъа",
+"word": "къайнашыргъа",
+"why": "s19_verified",
+"page": 378,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "къакъдырышыргъ",
+"word": "къакъдырышыргъа",
+"why": "s19_verified",
+"page": 380,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "къакланыргъа",
+"word": "къакланыргъа",
+"why": "s19_verified",
+"page": 380,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "къагъкъылдатыргъа",
+"word": "къангкъылдатыргъа",
+"why": "s19_verified",
+"page": 389,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "къарыулатыргъа",
+"word": "къарыулашыргъа",
+"why": "s19_verified",
+"page": 398,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "къозуучу",
+"word": "къозучу",
+"why": "s19_verified",
+"page": 409,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "кърал",
+"word": "къраллы",
+"why": "s19_verified",
+"page": 420,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "къуратдырыргъа",
+"word": "къурашдырыргъа",
+"why": "s19_verified",
+"page": 424,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "къуюлушуу",
+"word": "къуюм",
+"why": "s19_verified",
+"page": 433,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "къыйдырыу",
+"word": "къыйма",
+"why": "s19_verified",
+"page": 439,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "къыйпалакыргъа",
+"word": "къыйпаланыргъа",
+"why": "s19_verified",
+"page": 440,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "къыммакълыкь",
+"word": "къымп",
+"why": "s19_verified",
+"page": 444,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "минералогия",
+"word": "минерге",
+"why": "s19_verified",
+"page": 468,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "мугурлатыргъа",
+"word": "мугурлашыргъа",
+"why": "s19_verified",
+"page": 471,
+"column": "L",
+"verified": true
+},
+{
+"kind": "lost",
+"sid": null,
+"key": null,
+"word": "малтаргъа",
+"why": "s19_verified",
+"page": 458,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "нечю",
+"word": "нечюн",
+"why": "s19_verified",
+"page": 484,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "ойнатдырыргъа",
+"word": "ойнашдырыргъа",
+"why": "s19_verified",
+"page": 492,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "пасыкъланырыъа",
+"word": "пасыкъланырыъа",
+"why": "s19_verified",
+"page": 512,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "пысылдатыргъа",
+"word": "пысылдашыргъа",
+"why": "s19_verified",
+"page": 522,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "сапа",
+"word": "сапал",
+"why": "s19_verified",
+"page": 541,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "сайта",
+"word": "санта",
+"why": "s19_verified",
+"page": 541,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "сарынламакълыкъ",
+"word": "сарынларгъа",
+"why": "s19_verified",
+"page": 543,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "серкуюнлеу",
+"word": "сериуюнлеу",
+"why": "s19_verified",
+"page": 554,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "соп",
+"word": "соп-сокъур",
+"why": "s19_verified",
+"page": 566,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "суусутургъа",
+"word": "суусушургъа",
+"why": "s19_verified",
+"page": 576,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "сууутдурургъа",
+"word": "сууушдурургъа",
+"why": "s19_verified",
+"page": 577,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "сыбабха",
+"word": "сыбдыргъыч",
+"why": "s19_verified",
+"page": 578,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "тайгъалакъ",
+"word": "тайгъаларгъа",
+"why": "s19_verified",
+"page": 597,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "тенгкил",
+"word": "тенглерге",
+"why": "s19_verified",
+"page": 621,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "тёбелетирге",
+"word": "тебелеширге",
+"why": "s19_verified",
+"page": 626,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "тёленмезлик",
+"word": "телерге",
+"why": "s19_verified",
+"page": 628,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "тёп",
+"word": "теп-тегерек",
+"why": "s19_verified",
+"page": 629,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "туракълатдырыу",
+"word": "туракълашдырыу",
+"why": "s19_verified",
+"page": 652,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "туракълатыргъа",
+"word": "туракълашыргъа",
+"why": "s19_verified",
+"page": 652,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "тырнатыргъа",
+"word": "тырнашыргъа",
+"why": "s19_verified",
+"page": 663,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "тырнакъланыргъа",
+"word": "тырпакъланыргъа",
+"why": "s19_verified",
+"page": 663,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "тютюндетдирирге",
+"word": "тютюнлетдирирге",
+"why": "s19_verified",
+"page": 675,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "узалышыу",
+"word": "узатдырыргъа",
+"why": "s19_verified",
+"page": 679,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "уручу",
+"word": "уручулукъ",
+"why": "s19_verified",
+"page": 686,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "учуртуу",
+"word": "учурургъа",
+"why": "s19_verified",
+"page": 690,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "файдалаидырыргъа",
+"word": "файдаландырыргъа",
+"why": "s19_verified",
+"page": 694,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "фокусник",
+"word": "фокусчу",
+"why": "s19_verified",
+"page": 697,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "фуражка",
+"word": "фургон",
+"why": "s19_verified",
+"page": 699,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "хазарлатыргъа",
+"word": "хазарлатыргъа",
+"why": "s19_verified",
+"page": 700,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "хййырландырыргъа",
+"word": "хайырландырыргъа",
+"why": "s19_verified",
+"page": 701,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "хасеблеу",
+"word": "хасебли",
+"why": "s19_verified",
+"page": 708,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "хахай",
+"word": "хахайламакълыкъ",
+"why": "s19_verified",
+"page": 709,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "хахайларгъа",
+"word": "хахайлатдырыргъа",
+"why": "s19_verified",
+"page": 709,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "хахайлатыргъа",
+"word": "хахайлашыргъа",
+"why": "s19_verified",
+"page": 709,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "чалыкъларгъа",
+"word": "чалыкълатыргъа",
+"why": "s19_verified",
+"page": 725,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "чарлатыргъа",
+"word": "чарлашыргъа",
+"why": "s19_verified",
+"page": 727,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "чёгелетирге",
+"word": "чегелеширге",
+"why": "s19_verified",
+"page": 732,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "чёрчеклендидирге",
+"word": "черчеклендирирге",
+"why": "s19_verified",
+"page": 733,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "чийсилли",
+"word": "чийсиллик",
+"why": "s19_verified",
+"page": 734,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "чулгъатыргъа",
+"word": "чулгъашыргъа",
+"why": "s19_verified",
+"page": 738,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "чыпылдатыргъа",
+"word": "чыпылдашыргъа",
+"why": "s19_verified",
+"page": 744,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "шайтан",
+"word": "шайтанлы",
+"why": "s19_verified",
+"page": 748,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "щаушалтыргъа",
+"word": "щаушалтыргъа",
+"why": "s19_verified",
+"page": 749,
+"column": "R",
+"verified": true
+},
+{
+"kind": "lost",
+"sid": null,
+"key": "",
+"word": "шыбырсыз",
+"why": "s19_verified",
+"page": 755,
+"column": "R",
+"verified": true
+},
+{
+"kind": "lost",
+"sid": null,
+"key": "",
+"word": "шыбырсызлыкъ",
+"why": "s19_verified",
+"page": 755,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "шууулдашыргъа",
+"word": "шууулдашыу",
+"why": "s19_verified",
+"page": 755,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "ыньычхау",
+"word": "ынгычхау",
+"why": "s19_verified",
+"page": 759,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "ынгычхатыргъа",
+"word": "ынгычхашыргъа",
+"why": "s19_verified",
+"page": 759,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "эгиз",
+"word": "эгизлик",
+"why": "s19_verified",
+"page": 763,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "эмен",
+"word": "эмерге",
+"why": "s19_verified",
+"page": 767,
+"column": "R",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "эриичек",
+"word": "эринчек",
+"why": "s19_verified",
+"page": 771,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "эритдирирге",
+"word": "эришдирирге",
+"why": "s19_verified",
+"page": 771,
+"column": "R",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "юйренчеклик",
+"word": "юйрерге",
+"why": "s19_verified",
+"page": 783,
+"column": "L",
+"verified": true
+},
+{
+"kind": "glued",
+"sid": null,
+"key": "юйюгюу",
+"word": "юйюкдюртюрге",
+"why": "s19_verified",
+"page": 783,
+"column": "L",
+"verified": true
+},
+{
+"kind": "garbled",
+"sid": null,
+"key": "юркютюрге",
+"word": "юркюшюрге",
+"why": "s19_verified",
+"page": 785,
+"column": "R",
+"verified": true
+}
+]

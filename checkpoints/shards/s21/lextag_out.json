@@ -1,0 +1,466 @@
+{
+ "items": [
+  {
+   "key": "p1783+1",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "key": "p7546+1",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "key": "p8180+1",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "key": "p11156+1",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "key": "p26558+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "p26559+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "p26907+1",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "key": "p26908+1",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "key": "p30287+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "L121001+1",
+   "lextag": "actions_and_activities",
+   "confidence": "low"
+  },
+  {
+   "key": "L121002+1",
+   "lextag": "actions_and_activities",
+   "confidence": "low"
+  },
+  {
+   "key": "F461+1",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "key": "F619+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F4985+1",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "key": "F4997+1",
+   "lextag": "logic_and_function_words",
+   "confidence": "medium"
+  },
+  {
+   "key": "F6133+1",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "key": "F6133+2",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "key": "F6830+1",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "key": "F6840+1",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "key": "F6841+1",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "key": "F6841+2",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F7506+1",
+   "lextag": "living_things",
+   "confidence": "medium"
+  },
+  {
+   "key": "F7588+1",
+   "lextag": "logic_and_function_words",
+   "confidence": "medium"
+  },
+  {
+   "key": "F7654+1",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "key": "F7692+1",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "key": "F8377+1",
+   "lextag": "logic_and_function_words",
+   "confidence": "medium"
+  },
+  {
+   "key": "F8430+1",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "key": "F8717+1",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "key": "F8908+1",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "key": "F9606+1",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "key": "F9612+1",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "key": "F9612+2",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "key": "F9766+1",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "key": "F11468+1",
+   "lextag": "daily_life_and_food",
+   "confidence": "medium"
+  },
+  {
+   "key": "F12387+1",
+   "lextag": "living_things",
+   "confidence": "medium"
+  },
+  {
+   "key": "F12622+1",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "key": "F13654+1",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "key": "F13950+1",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "key": "F14344+1",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "key": "F14492+1",
+   "lextag": "space_and_time",
+   "confidence": "medium",
+   "note": "checker: a measure («столько, сколько надо на один раз налить») — quantity, s5_lextag rules"
+  },
+  {
+   "key": "F14854+1",
+   "lextag": "logic_and_function_words",
+   "confidence": "low"
+  },
+  {
+   "key": "F19877+1",
+   "lextag": "universe_and_nature",
+   "confidence": "medium"
+  },
+  {
+   "key": "F22797+1",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "key": "F23678+1",
+   "lextag": "universe_and_nature",
+   "confidence": "medium"
+  },
+  {
+   "key": "F23713+1",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "key": "F24391+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F25039+1",
+   "lextag": "language_and_communication",
+   "confidence": "high"
+  },
+  {
+   "key": "F25527+1",
+   "lextag": "logic_and_function_words",
+   "confidence": "medium"
+  },
+  {
+   "key": "F27820+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F28564+1",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "key": "F28837+1",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "key": "F28982+1",
+   "lextag": "language_and_communication",
+   "confidence": "high"
+  },
+  {
+   "key": "F31403+1",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "key": "F31500+1",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "key": "F31718+1",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "key": "F32300+1",
+   "lextag": "social_relations",
+   "confidence": "medium"
+  },
+  {
+   "key": "F32304+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F497+1",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "key": "F1205+1",
+   "lextag": "emotions_and_will",
+   "confidence": "low"
+  },
+  {
+   "key": "F6975+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F7125+1",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "key": "F7547+1",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "key": "F7549+1",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "key": "F9966+1",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "key": "F9967+1",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "key": "F11153+1",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "key": "F14108+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F14461+1",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "key": "F22720+1",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "key": "F31200+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F14217+1",
+   "lextag": "actions_and_activities",
+   "confidence": "medium",
+   "note": "lead: отвлеч. к къурушургъа I «устанавливать, разбивать что; образовывать, строить» (s5_lextag: physical actions); added 2026-11-15 with the entry"
+  },
+  {
+   "key": "p7670+1",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "key": "p8192+1",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "key": "p8194+1",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "key": "p8749+1",
+   "lextag": "universe_and_nature",
+   "confidence": "medium"
+  },
+  {
+   "key": "p12527+1",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "key": "p23654+1",
+   "lextag": "human_body",
+   "confidence": "medium"
+  },
+  {
+   "key": "p23656+1",
+   "lextag": "human_body",
+   "confidence": "medium"
+  },
+  {
+   "key": "p23679+1",
+   "lextag": "universe_and_nature",
+   "confidence": "medium"
+  },
+  {
+   "key": "p25086+1",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "key": "p25087+1",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "key": "p26589+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "p26590+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "p28356+1",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "key": "F7671+1",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "key": "F7672+1",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "key": "F8751+1",
+   "lextag": "universe_and_nature",
+   "confidence": "medium"
+  },
+  {
+   "key": "F14695+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F23680+1",
+   "lextag": "emotions_and_will",
+   "confidence": "medium"
+  },
+  {
+   "key": "F26591+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F26593+1",
+   "lextag": "actions_and_activities",
+   "confidence": "high"
+  },
+  {
+   "key": "F31285+1",
+   "lextag": "emotions_and_will",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -6,7 +6,6 @@
 {"op": "new", "word": "арымагъан-талмагъан", "def1": "неутомимый, неустанный", "item": "арымагъан-талмагъан", "pages": [245, 331, 332, 608], "verdict": ""}
 {"op": "new", "word": "зарядсыз", "def1": "незаряженный, без заряда; разряженный", "item": "зарядсыз", "pages": [318, 526], "verdict": ""}
 {"op": "new", "word": "келе-келе", "def1": "по пути, мимоходом, заездом (сюда)", "item": "келе-келе", "pages": [173, 273, 423, 493, 507], "verdict": ""}
-{"op": "new", "word": "теп-тенг", "def1": "точь-в-точь, впору, ровно", "item": "теп-тенг", "pages": [87, 236, 346, 643], "verdict": ""}
 {"op": "new", "word": "къысха-къысха", "def1": "часто, часто-часто", "item": "къысха-къысха", "pages": [675, 700], "verdict": "скорее просто часто, часто-часто"}
 {"op": "new", "word": "халлы", "def1": "имеющий (какой-л.) вид, характер (бир халлы — однородный); свойственный (о состоянии, свойстве, положении)", "item": "халлы", "pages": [196, 321, 376, 510, 625, 710], "verdict": "что-то да в этом есть (это про состояние/свойство/положение), типо свойственный и тд"}
 {"op": "new", "word": "учуучу", "def1": "летающий; лётчик, воздухоплаватель", "item": "учуучу", "pages": [26, 32, 66, 109, 140, 150, 236, 254], "verdict": ""}
@@ -191,7 +190,6 @@
 {"op": "variant_new", "word": "хыртдылы", "variant_of": "хырттылы", "item": "хыртдылы"}
 {"op": "variant_new", "word": "накъут-налмаз", "variant_of": "накъут-налмас", "item": "накъут-налмаз"}
 {"op": "variant_new", "word": "абзырат", "variant_of": "абызырат", "item": "абзыратыргъа"}
-{"op": "variant_new", "word": "дууадакъ", "variant_of": "дуадакъ", "item": "дууадакъ"}
 {"op": "variant_new", "word": "сызчыкъ", "variant_of": "сызчык", "item": "сызчыкъ"}
 {"op": "variant_new", "word": "венгр", "variant_of": "венгер", "item": "венгр"}
 {"op": "variant_new", "word": "jонгурчха", "variant_of": "jонгурча", "item": "джонгурчха"}
@@ -232,6 +230,7 @@
 {"op": "linguist_new", "word": "къыбыла-кюнбатыш", "def1": "юго-запад", "item": "къыбыла-кюнбатыш"}
 {"op": "linguist_gloss", "word": "кюнбатыш", "old_def1": "", "def1": "запад", "item": "кюнбатыш"}
 {"op": "variant_link", "word": "тул-тубан", "variant_of": "тул-туман", "item": "тул-тубан"}
+{"op": "variant_link", "word": "дууадакъ", "variant_of": "дуадакъ", "item": "дууадакъ"}
 {"op": "variant_link", "word": "дуппурлу-чунгурлу", "variant_of": "чунгурлу-дуппурлу", "item": "дуппурлу-чунгурлу"}
 {"op": "variant_link", "word": "айланч-буйланч", "variant_of": "айланч-бойланч", "item": "айланч-буйланч"}
 {"op": "variant_link", "word": "эрши-буршу", "variant_of": "эриши-буршу", "item": "эрши-буршу"}
@@ -245,7 +244,7 @@
 {"op": "unflag", "word": "jаякълан", "flag": "needs_review"}
 {"op": "unflag", "word": "jаяуламакълыкъ", "flag": "needs_review"}
 {"op": "unflag", "word": "jаяулатмакълыкъ", "flag": "needs_review"}
-{"op": "unflag", "word": "jегелишмеклик", "flag": "needs_review"}
+{"op": "unflag", "word": "jегилишмеклик", "flag": "needs_review"}
 {"op": "unflag", "word": "jен", "flag": "needs_review"}
 {"op": "unflag", "word": "jетегейле", "flag": "needs_review"}
 {"op": "unflag", "word": "jигерлендир", "flag": "needs_review"}
@@ -255,7 +254,7 @@
 {"op": "unflag", "word": "jызт", "flag": "needs_review"}
 {"op": "unflag", "word": "jызтдыулукъ", "flag": "needs_review"}
 {"op": "unflag", "word": "jыймакълыкъ", "flag": "needs_review"}
-{"op": "unflag", "word": "jыламсырат2", "flag": "needs_review"}
+{"op": "unflag", "word": "jыламсыраш", "flag": "needs_review"}
 {"op": "unflag", "word": "jылатдырмакълыкъ", "flag": "needs_review"}
 {"op": "unflag", "word": "jырjырлыкъ", "flag": "needs_review"}
 {"op": "unflag", "word": "jюjек", "flag": "needs_review"}
