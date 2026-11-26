@@ -36,7 +36,8 @@ Phases:
 Order after any change: restore the pre-step-3 06 (local/backups/06_before_s18.jsonl), then apply -> refs (delete
 checkpoints/qa/s18_refs.jsonl first: it stops a second run) -> postfix -> s13 parse_losses -> postfix full ->
 s21 apply (the qmos repair: glued / misread КБРС articles) -> s22 apply (qmos text artefacts: split / glued words,
-misread labels and references) -> s20 plan + apply (the 1965 Russian-KB dictionary,
+misread labels and references) -> s23 markapply (ТСКБЯ sub-entries behind a citation sign get the sign of their
+zone, checked on the page images) -> s20 plan + apply (the 1965 Russian-KB dictionary,
 linguist's answers; plan again: it looks the words up in the corpus) -> the export chain (s6_apply, s8_facets,
 s13 flags, s7_export, s7_invariants, s7_xlsx, s14, s19 stats).
 

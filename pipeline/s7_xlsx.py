@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""S7d: final.xlsx from final.csv (same columns, sheet «словарь») + sheet «источники» (legend of «sources»).
+"""S7d: final.xlsx from final.csv (same columns, sheet «словарь») + sheet «источники» (legend of «sources»)
++ sheet «фразеология» (the phrase layer, final_phraseology.csv) when the layer exists.
 
 Excel limits a cell to 32 767 characters; the two longest misc2 fields (баш1, кёз1) are
 cut there and end with «…[обрезано, см. final.csv]».  final.csv / 07_final.jsonl stay complete.
@@ -45,6 +46,33 @@ def legend(wb, rows):
         ws.column_dimensions[colname].width = w
 
 
+PHRAS_RU = {"id": "№", "phrase": "фраза", "phrase_book": "как в книге", "type": "тип", "labels": "пометы",
+            "variants": "варианты", "used_with": "употребляется с", "optional": "необязательные слова",
+            "key_word": "ключевое слово книги", "key": "ключ поиска", "ru": "толкование (наше)", "synonyms": "синонимы",
+            "home": "домашняя статья", "words": "статьи слов", "in_corpus": "в корпусе", "corpus": "фразы корпуса",
+            "checked": "кто решил", "page": "с.", "source": "источник"}
+
+
+def phras_sheet(wb):
+    """sheet «фразеология»: the phrase layer (checkpoints/final_phraseology.csv, s23 layer -> s7_export) — a table of its
+    own, as the linguist asked (survey step 4, В17)"""
+    p = CK / "final_phraseology.csv"
+    if not p.exists():
+        return 0
+    rows = list(csv.reader(open(p, encoding="utf-8-sig")))
+    ws = wb.create_sheet("фразеология")
+    ws.append([PHRAS_RU.get(h, h) for h in rows[0]])
+    for r in rows[1:]:
+        ws.append([int(v) if v.isdigit() else v for v in r])
+    for c in ws[1]:
+        c.font = Font(bold=True)
+    ws.freeze_panes = "C2"
+    for col, w in {"A": 8, "B": 34, "C": 34, "D": 13, "E": 14, "F": 18, "G": 18, "H": 12, "I": 12, "J": 26, "K": 44,
+                   "L": 30, "M": 14, "N": 34, "O": 14, "P": 60, "Q": 30, "R": 5, "S": 22}.items():
+        ws.column_dimensions[col].width = w
+    return len(rows) - 1
+
+
 def main():
     rows = list(csv.reader(open(CK / "final.csv", encoding="utf-8-sig")))
     wb = Workbook(write_only=False)
@@ -66,8 +94,9 @@ def main():
     for col, w in widths.items():
         ws.column_dimensions[col].width = w
     legend(wb, rows)
+    nph = phras_sheet(wb)
     wb.save(CK / "final.xlsx")
-    print(f"final.xlsx: {len(rows) - 1} entries, {cut} cells cut at {LIMIT} chars")
+    print(f"final.xlsx: {len(rows) - 1} entries, {cut} cells cut at {LIMIT} chars; sheet «фразеология»: {nph} records")
 
 
 if __name__ == "__main__":

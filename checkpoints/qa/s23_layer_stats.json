@@ -1,0 +1,118 @@
+{
+ "records": 4826,
+ "in the corpus": {
+  "единица": 1922,
+  "нет": 1365,
+  "вариант": 906,
+  "внутри текста": 351,
+  "другое значение": 282
+ },
+ "type": {
+  "фразеологизм": 4692,
+  "пословица": 134
+ },
+ "links": {
+  "all": 7990,
+  "by source and relation": {
+   "КБРС: вариант": 1898,
+   "КБРС: единица": 1767,
+   "ТСКБЯ: единица": 1129,
+   "ТСКБЯ, текст статьи: внутри текста": 877,
+   "ТСКБЯ: вариант": 738,
+   "КБРС: другое значение": 593,
+   "КБРС: внутри текста": 447,
+   "ТСКБЯ: другое значение": 189,
+   "ТСКБЯ, текст статьи: единица": 154,
+   "ТСКБЯ, текст статьи: вариант": 124,
+   "ТСКБЯ, текст статьи: другое значение": 69,
+   "ТСКБЯ: внутри текста": 5
+  }
+ },
+ "corpus entries with a confirmed phrase of their own (unit or variant)": 1588,
+ "words": {
+  "slots": 12533,
+  "linked to an entry": 12398,
+  "not in the corpus": 135,
+  "left unlinked as not a content word": 130,
+  "entries reached": 2379
+ },
+ "records without a home entry": 8,
+ "with synonyms": 340,
+ "decided": {
+  "links": {
+   "agreed": 4034,
+   "adjudicated": 776,
+   "audit": 16
+  },
+  "words": {
+   "agreed": 4580,
+   "adjudicated": 240,
+   "audit": 6
+  },
+  "gloss": {
+   "A": 4713,
+   "B": 105,
+   "adjudicator": 5,
+   "audit": 3
+  }
+ },
+ "glosses marked uncertain («?»)": 164,
+ "agreement with the sample of step 4 (720 phrases, status)": {
+  "compared": 720,
+  "same status": 602,
+  "table": {
+   "unit -> variant": 16,
+   "variant -> unit": 16,
+   "variant -> absent": 13,
+   "inside -> absent": 11,
+   "inside -> other_sense": 9,
+   "inside -> variant": 8,
+   "other_sense -> variant": 6,
+   "variant -> inside": 6,
+   "absent -> variant": 6,
+   "absent -> other_sense": 6,
+   "other_sense -> unit": 4,
+   "other_sense -> absent": 4
+  }
+ },
+ "agreement with the pilot (status)": {
+  "compared": 60,
+  "same status": 53
+ },
+ "audit": {
+  "records checked": 300,
+  "by status": {
+   "unit": 90,
+   "inside": 30,
+   "absent": 90,
+   "other_sense": 30,
+   "variant": 60
+  },
+  "links confirm": 15,
+  "words confirm": 6,
+  "gloss confirm": 3,
+  "links refute": 3,
+  "gloss refute": 1,
+  "errors (confirmed by the skeptic)": {
+   "links": {
+    "errors in the sample": 15,
+    "estimate for the layer": 211,
+    "plus-minus": 108,
+    "share": 0.044
+   },
+   "words": {
+    "errors in the sample": 6,
+    "estimate for the layer": 100,
+    "plus-minus": 81,
+    "share": 0.021
+   },
+   "gloss": {
+    "errors in the sample": 3,
+    "estimate for the layer": 52,
+    "plus-minus": 59,
+    "share": 0.011
+   }
+  },
+  "fixes": 24
+ }
+}
