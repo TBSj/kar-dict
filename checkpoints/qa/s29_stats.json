@@ -1,0 +1,19 @@
+{
+ "word list (PDF pp. 9–543)": {
+  "lines": 60643,
+  "labels": {
+   "къар.": 670,
+   "диал.": 179,
+   "эрикл. с.": 129,
+   "межд.": 73,
+   "кёпл. сан.": 7,
+   "эрикл.с.": 5
+  }
+ },
+ "corpus entries": 40193,
+ "attested": 26346,
+ "attested with a label": 811,
+ "one-word headwords (folded)": 37178,
+ "of them not in #22, 4 letters or more": 13371,
+ "not made: with a #22 spelling one letter away that is not a corpus word": 2403
+}

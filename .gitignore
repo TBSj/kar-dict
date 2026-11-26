@@ -17,6 +17,7 @@ checkpoints/**/*.pre_*
 checkpoints/07_final.jsonl
 checkpoints/final.csv
 checkpoints/final_phraseology.csv
+checkpoints/final_candidates.csv
 checkpoints/final.xlsx
 # book page images rendered for the S7 audit (s7_audit_prep.py; copyright)
 checkpoints/qa/audit/*.png

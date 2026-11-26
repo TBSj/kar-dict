@@ -39,6 +39,16 @@ def legend(wb, rows):
         c.font = Font(bold=True)
     for s in LEGEND:
         ws.append([s["code"], s["record"], s["fields"], s["how"], n[s["code"]], paged[s["code"]], s["rights"]])
+    from s19_sources import LEGEND_EXTRA
+    ws.append([])
+    ws.append(["Книги других столбцов (шаг 5 обзора): их текст в статьи не берётся; ссылка с книгой и страницей — в "
+               "самом столбце"])
+    ws.cell(ws.max_row, 1).font = Font(bold=True)
+    ws.append(["код", "издание", "что берётся", "как получено", "столбец", "", "права (как в книге)"])
+    for c in ws[ws.max_row]:
+        c.font = Font(bold=True)
+    for s in LEGEND_EXTRA:
+        ws.append([s["code"], s["record"], s["fields"], s["how"], s["column"], "", s["rights"]])
     for row in ws.iter_rows(min_row=4):
         for c in row:
             c.alignment = Alignment(wrap_text=True, vertical="top")
@@ -50,7 +60,31 @@ PHRAS_RU = {"id": "№", "phrase": "фраза", "phrase_book": "как в кн�
             "variants": "варианты", "used_with": "употребляется с", "optional": "необязательные слова",
             "key_word": "ключевое слово книги", "key": "ключ поиска", "ru": "толкование (наше)", "synonyms": "синонимы",
             "home": "домашняя статья", "words": "статьи слов", "in_corpus": "в корпусе", "corpus": "фразы корпуса",
-            "checked": "кто решил", "page": "с.", "source": "источник"}
+            "checked": "кто решил", "linguist": "проверено лингвистом", "page": "с.", "source": "источник"}
+
+
+CAND_RU = {"id": "№", "kind": "что", "word": "слово (как в книге)", "ru": "толкование (наше)", "class": "класс",
+           "entry": "статья корпуса", "sources": "источник", "near": "близкие слова корпуса", "checked": "кто решил",
+           "note": "заметка"}
+
+
+def cands_sheet(wb):
+    """sheet «кандидаты»: new words and meanings of the books of survey step 5 (checkpoints/final_candidates.csv,
+    s28 -> s7_export) — not in the dictionary; class A/B/C by survey В1"""
+    p = CK / "final_candidates.csv"
+    if not p.exists():
+        return 0
+    rows = list(csv.reader(open(p, encoding="utf-8-sig")))
+    ws = wb.create_sheet("кандидаты")
+    ws.append([CAND_RU.get(h, h) for h in rows[0]])
+    for r in rows[1:]:
+        ws.append(r)
+    for c in ws[1]:
+        c.font = Font(bold=True)
+    ws.freeze_panes = "D2"
+    for col, w in {"A": 8, "B": 10, "C": 22, "D": 40, "E": 7, "F": 16, "G": 44, "H": 26, "I": 12, "J": 40}.items():
+        ws.column_dimensions[col].width = w
+    return len(rows) - 1
 
 
 def phras_sheet(wb):
@@ -68,7 +102,7 @@ def phras_sheet(wb):
         c.font = Font(bold=True)
     ws.freeze_panes = "C2"
     for col, w in {"A": 8, "B": 34, "C": 34, "D": 13, "E": 14, "F": 18, "G": 18, "H": 12, "I": 12, "J": 26, "K": 44,
-                   "L": 30, "M": 14, "N": 34, "O": 14, "P": 60, "Q": 30, "R": 5, "S": 22}.items():
+                   "L": 30, "M": 14, "N": 34, "O": 14, "P": 60, "Q": 30, "R": 20, "S": 5, "T": 22}.items():
         ws.column_dimensions[col].width = w
     return len(rows) - 1
 
@@ -95,8 +129,10 @@ def main():
         ws.column_dimensions[col].width = w
     legend(wb, rows)
     nph = phras_sheet(wb)
+    nca = cands_sheet(wb)
     wb.save(CK / "final.xlsx")
-    print(f"final.xlsx: {len(rows) - 1} entries, {cut} cells cut at {LIMIT} chars; sheet «фразеология»: {nph} records")
+    print(f"final.xlsx: {len(rows) - 1} entries, {cut} cells cut at {LIMIT} chars; sheet «фразеология»: {nph} records; "
+          f"sheet «кандидаты»: {nca}")
 
 
 if __name__ == "__main__":

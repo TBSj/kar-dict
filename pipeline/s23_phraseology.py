@@ -3064,7 +3064,8 @@ def layerauditmerge(a):
 
 
 LAYER_FILE = CK / "phraseology.jsonl"
-SRC_RU = {"kbrs": "КБРС", "tskbya": "ТСКБЯ", "tskbya_text": "ТСКБЯ, текст статьи"}
+LAYER_REVIEW = S23 / "layer_review.json"
+SRC_RU ={"kbrs": "КБРС", "tskbya": "ТСКБЯ", "tskbya_text": "ТСКБЯ, текст статьи"}
 REL_RU = {"unit": "единица", "variant": "вариант", "other_sense": "другое значение", "inside": "внутри текста",
           "absent": "нет", "unchecked": "не проверено"}
 
@@ -3079,6 +3080,18 @@ def search_key(head, idx=None):
         known = [s for s in st if idx is None or (s[:-2] if neg else s) in idx]
         toks[-1] = "|".join(known or st)
     return " ".join(toks)
+
+
+def linguist_checks():
+    """the linguist's checks of the review sample (checkpoints/shards/s23/layer_review.json, the answers kept verbatim)
+    -> {id: {verdict, date}}; a remark on a record stands in place of the verdict"""
+    if not LAYER_REVIEW.exists():
+        return {}
+    out = {}
+    for ch in json.load(open(LAYER_REVIEW, encoding="utf-8"))["checks"]:
+        for i in ch["ids"]:
+            out[i] = {"verdict": ch["notes"].get(i, ch["verdict"]), "date": ch["date"]}
+    return out
 
 
 def layer(a):
@@ -3101,7 +3114,7 @@ def layer(a):
                         syn[p].append({"id": q, "phrase": by_id[q]["head"]})
             elif not tid:
                 syn[x["id"]].append({"id": None, "phrase": re.sub(r"\s+", " ", t).strip().lower()})
-    out, stat = [], Counter()
+    out, stat, lch = [], Counter(), linguist_checks()
     for x in arts:
         d = dec.get(x["id"])
         if d is None:
@@ -3149,9 +3162,11 @@ def layer(a):
                     "home": {"entry_id": home["entry_id"], "word": home["word"]} if home else None,
                     "words": words, "in_corpus": REL_RU[d["status"]], "corpus": corpus,
                     "checked": {"links": d["links_how"], "words": d["words_how"], "ru": d["gloss_by"]},
+                    **({"linguist": lch[x["id"]]} if x["id"] in lch else {}),
                     "page": x["page"], "source": f"Жарашуева 2017, с. {x['page']}"})
     save_jsonl(LAYER_FILE, out)
     stat["records"] = len(out)
+    stat["checked by the linguist"] = sum(1 for r in out if r.get("linguist"))
     stat["with synonyms"] = sum(1 for r in out if r["synonyms"])
     stat["corpus links"] = sum(len(r["corpus"]) for r in out)
     stat["entries reached (home or word)"] = len({w["entry_id"] for r in out for w in r["words"] if w["entry_id"]})
@@ -3181,7 +3196,8 @@ def layerstats(a):
            "decided": {"links": dict(Counter(d["links_how"] for d in dec.values())),
                        "words": dict(Counter(d["words_how"] for d in dec.values())),
                        "gloss": dict(Counter(d["gloss_by"] for d in dec.values()))},
-           "glosses marked uncertain («?»)": sum(1 for d in dec.values() if any(t.rstrip().endswith("?") for t in d["gloss"]))}
+           "glosses marked uncertain («?»)": sum(1 for d in dec.values() if any(t.rstrip().endswith("?") for t in d["gloss"])),
+           "checked by the linguist (review sample)": dict(Counter(r["linguist"]["verdict"] for r in recs if r.get("linguist")))}
     # the earlier sample: the same question, other readers, other candidates
     p = LOC / "judge_final.json"
     if p.exists():
@@ -3231,7 +3247,7 @@ def layerreview(a, n=100):
     ws = wb.active
     ws.title = "Выборка"
     ws.append(["Выборка записей слоя фразеологии (100 из 4 826), для проверки лингвистом. Жёлтые столбцы: пусто — "
-               "согласен; иначе — коротко, что не так. Связи, статьи слов и толкования решили два чтеца-модели; где они разошлись (арбитра не было — экономия лимита), это видно в столбце «Кто решил»."])
+               "согласен; иначе — коротко, что не так. Связи, статьи слов и толкования решили два чтеца-модели, где они разошлись — арбитр; кто решил — в столбце «Кто решил»."])
     ws["A1"].font = bold
     head = ["№", "С.", "Фраза книги", "Толкование книги", "Наше толкование", "В корпусе", "Фразы корпуса",
             "Домашняя статья", "Статьи слов", "Синонимы", "Кто решил", "ВЕРДИКТ: связи", "ВЕРДИКТ: статьи слов",

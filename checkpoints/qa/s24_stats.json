@@ -1,0 +1,37 @@
+{
+ "index of the book (pp. 514–575)": {
+  "species rows": 1629,
+  "names": 1492,
+  "Latin names": 1099
+ },
+ "corpus places with a name of the index": {
+  "all": 369,
+  "by kind": {
+   "head": 202,
+   "classifier": 80,
+   "kbrs": 70,
+   "tskbya": 17
+  },
+  "species to judge": 507
+ },
+ "names with no corpus place": 1161,
+ "readers": {
+  "places": 369,
+  "agreed": 360,
+  "adjudicated": 9
+ },
+ "skeptics": {
+  "checked": 247,
+  "refuted by skeptic 1": 25,
+  "dropped": 20,
+  "kept: the second opinion disagrees": 5
+ },
+ "result": {
+  "entries with a Latin name": 158,
+  "species links": 224,
+  "same": 183,
+  "refines (the corpus says only «растение», «дерево»)": 41,
+  "on a sub-entry or a КБРС phrase": 69,
+  "distinct Latin names": 144
+ }
+}

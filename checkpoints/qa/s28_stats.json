@@ -1,0 +1,85 @@
+{
+ "items (word of a book + its meaning)": {
+  "#46": 1382,
+  "#47": 1666,
+  "#50": 1514
+ },
+ "sorted by the program": {
+  "#50": {
+   "known": 887,
+   "sense?": 348,
+   "word?": 242,
+   "no_ru": 37
+  },
+  "#46": {
+   "sense?": 606,
+   "word?": 229,
+   "known": 510,
+   "no_ru": 37
+  },
+  "#47": {
+   "no_ru": 165,
+   "known": 996,
+   "sense?": 388,
+   "word?": 117
+  }
+ },
+ "read (N twice, S and W once; #47 «sense?» not read)": {
+  "decisions": 1781,
+  "by verdict": {
+   "sense": 140,
+   "word": 530,
+   "ru": 175,
+   "variant": 169,
+   "known": 425,
+   "skip": 342
+  },
+  "two readers agreed (N)": 227,
+  "two readers disputed (N)": 12
+ },
+ "skeptics": {
+  "checked ru": 175,
+  "checked sense": 152,
+  "checked word": 591,
+  "kept sense (second opinion disagrees)": 2,
+  "kept word (second opinion disagrees)": 1,
+  "refuted ru": 8,
+  "refuted sense": 23,
+  "refuted word": 66,
+  "ru -> ru": 7,
+  "ru -> sense": 1,
+  "sense -> known": 9,
+  "sense -> ru": 1,
+  "sense -> sense": 1,
+  "sense -> skip": 3,
+  "sense -> variant": 4,
+  "sense -> word": 3,
+  "word -> known": 8,
+  "word -> sense": 7,
+  "word -> skip": 43,
+  "word -> variant": 6,
+  "word -> word": 1
+ },
+ "result": {
+  "entries given a translation from another book": 160,
+  "translations by book": {
+   "Хапаев-Айбазова-2005": 128,
+   "Хапаев-2013": 21,
+   "Толгуровы": 17
+  },
+  "candidates": 1758,
+  "candidates by kind and class": {
+   "значение C": 103,
+   "слово C": 1559,
+   "слово B": 76,
+   "значение B": 20
+  },
+  "candidates by book": {
+   "Толгуровы": 571,
+   "Хапаев-2013": 40,
+   "Хапаев-Айбазова-2005": 59,
+   "Хапаевы-2022": 1161
+  },
+  "candidates found in two books": 0
+ }
+}
