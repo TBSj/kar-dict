@@ -1,0 +1,747 @@
+# -*- coding: utf-8 -*-
+"""S43: the columns and the layers of survey steps 11–15 from what the parsers (s36–s40) and the readers (s42) read.
+Nothing changes in the entries (survey, step 6–15 rules): a book gives a column with its name and page in every cell,
+or a layer — a table of its own.  The books' text stays in local/ (В3); git gets the forms, labels, pages, links.
+
+Phases:
+  orth       step 11: is the spelling of a corpus headword in the orthographic dictionaries #34 (Суюнчев, Гочияева
+             1980), #44 (Теммоев 2000), #45 (Теммоев 1977) -> checkpoints/orth_other.jsonl (column «orth_other»;
+             #22 is the column «orth1982» of s29)
+  orthpairs  step 11: the spelling differences — a corpus headword no orthographic dictionary has, while two of them
+             agree on a spelling one letter away that is no corpus headword -> local/orth11/pairs.{jsonl,txt}, crops of
+             the lines for the readers (prompts/s43_pairs.md) -> checkpoints/spelling_pairs.jsonl after the check
+"""
+import json, re, sys, argparse
+from pathlib import Path
+from collections import Counter
+
+ROOT = Path(__file__).resolve().parent.parent
+CK = ROOT / "checkpoints"
+F06 = CK / "06_lextagged.jsonl"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+D = "D:/Къагъыт/Къарачай/Китаб/Сёзлюкле/"
+ORTH = ROOT / "local" / "orth11"
+ORTH_BOOKS = [  # (survey number, the name in the cells, the parsed lines, the PDF)
+    ("#34", "Суюнчев-Гочияева-1980", ORTH / "34.jsonl", D + "Орфография сёзлюк.pdf"),
+    ("#44", "Теммоев-2000", ORTH / "44.jsonl", D + "Теммоев Хамзат Орфография сёзлюк 1.pdf"),
+    ("#45", "Теммоев-1977", ORTH / "45.jsonl", None),
+]
+O22 = ("#22", "Гузеев-Созаев-1982", ROOT / "local" / "orth22" / "lines.jsonl",
+       D + "Гузеев Жамал, Созаев Борис (сост.) Къарачай-малкъар тилни орфография сёзлюгю.pdf")
+
+
+def save_jsonl(p, rows):
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+
+def load_jsonl(p):
+    return [json.loads(l) for l in open(p, encoding="utf-8") if l.strip()]
+
+
+def _orth_keys(rows, mf, inf_stems, field):
+    """folded spelling -> [(row, from an infinitive)]: a verb of the dictionary («жабаргъа») answers the corpus stem
+    («jаb») as in s29"""
+    keys = {}
+    for r in rows:
+        w = (r.get(field) or "").strip().lower().rstrip("?!.,")
+        if not w:
+            continue
+        f = mf(w)
+        keys.setdefault(f, []).append((r, False))
+        for s in (inf_stems(f) if " " not in f else None) or []:
+            keys.setdefault(s, []).append((r, True))
+    return keys
+
+
+def _is_verb(e):
+    return "глаг." in (e.get("pos") or []) or bool(re.search(r"(?:ргъа|рге)$", e.get("word1_orig") or ""))
+
+
+def orth(a):
+    import s23_phraseology as s23
+    mf = s23.mfold
+    es = load_jsonl(F06)
+    books = []
+    for src, name, p, _ in ORTH_BOOKS:
+        books.append((src, name, _orth_keys(load_jsonl(p), mf, s23.inf_stems, "word")))
+    out, st = [], Counter()
+    for e in es:
+        w = re.sub(r"\d+$", "", e["word"]).strip()
+        verb = _is_verb(e)
+        cells = []
+        for src, name, keys in books:
+            hits = keys.get(mf(w), [])
+            if not hits:
+                continue
+            pick = [r for r, inf in hits if inf == verb] or [r for r, _ in hits]
+            r = pick[0]
+            cell = {"src": src, "book": name, "form": r["word"], "page": r["page"]}
+            labs = sorted({x for r_ in pick for x in r_.get("labels") or []})
+            if labs:
+                cell["labels"] = labs
+            cells.append(cell)
+            st[f"attested in {src}"] += 1
+        st[f"entries attested in {len(cells)} of the 3 books"] += 1
+        if cells:
+            out.append({"entry_id": e["entry_id"], "word": e["word"], "books": cells})
+    save_jsonl(CK / "orth_other.jsonl", out)
+    st["entries"] = len(es)
+    print(json.dumps(dict(sorted(st.items())), ensure_ascii=False, indent=1))
+
+
+ALPHA = "абвгдежзийклмнопрстуфхцчшщъыьэюяёў"
+
+
+def _near(f, keys):
+    for i in range(len(f) + 1):
+        if i < len(f) and f[:i] + f[i + 1:] in keys:
+            yield f[:i] + f[i + 1:]
+        for c in ALPHA:
+            if i < len(f) and c != f[i] and f[:i] + c + f[i + 1:] in keys:
+                yield f[:i] + c + f[i + 1:]
+            if f[:i] + c + f[i:] in keys:
+                yield f[:i] + c + f[i:]
+
+
+ALTERN = {frozenset(p) for p in ("дт", "гк", "зс", "ыу", "иы", "ию", "ую", "еэ", "ая", "шщ")}
+
+
+def _plausible(f, g):
+    """f -> g by one letter is an alternation of spelling, not another word: д/т, г/к, з/с, a vowel of the same row,
+    a doubled letter (лл, нн, тт …), «х» after «ч» (ч / чх), ъ / ь"""
+    if len(f) == len(g):
+        i = next(k for k in range(len(f)) if f[k] != g[k])
+        return frozenset((f[i], g[i])) in ALTERN
+    s, l = (f, g) if len(f) < len(g) else (g, f)
+    i = next((k for k in range(len(s)) if s[k] != l[k]), len(s))
+    c = l[i]
+    return c in "ъь" or (c == "х" and i > 0 and l[i - 1] == "ч") or (i > 0 and l[i - 1] == c) or (i + 1 < len(l) and l[i + 1] == c)
+
+
+def orthpairs(a):
+    """the corpus headwords (one word, 4 letters or more) that none of the four orthographic dictionaries has, with a
+    spelling one letter away (a plausible alternation, _plausible) that two of them or more have and that is no corpus
+    headword -> local/orth11/pairs.jsonl"""
+    import s23_phraseology as s23
+    mf = s23.mfold
+    es = load_jsonl(F06)
+    ours = {}
+    for e in es:
+        w = re.sub(r"\d+$", "", e["word"]).strip().lower()
+        if " " not in w and "-" not in w:
+            ours.setdefault(mf(w), []).append(e)
+    books = []
+    for src, name, p, pdf in ORTH_BOOKS + [O22]:
+        rows = load_jsonl(p)
+        field = "word" if src != "#22" else "head"
+        books.append((src, name, pdf, _orth_keys(rows, mf, s23.inf_stems, field), field))
+    allkeys = set().union(*(set(k) for *_, k, _ in books))
+    out, st = [], Counter()
+    for f, ents in sorted(ours.items()):
+        if len(f) < 4:
+            continue
+        verb = any(_is_verb(e) for e in ents)
+
+        def att_of(k):
+            return [(src, name, pdf, rs[0], field) for src, name, pdf, keys, field in books
+                    for rs in [[r for r, inf in keys.get(k, []) if inf == verb] or ([r for r, _ in keys.get(k, [])] if k == f else [])] if rs]
+        aw = att_of(f)
+        if not aw:
+            st["corpus headwords in no orthographic dictionary"] += 1
+        same = {(x[0], x[3][x[4]], x[3]["page"]) for x in aw}
+        for g in set(_near(f, allkeys)):
+            if g in ours or not _plausible(f, g) or g in (f + "у", f + "ю"):   # «-ыуу»: the possessive form, a line of its own
+                continue
+            att = att_of(g)
+            if any((x[0], x[3][x[4]], x[3]["page"]) in same for x in att):   # the same line answers both («къызыгъыргъа»)
+                continue
+            # two dictionaries agree on the other spelling, or the dictionaries disagree (ours in one, the other in another)
+            if not (len(att) >= 2 or (att and aw)):
+                continue
+            kind = "словари расходятся" if aw else "наше написание — ни в одном"
+            out.append({"pid": f"q{len(out) + 1:05d}", "kind": kind,
+                        "corpus": [{"entry_id": e["entry_id"], "word": e["word"], "dict": e.get("dict_id"),
+                                    "ru": (e.get("def1") or "")[:80]} for e in ents],
+                        "ours_in": [{"src": src, "book": name, "form": r[field], "page": r["page"], "pdf": r.get("pdf"),
+                                     "box": r.get("box")} for src, name, pdf, r, field in aw],
+                        "orth": [{"src": src, "book": name, "form": r[field], "page": r["page"], "pdf": r.get("pdf"),
+                                  "box": r.get("box")} for src, name, pdf, r, field in att]})
+            st[f"pairs: {kind}"] += 1
+    save_jsonl(ORTH / "pairs.jsonl", out)
+    st["pairs"] = len(out)
+    print(json.dumps(dict(sorted(st.items())), ensure_ascii=False, indent=1))
+
+
+PDFS = {src: pdf for src, _, _, pdf in ORTH_BOOKS + [O22]}
+PDFS["#45"] = D + "Теммоев Хамзат Орфография сёзлюк 2.pdf"
+PAIR_IMG, PAIR_IN, PAIR_OUT, PAIR_CMP, PAIR_ADJ = (ORTH / d for d in ("pairs_img", "pairs_in", "pairs_out", "pairs_cmp", "pairs_adj"))
+PER_PAIRS = 25
+
+
+def _rows_of(p):
+    return [("ours", o) for o in p["ours_in"]] + [("other", o) for o in p["orth"]]
+
+
+def pairimg(a):
+    """a crop of every attesting line (the line with its neighbours, zoom 3) -> local/orth11/pairs_img/qNNNNN_K.png; #22
+    has no boxes: the line is found by the text layer of its page (PDF = page + 1), else the whole page"""
+    import fitz
+    PAIR_IMG.mkdir(parents=True, exist_ok=True)
+    docs, st = {}, Counter()
+    for p in load_jsonl(ORTH / "pairs.jsonl"):
+        for k, (side, o) in enumerate(_rows_of(p), 1):
+            f = PAIR_IMG / f"{p['pid']}_{k}.png"
+            if f.exists():
+                continue
+            doc = docs.setdefault(o["src"], fitz.open(PDFS[o["src"]]))
+            if o.get("box"):
+                pdf, x0, y0, x1, y1 = o["box"]
+                pg = doc[pdf - 1]
+                r = fitz.Rect(x0 - 15, y0 - 30, max(x1, x0 + 200) + 40, y1 + 30) & pg.rect
+                zoom = 3.0
+                st["crop by the box"] += 1
+            else:
+                pg = doc[o["page"]]                        # #22: PDF = printed page + 1
+                hits = pg.search_for(o["form"])
+                if hits:
+                    h = hits[0]
+                    r = fitz.Rect(h.x0 - 15, h.y0 - 30, h.x0 + 240, h.y1 + 30) & pg.rect
+                    zoom = 3.0
+                    st["crop by the text layer"] += 1
+                else:
+                    r, zoom = pg.rect, 1.6
+                    st["whole page"] += 1
+            pg.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=r).save(f)
+    print(json.dumps(dict(st), ensure_ascii=False))
+
+
+def pairprep(a):
+    PAIR_IN.mkdir(parents=True, exist_ok=True)
+    ps = load_jsonl(ORTH / "pairs.jsonl")
+    for i in range(0, len(ps), PER_PAIRS):
+        name = f"P{i // PER_PAIRS + 1:03d}"
+        out, meta = [], []
+        for p in ps[i:i + PER_PAIRS]:
+            out.append(f"=== {p['pid']}  корпус: " + "; ".join(f"{c['word']} [{c['entry_id']}, dict {c['dict']}] — {c['ru'] or '(нет перевода)'}"
+                                                         for c in p["corpus"]))
+            imgs = []
+            for k, (side, o) in enumerate(_rows_of(p), 1):
+                out.append(f"  {k}) {'наше написание' if side == 'ours' else 'другое написание'}: {o['form']} — "
+                           f"{o['book']} ({o['src']}), с. {o['page']}  {PAIR_IMG / (p['pid'] + '_' + str(k) + '.png')}")
+                imgs.append(k)
+            meta.append({"pid": p["pid"], "images": imgs})
+        (PAIR_IN / f"{name}.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
+        json.dump(meta, open(PAIR_IN / f"{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("batches:", (len(ps) + PER_PAIRS - 1) // PER_PAIRS, "pairs:", len(ps))
+
+
+V_PAIR = ("variant", "different", "misread")
+
+
+def _pload(name, who):
+    p = PAIR_ADJ / f"{name}.json" if who == "adj" else PAIR_OUT / f"{name}_{who}.json"
+    return json.load(open(p, encoding="utf-8"))
+
+
+def paircheck(a):
+    name, who = a.arg, a.arg2
+    meta = {m["pid"]: m for m in json.load(open(PAIR_IN / f"{name}.json", encoding="utf-8"))}
+    want = set(json.load(open(PAIR_CMP / f"{name}.json", encoding="utf-8"))["pids"]) if who == "adj" else set(meta)
+    try:
+        r = _pload(name, who)
+    except (OSError, json.JSONDecodeError) as e:
+        print(f"ERROR: {e}")
+        return
+    errs = [] if r.get("batch") == name else [f"«batch» must be {name}"]
+    got = [x.get("pid") for x in r.get("items") or []]
+    if set(got) != want or len(got) != len(set(got)):
+        errs.append(f"«items» must give each of these pids once: {', '.join(sorted(want)) or '(none)'}")
+    for x in r.get("items") or []:
+        m = meta.get(x.get("pid"))
+        if m is None:
+            continue
+        pr = x.get("printed")
+        if not isinstance(pr, dict) or sorted(pr) != sorted(str(k) for k in m["images"]) or \
+                not all(isinstance(v, str) and v.strip() for v in pr.values()):
+            errs.append(f"{x['pid']}: «printed» must give what each image {m['images']} prints: {{\"1\": \"…\", …}}")
+        if x.get("v") not in V_PAIR:
+            errs.append(f"{x['pid']}: «v» must be one of {', '.join(V_PAIR)}")
+    print("OK" if not errs else "ERRORS:\n" + "\n".join(errs[:40]))
+
+
+def _psig(x):
+    import s23_phraseology as s23
+    return (x["v"], tuple(sorted((k, s23.mfold(v.strip().lower())) for k, v in x["printed"].items())))
+
+
+def paircompare(a):
+    name = a.arg
+    PAIR_CMP.mkdir(parents=True, exist_ok=True)
+    ia = {x["pid"]: x for x in _pload(name, "A")["items"]}
+    ib = {x["pid"]: x for x in _pload(name, "B")["items"]}
+    diff = [p for p in ia if _psig(ia[p]) != _psig(ib[p])]
+    blocks = (PAIR_IN / f"{name}.txt").read_text(encoding="utf-8").split("=== ")
+    for p in diff:
+        print("=== " + next(b for b in blocks if b.startswith(p)).rstrip())
+        print(f"  A: {json.dumps(ia[p], ensure_ascii=False)}\n  B: {json.dumps(ib[p], ensure_ascii=False)}\n")
+    json.dump({"batch": name, "pids": diff}, open(PAIR_CMP / f"{name}.json", "w", encoding="utf-8"))
+    print(f"{name}: pairs where the readers differ: {', '.join(diff) or 'none'}")
+
+
+def pairmerge(a):
+    """-> checkpoints/spelling_pairs.jsonl (tracked): the pairs the readers found to be one word spelled two ways, with
+    what every book prints and its page; no norm is chosen (survey В4)"""
+    ps = {p["pid"]: p for p in load_jsonl(ORTH / "pairs.jsonl")}
+    out, st = [], Counter()
+    for f in sorted(PAIR_IN.glob("P*.json")):
+        name = f.stem
+        try:
+            ia = {x["pid"]: x for x in _pload(name, "A")["items"]}
+            cmp_ = json.load(open(PAIR_CMP / f"{name}.json", encoding="utf-8"))
+            adj = {x["pid"]: x for x in _pload(name, "adj")["items"]} if cmp_["pids"] else {}
+        except OSError:
+            st["batches not done"] += 1
+            continue
+        for m in json.load(open(f, encoding="utf-8")):
+            x = adj.get(m["pid"]) or ia[m["pid"]]
+            how = "арбитр" if m["pid"] in adj else "два чтеца"
+            st[f"{x['v']}"] += 1
+            if x["v"] != "variant":
+                continue
+            p = ps[m["pid"]]
+            rows = []
+            for k, (side, o) in enumerate(_rows_of(p), 1):
+                rows.append({"side": side, "src": o["src"], "book": o["book"], "printed": x["printed"][str(k)], "page": o["page"]})
+            out.append({"pid": p["pid"], "corpus": [{"entry_id": c["entry_id"], "word": c["word"]} for c in p["corpus"]],
+                        "books": rows, "checked": how, **({"note": x["note"]} if x.get("note") else {})})
+    save_jsonl(CK / "spelling_pairs.jsonl", out)
+    print(json.dumps(dict(st), ensure_ascii=False))
+
+
+# ------------------------------------------------------------------ step 12: the etymology
+ETYM = ROOT / "local" / "etym12"
+
+
+def _kbrs_pages(refs, e):
+    m = re.search(r"КБРС-1989 с\. ([0-9–, ]+)", refs.of(e))
+    out = set()
+    for part in (m.group(1).split(",") if m else []):
+        a_, _, b_ = part.strip().partition("–")
+        if a_.isdigit():
+            out.update(range(int(a_), int(b_ or a_) + 1))
+    return out
+
+
+def _ru_stems(t):
+    return {w[:5] for w in re.findall(r"[а-яё]{4,}", (t or "").lower())}
+
+
+_LAT = str.maketrans({"š": "s", "č": "c", "ž": "z", "ë": "e", "é": "e", "è": "e", "'": "", "’": "", "ʹ": ""})
+_CYR = {"а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "e", "ж": "z", "з": "z", "и": "i", "й": "j",
+        "к": "k", "л": "l", "м": "m", "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t", "у": "u", "ф": "f",
+        "х": "x", "ц": "c", "ч": "c", "ш": "s", "щ": "sc", "ъ": "", "ы": "y", "ь": "", "э": "e", "ю": "ju", "я": "ja"}
+
+
+def _lat_stems(t, cyr=False):
+    """a Russian gloss as #56 transliterates it («ded, deduska», the diacritics lost in the layer) or a Cyrillic one, in
+    one lossy Latin -> the first 4 letters of its words"""
+    t = (t or "").lower()
+    t = "".join(_CYR.get(c, c) for c in t) if cyr else t.translate(_LAT).replace("ch", "x")
+    return {w[:4] for w in re.findall(r"[a-z]{4,}", t)}
+
+
+def etym(a):
+    """-> checkpoints/etym.jsonl (tracked; column «etym»): per corpus entry the etymologies the books give, each with
+    the book and page —
+      #56 Семенец-Гоуаш 2000: the Proto-Turkic form and the Old Turkic forms, as the readers read them on the images
+          (s42 book 56; the text layer only where they have not); the author's own reconstruction is marked «версия»;
+          the entry is the one of the word's KBRS page (homonyms on the same page: the reader-free choice is skipped);
+      #10 Батчаев 2010: the source language of the loan (ар., фарс. …); the entry by the meanings when the spelling
+          has homonyms; dropped where #56 gives a Proto-Turkic form (survey В29: the wrong labels of #10);
+      #55 Щербак 1961: the Turkic name of the animal (10 words)"""
+    import s23_phraseology as s23
+    from s19_sources import SourceRefs
+    mf = s23.mfold
+    refs = SourceRefs()
+    es = load_jsonl(F06)
+    es_by, hq = {e["entry_id"]: e for e in es}, _hq_decisions()
+    idx = {}
+    for e in es:
+        idx.setdefault(mf(re.sub(r"\d+$", "", e["word"]).strip().lower()), []).append(e)
+    by, st = {}, Counter()
+    read56 = {}
+    p = V42 / "56" / "units.jsonl"
+    if p.exists():
+        read56 = {u["uid"]: u for u in load_jsonl(p)}
+    pt_entries, amb56, amb10 = set(), [], []
+    for i, u in enumerate(load_jsonl(ETYM / "56.jsonl"), 1):
+        r = read56.get(f"u{i:04d}")
+        pt, ot = (r.get("pt") or "", r.get("ot") or "") if r else (u.get("pt") or "", u.get("ot") or "")
+        st["56: read on the images" if r else "56: the text layer only"] += 1
+        if not (pt or ot) or not u.get("word_cyr"):
+            st["56: no form or no Cyrillic word"] += 1
+            continue
+        cands = idx.get(mf(u["word_cyr"].lower()), [])
+        pages = set(u.get("kbrs_pages") or [])
+        on_page = [e for e in cands if pages & _kbrs_pages(refs, e)]
+        pick = on_page if on_page else (cands if len(cands) == 1 else [])
+        if len(pick) > 1:                     # homonyms on the same KBRS page: the one whose translation the gloss names
+            gl = _lat_stems(u.get("kbrs_gloss"))
+            sc = sorted(((len(gl & _lat_stems(e.get("def1"), cyr=True)), e["entry_id"], e) for e in pick), key=lambda x: -x[0])
+            if sc[0][0] and sc[0][0] > sc[1][0]:
+                pick = [sc[0][2]]
+                st["56: homonym told by the KBRS gloss"] += 1
+            elif f"u{i:04d}" in hq:
+                pick = [es_by[x] for x in hq[f"u{i:04d}"][0]]
+                st["56: homonym chosen by the readers"] += 1
+                if not pick:
+                    continue
+            else:
+                amb56.append({"unit": f"u{i:04d}", "word": u["word_cyr"], "gloss": u.get("kbrs_gloss"),
+                              "en": u.get("en"), "entries": [e["entry_id"] for e in pick]})
+                st["56: homonyms not told apart — to the readers"] += 1
+                continue
+        if not pick:
+            st["56: no corpus entry"] += 1
+            continue
+        text = "; ".join(x for x in (f"PT {pt}" if pt else "", f"OT {ot}" if ot else "") if x) + \
+            (" (версия автора)" if u.get("version") else "")
+        by.setdefault(pick[0]["entry_id"], []).append({"src": "#56", "book": "Семенец-Гоуаш-2000", "text": text,
+                                                       "page": u["page"]})
+        if pt:
+            pt_entries.add(pick[0]["entry_id"])
+        st["56: linked"] += 1
+    for fn in ("10.jsonl",):                  # the names of #10 (10_names) go to the layer of names, not here
+        for u in load_jsonl(ETYM / fn):
+            word = u.get("word") or u.get("name") or ""
+            lang = u.get("lang") or u.get("origin") or ""
+            if not word or not lang:
+                continue
+            cands = idx.get(mf(word.split("//")[0].strip().lower()), [])
+            if not cands:
+                st["10: no corpus entry"] += 1
+                continue
+            if len(cands) > 1:
+                rs = _ru_stems(" ".join(u.get("ru") or [u.get("meaning", "")]))
+                hit = [e for e in cands if rs & _ru_stems((e.get("def1") or "") + " " + (e.get("def2") or ""))]
+                if len(hit) != 1 and f"{fn}:{word}" in hq:
+                    hit = [es_by[x] for x in hq[f"{fn}:{word}"][0]]
+                    st["10: homonym chosen by the readers"] += 1
+                    if not hit:
+                        continue
+                    for e in hit[1:]:
+                        if e["entry_id"] not in pt_entries:
+                            by.setdefault(e["entry_id"], []).append({"src": "#10", "book": "Батчаев-2010", "text": lang,
+                                                                     "page": u["page"]})
+                    hit = hit[:1]
+                if len(hit) != 1:
+                    amb10.append({"unit": f"{fn}:{word}", "word": word, "ru": u.get("ru") or [u.get("meaning", "")],
+                                  "lang": lang, "page": u["page"], "entries": [e["entry_id"] for e in cands]})
+                    st["10: homonyms not told apart — to the readers"] += 1
+                    continue
+                cands = hit
+            eid = cands[0]["entry_id"]
+            if eid in pt_entries:
+                st["10: dropped — #56 gives a Proto-Turkic form (В29)"] += 1
+                continue
+            by.setdefault(eid, []).append({"src": "#10", "book": "Батчаев-2010", "text": lang, "page": u["page"]})
+            st["10: linked"] += 1
+    for u in load_jsonl(ETYM / "55.jsonl"):
+        cands = idx.get(mf((u.get("word_cyr") or "").lower()), [])
+        cands = [e for e in cands if _ru_stems(" ".join(u.get("ru") or [])) & _ru_stems(e.get("def1"))] or \
+            (cands if len(cands) == 1 else [])
+        if len(cands) != 1:
+            st["55: not linked"] += 1
+            continue
+        by.setdefault(cands[0]["entry_id"], []).append({"src": "#55", "book": "Щербак-1961",
+                                                        "text": f"{u.get('lang', '')} {u.get('etym', '')}".strip(),
+                                                        "page": u["page"]})
+        st["55: linked"] += 1
+    save_jsonl(CK / "etym.jsonl", [{"entry_id": k, "items": v} for k, v in sorted(by.items())])
+    save_jsonl(ETYM / "ambiguous.jsonl", [dict(x, src="#56") for x in amb56] + [dict(x, src="#10") for x in amb10])
+    st["entries"] = len(by)
+    print(json.dumps(dict(sorted(st.items())), ensure_ascii=False, indent=1))
+
+
+HQ_IN, HQ_OUT, HQ_CMP, HQ_ADJ = (ETYM / d for d in ("hq_in", "hq_out", "hq_cmp", "hq_adj"))
+LET = "abcdefghij"
+
+
+def hqprep(a):
+    """the words of #56 and #10 whose homonym the program could not tell -> local/etym12/hq_in/HNNN.{txt,json} for two
+    readers (prompts/s43_homonyms.md)"""
+    es = {e["entry_id"]: e for e in load_jsonl(F06)}
+    amb = load_jsonl(ETYM / "ambiguous.jsonl")
+    HQ_IN.mkdir(parents=True, exist_ok=True)
+    for k in range(0, len(amb), 60):
+        name = f"H{k // 60 + 1:03d}"
+        out, meta = [], []
+        for x in amb[k:k + 60]:
+            qid = f"h{amb.index(x) + 1:04d}"
+            if x["src"] == "#56":
+                out.append(f"=== {qid}  {x['word']} — книга #56 (англ.): {'; '.join(x.get('en') or [])}; "
+                           f"перевод КБРС в латинице книги: {x.get('gloss') or ''}")
+            else:
+                out.append(f"=== {qid}  {x['word']} — книга #10 (заимствование, {x['lang']}): {'; '.join(x['ru'])}")
+            for j, eid in enumerate(x["entries"][:len(LET)]):
+                e = es[eid]
+                out.append(f"   {LET[j]}) {e['word']} [{eid}, dict {e.get('dict_id')}; {' '.join(e.get('pos') or []) or '—'}] "
+                           f"{(e.get('def1') or '')[:150] or '(нет перевода)'}" +
+                           (f"  || ТСКБЯ: {(e.get('def2') or '')[:120]}" if e.get("def2") else ""))
+            meta.append({"id": qid, "unit": x["unit"], "src": x["src"], "entries": x["entries"][:len(LET)]})
+        (HQ_IN / f"{name}.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
+        json.dump(meta, open(HQ_IN / f"{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("batches:", (len(amb) + 59) // 60, "words:", len(amb))
+
+
+def _hload(name, who):
+    return json.load(open(HQ_ADJ / f"{name}.json" if who == "adj" else HQ_OUT / f"{name}_{who}.json", encoding="utf-8"))
+
+
+def hqcheck(a):
+    name, who = a.arg, a.arg2
+    meta = {m["id"]: m for m in json.load(open(HQ_IN / f"{name}.json", encoding="utf-8"))}
+    want = set(json.load(open(HQ_CMP / f"{name}.json", encoding="utf-8"))["ids"]) if who == "adj" else set(meta)
+    try:
+        r = _hload(name, who)
+    except (OSError, json.JSONDecodeError) as e:
+        print(f"ERROR: {e}")
+        return
+    errs = [] if r.get("batch") == name else [f"«batch» must be {name}"]
+    got = [x.get("id") for x in r.get("items") or []]
+    if set(got) != want or len(got) != len(set(got)):
+        errs.append(f"«items» must give each of these ids once: {', '.join(sorted(want)) or '(none)'}")
+    for x in r.get("items") or []:
+        m = meta.get(x.get("id"))
+        if m and not (isinstance(x.get("e"), list) and all(v in LET[:len(m["entries"])] for v in x["e"])):
+            errs.append(f"{x['id']}: «e» must be a list of the letters {', '.join(LET[:len(m['entries'])])} (empty: none fits)")
+    print("OK" if not errs else "ERRORS:\n" + "\n".join(errs[:40]))
+
+
+def hqcompare(a):
+    name = a.arg
+    HQ_CMP.mkdir(parents=True, exist_ok=True)
+    ia = {x["id"]: x for x in _hload(name, "A")["items"]}
+    ib = {x["id"]: x for x in _hload(name, "B")["items"]}
+    diff = [i for i in ia if sorted(ia[i]["e"]) != sorted(ib[i]["e"])]
+    blocks = (HQ_IN / f"{name}.txt").read_text(encoding="utf-8").split("=== ")
+    for i in diff:
+        print("=== " + next(b for b in blocks if b.startswith(i)).rstrip())
+        print(f"  A: {ia[i]['e']} {ia[i].get('note', '')}\n  B: {ib[i]['e']} {ib[i].get('note', '')}\n")
+    json.dump({"batch": name, "ids": diff}, open(HQ_CMP / f"{name}.json", "w", encoding="utf-8"))
+    print(f"{name}: words where the readers differ: {', '.join(diff) or 'none'}")
+
+
+def _hq_decisions():
+    """the readers' choices: unit -> ([entry ids], who)"""
+    out = {}
+    for f in sorted(HQ_IN.glob("H*.json")) if HQ_IN.exists() else []:
+        name = f.stem
+        try:
+            ia = {x["id"]: x for x in _hload(name, "A")["items"]}
+            cmp_ = json.load(open(HQ_CMP / f"{name}.json", encoding="utf-8"))
+            adj = {x["id"]: x for x in _hload(name, "adj")["items"]} if cmp_["ids"] else {}
+        except OSError:
+            continue
+        for m in json.load(open(f, encoding="utf-8")):
+            x = adj.get(m["id"]) or ia[m["id"]]
+            out[m["unit"]] = ([m["entries"][LET.index(v)] for v in x["e"]], "арбитр" if m["id"] in adj else "два чтеца")
+    return out
+
+
+# ------------------------------------------------------------------ step 14: the names
+NAMES = ROOT / "local" / "names14"
+V42 = ROOT / "local" / "vision42"
+NAME_BOOKS = [  # (survey number, the name in the cells, the file, the field of the name)
+    ("#04", "Алиевы-2003", NAMES / "04.jsonl"),
+    ("#26", "КБРС-1989, прил.", V42 / "26" / "units.jsonl"),
+    ("#23", "Джуртубаев-1999", NAMES / "23.jsonl"),
+    ("#23", "Джуртубаев-1999", NAMES / "23_stems.jsonl"),
+    ("#05", "Алиева-2011", NAMES / "05.jsonl"),
+    ("#03", "Акбаев-2010", NAMES / "03.jsonl"),
+    ("#10", "Батчаев-2010", ROOT / "local" / "etym12" / "10_names.jsonl"),
+    ("#52", "Шаманов-Лайпанов-2012", NAMES / "52.jsonl"),
+    ("#22", "Гузеев-Созаев-1982", NAMES / "22_names.jsonl"),
+    ("#34", "Суюнчев-Гочияева-1980", NAMES / "34_names.jsonl"),
+    ("#44", "Теммоев-2000", NAMES / "44_names.jsonl"),
+]
+KIND_RU = {"male": "мужское имя", "female": "женское имя", "surname": "фамилия", "epic": "имя нартского эпоса",
+           "stem": "основа фамилии", "other": "имя"}
+
+
+def _name_units(src, p):
+    """a book's units -> [{name, kind, ru, variants, origin, page}] (s39; #26 from s42: kb, ru with the stress)"""
+    out = []
+    for u in load_jsonl(p):
+        if src == "#26":
+            out.append({"name": u["kb"], "kind": u.get("kind", "other"), "ru": u.get("ru", ""), "variants": [],
+                        "origin": "", "page": u["page"]})
+            continue
+        kind = "stem" if u.get("stem") else (u.get("kind") or "other")
+        out.append({"name": (u.get("name") or "").strip(), "kind": kind, "ru": u.get("ru_form") or "",
+                    "variants": u.get("variants") or [], "origin": (u.get("origin") or "")[:40], "page": u["page"]})
+    return [x for x in out if x["name"]]
+
+
+def names(a):
+    """-> checkpoints/names.jsonl (tracked): one record per name (folded, a personal name or a surname — a surname
+    stem of #23 apart), with every book that has it and its page; the Russian forms, variants, gender and the origin
+    label of the books; the books' explanations of the names stay local (В3)"""
+    import s23_phraseology as s23
+    mf = s23.mfold
+    recs, order, st = {}, [], Counter()
+    for src, book, p in NAME_BOOKS:
+        if not p.exists():
+            st[f"not read yet: {src} {p.name}"] += 1
+            continue
+        for u in _name_units(src, p):
+            grp = "surname" if u["kind"] == "surname" else ("stem" if u["kind"] == "stem" else "name")
+            key = (mf(re.sub("́", "", u["name"]).lower()), grp)
+            r = recs.get(key)
+            if r is None:
+                r = recs[key] = {"name": u["name"], "kinds": [], "ru": [], "variants": [], "origin": [], "sources": []}
+                order.append(key)
+            if u["kind"] not in r["kinds"]:
+                r["kinds"].append(u["kind"])
+            for f, v in (("ru", u["ru"]), ("origin", u["origin"])):
+                if v and v not in r[f]:
+                    r[f].append(v)
+            for v in u["variants"]:
+                if v not in r["variants"] and mf(v.lower()) != key[0]:
+                    r["variants"].append(v)
+            if not any(s["src"] == src and s["page"] == u["page"] for s in r["sources"]):
+                r["sources"].append({"src": src, "book": book, "page": u["page"]})
+            st[f"units {src}"] += 1
+    out = []
+    for i, key in enumerate(order, 1):
+        r = recs[key]
+        kinds = [k for k in r["kinds"] if k != "other"] or r["kinds"]
+        out.append({"id": f"nm{i:05d}", "name": r["name"], "kind": " / ".join(KIND_RU[k] for k in kinds),
+                    "ru": r["ru"], "variants": r["variants"], "origin": r["origin"], "sources": r["sources"],
+                    "books": len({s["src"] for s in r["sources"]})})
+    save_jsonl(CK / "names.jsonl", out)
+    st["records"] = len(out)
+    st["in two books or more"] = sum(1 for r in out if r["books"] >= 2)
+    print(json.dumps(dict(sorted(st.items())), ensure_ascii=False, indent=1))
+
+
+# ------------------------------------------------------------------ step 15: the place names
+TOPO = ROOT / "local" / "topo15"
+TOPO_BOOKS = [
+    ("#50", "Хапаев-2013", TOPO / "50.jsonl"),
+    ("#27", "Коков-Шахмурзаев-1970", V42 / "27" / "units.jsonl"),
+    ("#16", "Гелаев-2015", V42 / "16" / "units.jsonl"),
+    ("#42", "РКБС-1965, прил.", TOPO / "42.jsonl"),
+    ("#22", "Гузеев-Созаев-1982", TOPO / "22.jsonl"),
+    ("#26", "КБРС-1989, прил.", V42 / "26g" / "units.jsonl"),
+    ("#40", "Хабичев-1980, прил.", V42 / "40" / "units.jsonl"),
+]
+
+
+def _short(t, n=160):
+    t = re.sub(r"\s+", " ", t or "").strip()
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+
+
+def _topo_units(src, p):
+    out, sect = [], ""
+    for u in load_jsonl(p):
+        if src == "#27":
+            parts = [{"word": x["word"], "gloss": x.get("gloss", "")} for x in u.get("parts") or []]
+            out.append({"name": u["head"], "variants": [], "ru": u.get("transcription", ""), "type": u.get("type", ""),
+                        "where": u.get("where", ""), "translation": u.get("translation", ""), "parts": parts,
+                        "see": u.get("see", []) + u.get("derived", []), "page": u["page"]})
+        elif src == "#16":
+            parts = [{"word": x["word"], "gloss": x.get("gloss", "")} for x in u.get("parts") or []]
+            sect = u.get("section") or sect              # a section runs on to the next heading (it may start before a batch)
+            out.append({"name": u["name"], "variants": [], "ru": "", "type": u.get("type", ""), "where": u.get("where", ""),
+                        "translation": u.get("meaning", ""), "parts": parts, "see": [], "section": sect,
+                        "page": u["page"]})
+        elif src == "#26":
+            out.append({"name": u["kb"], "variants": [], "ru": u.get("ru", ""), "type": u.get("section", ""),
+                        "where": "", "translation": "", "parts": [], "see": [],
+                        "full": " — ".join(x for x in (u.get("kb_full"), u.get("ru_full")) if x),
+                        "center": u.get("capital", ""), "page": u["page"]})
+        elif src == "#40":
+            reg = u.get("region", "")
+            if reg and not re.search(r"край|област", reg):
+                # the farms of p. 141–142 («В Адыге-Хабльском районе», «Пригородные») are those of the Karachay-
+                # Cherkess AO: one reader of the pilot wrote the sub-heading only (the arbiter of R001)
+                reg = "Карачаево-Черкесская автономная область, " + reg
+            out.append({"name": u["kb"], "variants": [], "ru": u.get("ru", ""), "type": "", "where": reg,
+                        "translation": "", "parts": [], "see": [],
+                        "center": " — ".join(x for x in (u.get("kb_center"), u.get("ru_center")) if x), "page": u["page"]})
+        else:
+            parts = []
+            for w in u.get("words") or []:
+                g = "; ".join(w.get("gloss") or []) if isinstance(w.get("gloss"), list) else (w.get("gloss") or "")
+                parts.append({"word": w["word"], "gloss": g})
+            objs = [{"type": _short(o.get("type", ""), 60), "where": _short(o.get("where", ""), 120)} for o in u.get("objects") or []]
+            out.append({"name": u["name"], "variants": u.get("variants") or [],
+                        "ru": "; ".join(x for x in [u.get("ru_name", "")] + (u.get("ru_alt") or []) if x),
+                        "type": u.get("type", "") or (u.get("type_kb") or ""), "where": u.get("where", ""),
+                        "translation": "", "parts": parts, "see": [u["see"]] if u.get("see") else [],
+                        "lang": u.get("lang", ""), "objects": objs, "page": u["page"]})
+    return [x for x in out if x["name"]]
+
+
+def toponyms(a):
+    """-> checkpoints/toponyms.jsonl (tracked): one record per article of a book — the name as printed, its variants,
+    the Russian form, the type and the place (short, as printed), the parts of the name with their glosses, the page;
+    the records of the same name in other books are linked («same_name»); the etymological comments stay local (В3)"""
+    import s23_phraseology as s23
+    mf = s23.mfold
+    out, st = [], Counter()
+    for src, book, p in TOPO_BOOKS:
+        if not p.exists():
+            st[f"not read yet: {src}"] += 1
+            continue
+        for u in _topo_units(src, p):
+            r = {"id": f"tp{len(out) + 1:05d}", "name": u["name"], "variants": u["variants"], "ru": u["ru"],
+                 "type": _short(u["type"], 80), "where": _short(u["where"]), "translation": _short(u["translation"], 80),
+                 "parts": [{"word": x["word"], "gloss": _short(x["gloss"], 80)} for x in u["parts"]][:8],
+                 "see": u["see"][:8], "src": src, "book": book, "page": u["page"]}
+            for k in ("lang", "objects", "center", "full", "section"):
+                if u.get(k):
+                    r[k] = u[k]
+            out.append(r)
+            st[f"records {src}"] += 1
+
+    def key(n):
+        return mf(re.sub(r"[́«»\"]", "", n).lower().replace("-", " ").strip())
+    by = {}
+    for r in out:
+        for n in [r["name"]] + r["variants"]:
+            by.setdefault(key(n), set()).add(r["id"])
+    src_of = {r["id"]: r["src"] for r in out}
+    for r in out:
+        same = set().union(*(by.get(key(n), set()) for n in [r["name"]] + r["variants"])) - {r["id"]}
+        others = sorted(i for i in same if src_of[i] != r["src"])
+        if others:
+            r["same_name"] = others[:12]
+            st["records with the same name in another book"] += 1
+    save_jsonl(CK / "toponyms.jsonl", out)
+    st["records"] = len(out)
+    print(json.dumps(dict(sorted(st.items())), ensure_ascii=False, indent=1))
+
+
+PHASES = {"orth": orth, "orthpairs": orthpairs, "pairimg": pairimg, "pairprep": pairprep, "paircheck": paircheck,
+          "paircompare": paircompare, "pairmerge": pairmerge, "etym": etym, "hqprep": hqprep, "hqcheck": hqcheck,
+          "hqcompare": hqcompare, "names": names, "toponyms": toponyms}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("phase", choices=list(PHASES))
+    ap.add_argument("arg", nargs="?")
+    ap.add_argument("arg2", nargs="?")
+    a = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")
+    PHASES[a.phase](a)
+
+
+if __name__ == "__main__":
+    main()

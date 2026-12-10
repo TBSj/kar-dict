@@ -2859,6 +2859,7 @@ def layermerge(a):
 LAUD_IN, LAUD_OUT, LAUD_SKEP = (LOC / d for d in ("laudit_in", "laudit_out", "laudit_skep"))
 LAYER_FIX = S23 / "layer_fixes.json"
 AUDIT_QUOTA = {"unit": 90, "variant": 60, "other_sense": 30, "inside": 30, "absent": 90}
+AUDIT_MUST = set()
 
 
 def _metas():
@@ -2876,9 +2877,10 @@ def layerauditprep(a, per_file=30):
     rnd = random.Random(SEED + 1)
     pick = []
     for st, q in AUDIT_QUOTA.items():
-        pool = sorted(i for i, v in final.items() if v["status"] == st)
+        pool = sorted(i for i, v in final.items() if v["status"] == st and i not in AUDIT_MUST)
         rnd.shuffle(pool)
         pick += pool[:q]
+    pick += sorted(AUDIT_MUST & set(final))     # the records that must be checked whatever the sample (s30: disputed)
     rnd.shuffle(pick)
     LAUD_IN.mkdir(parents=True, exist_ok=True)
 
@@ -3082,6 +3084,46 @@ def search_key(head, idx=None):
     return " ".join(toks)
 
 
+# survey В35 (the linguist, 2026-12-04): the column «статьи слов» of every phrase layer, over the readers' decisions.
+# The case forms of the nouns used as postpositions go to the noun (юсюнде, юсюне -> юс; ичинде -> ич1; тюбюнде -> тюб;
+# аллында -> аллы; артында -> арт1; къатында -> къат1; башындан -> баш; орнуна -> орун1) unless a reader took another
+# content entry (къатында «at the woman's» -> къатын); the copula, particles, pure postpositions and pronouns go to none
+WORD_NOUNS = {"юсю": "e_39095", "ичи": "e_13468", "тюбю": "e_32078", "аллы": "e_02847", "арты": "e_03686",
+              "къаты": "e_16714", "башы": "e_05668", "орну": "e_23175"}
+WORD_NOUN_FORM = re.compile(r"^(" + "|".join(WORD_NOUNS) + r")(н|м|нг|быз|биз|буз|бюз|гъыз|гиз|гъуз|гюз)"
+                            r"(да|де|дан|ден|а|е|гъа|ге|деги|дагъы)$")
+WORD_FUNC_FORM = re.compile(r"^(эди|эсе)(м|нг|к|гиз|ле)?$|^(тюл|тюйюл)(дю|дюле|ме|мю|се)?$|^кибик(ди|диле)?$")
+WORD_FUNC_POS = {"послелог", "частица", "мест."}
+WORD_CONTENT_POS = ("сущ", "глаг", "прил")
+
+
+def word_rule(tok, eid, es_by):
+    """survey В35 -> the entry the word of a phrase goes to: an entry_id, "-" (none), or eid as the readers gave it"""
+    t = tok.lower().replace("ё", "е")
+    e = es_by.get(eid)
+    m = WORD_NOUN_FORM.match(t)
+    if m:
+        to = WORD_NOUNS[m.group(1)]
+        other = e and e["word"].rstrip("0123456789") != es_by[to]["word"].rstrip("0123456789") and \
+            any(p.startswith(WORD_CONTENT_POS) for p in e.get("pos") or [])
+        if not other:                      # a homonym of the noun (къат2 «слой»), a form entry, "-", "?" -> the noun
+            return to
+    if WORD_FUNC_FORM.match(t):
+        return "-"
+    if e and e.get("pos") and all(p in WORD_FUNC_POS for p in e["pos"]):
+        return "-"
+    return eid
+
+
+def word_rules(words, es_by, stat):
+    """В35 over the words of one phrase; a phrase with no content word left keeps the readers' entries (Ма сеннге!)"""
+    out = [{**w, "entry_id": word_rule(w["tok"], w["entry_id"], es_by)} for w in words]
+    if not any(w["entry_id"] not in ("-", "x") for w in out):
+        out = [{**w, "entry_id": w["entry_id"] if w["entry_id"] != "-" else o["entry_id"]} for w, o in zip(out, words)]
+    stat["word: rule В35 changed the readers' entry"] += sum(w["entry_id"] != o["entry_id"] for w, o in zip(out, words))
+    return out
+
+
 def linguist_checks():
     """the linguist's checks of the review sample (checkpoints/shards/s23/layer_review.json, the answers kept verbatim)
     -> {id: {verdict, date}}; a remark on a record stands in place of the verdict"""
@@ -3126,7 +3168,7 @@ def layer(a):
             return [it["text"] + (f" ({', '.join(it['labels'])})" if it.get("labels") else "")
                     for p in x["parts"] if p[0] == "g" and p[2]["kind"] in kinds for it in p[2]["items"]]
         words = []
-        for w in d["words"]:
+        for w in word_rules(d["words"], es_by, stat):          # survey В35
             if w["entry_id"] == "-":
                 continue
             if w["entry_id"] == "?":

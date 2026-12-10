@@ -41,13 +41,30 @@ def legend(wb, rows):
         ws.append([s["code"], s["record"], s["fields"], s["how"], n[s["code"]], paged[s["code"]], s["rights"]])
     from s19_sources import LEGEND_EXTRA
     ws.append([])
-    ws.append(["Книги других столбцов (шаг 5 обзора): их текст в статьи не берётся; ссылка с книгой и страницей — в "
+    ws.append(["Книги других столбцов и листов (шаги 5–15 обзора): их текст в статьи не берётся; ссылка с книгой и страницей — в "
                "самом столбце"])
     ws.cell(ws.max_row, 1).font = Font(bold=True)
     ws.append(["код", "издание", "что берётся", "как получено", "столбец", "", "права (как в книге)"])
     for c in ws[ws.max_row]:
         c.font = Font(bold=True)
-    for s in LEGEND_EXTRA:
+    extra = [dict(e) for e in LEGEND_EXTRA]
+    try:                                        # the books of steps 7–10 (s41): what each gives, from its queue
+        from s41_queue import SOURCES as S41
+    except Exception:
+        S41 = {}
+    have = {e["code"]: e for e in extra}
+    for code, s in S41.items():
+        cols = [c for c, on in (("лист «кандидаты»", any(t in s["tasks"] for t in "WS")), ("ru_other", "N" in s["tasks"]),
+                                ("labels_other", "L" in s["tasks"]), ("latin", "X" in s["tasks"])) if on]
+        if s["name"] in have:
+            have[s["name"]]["column"] += "; " + ", ".join(cols) + " (шаги 7–10)"
+            continue
+        extra.append({"code": s["name"], "column": "; ".join(cols), "record": f"{s['title']} ({code} обзора)",
+                      "fields": s["about"] + f"; новые слова и значения — класс {s['class']}" +
+                                (f"; помета книги «{s['label']}» — столбец labels_other" if s.get("label") else ""),
+                      "how": "разбор книги (pipeline/s32–s35); сверка с корпусом — чтецы-модели и скептики "
+                             "(pipeline/s41_queue.py)", "rights": "не выписано"})
+    for s in extra:
         ws.append([s["code"], s["record"], s["fields"], s["how"], s["column"], "", s["rights"]])
     for row in ws.iter_rows(min_row=4):
         for c in row:
@@ -59,7 +76,7 @@ def legend(wb, rows):
 PHRAS_RU = {"id": "№", "phrase": "фраза", "phrase_book": "как в книге", "type": "тип", "labels": "пометы",
             "variants": "варианты", "used_with": "употребляется с", "optional": "необязательные слова",
             "key_word": "ключевое слово книги", "key": "ключ поиска", "ru": "толкование (наше)", "synonyms": "синонимы",
-            "home": "домашняя статья", "words": "статьи слов", "in_corpus": "в корпусе", "corpus": "фразы корпуса",
+            "antonyms": "антонимы", "same_as": "в других словарях", "home": "домашняя статья", "words": "статьи слов", "in_corpus": "в корпусе", "corpus": "фразы корпуса",
             "checked": "кто решил", "linguist": "проверено лингвистом", "page": "с.", "source": "источник"}
 
 
@@ -101,9 +118,49 @@ def phras_sheet(wb):
     for c in ws[1]:
         c.font = Font(bold=True)
     ws.freeze_panes = "C2"
-    for col, w in {"A": 8, "B": 34, "C": 34, "D": 13, "E": 14, "F": 18, "G": 18, "H": 12, "I": 12, "J": 26, "K": 44,
-                   "L": 30, "M": 14, "N": 34, "O": 14, "P": 60, "Q": 30, "R": 20, "S": 5, "T": 22}.items():
-        ws.column_dimensions[col].width = w
+    widths = {"id": 8, "phrase": 34, "phrase_book": 34, "type": 13, "labels": 14, "variants": 18, "used_with": 18,
+              "optional": 12, "key_word": 12, "key": 26, "ru": 44, "synonyms": 30, "antonyms": 24, "same_as": 40,
+              "home": 14, "words": 34, "in_corpus": 14, "corpus": 60, "checked": 30, "linguist": 20, "page": 5,
+              "source": 22}
+    from openpyxl.utils import get_column_letter
+    for i, h in enumerate(rows[0], 1):
+        ws.column_dimensions[get_column_letter(i)].width = widths.get(h, 14)
+    return len(rows) - 1
+
+
+TABLES = [  # the tables of survey steps 11, 14, 15 (s43 -> s7_export): file, sheet, headers, widths
+    ("final_spelling.csv", "написания",
+     {"pid": "№", "corpus": "слово корпуса", "ours": "наше написание: где напечатано",
+      "other": "другое написание: где напечатано", "checked": "кто решил", "note": "заметка"},
+     {"pid": 8, "corpus": 26, "ours": 50, "other": 50, "checked": 12, "note": 40}),
+    ("final_names.csv", "имена",
+     {"id": "№", "name": "имя", "kind": "что", "ru": "русская форма", "variants": "варианты", "origin": "происхождение (книга)",
+      "books": "книг", "sources": "источник"},
+     {"id": 9, "name": 20, "kind": 18, "ru": 22, "variants": 22, "origin": 18, "books": 6, "sources": 60}),
+    ("final_toponyms.csv", "топонимы",
+     {"id": "№", "name": "название", "variants": "варианты", "ru": "русская форма", "type": "тип", "where": "где",
+      "translation": "перевод (книга)", "parts": "части названия", "objects": "объекты", "see": "см. также",
+      "same_name": "то же название в других книгах", "source": "источник"},
+     {"id": 9, "name": 24, "variants": 18, "ru": 20, "type": 18, "where": 40, "translation": 22, "parts": 40,
+      "objects": 40, "see": 18, "same_name": 22, "source": 24}),
+]
+
+
+def table_sheet(wb, fn, title, ru, widths):
+    p = CK / fn
+    if not p.exists():
+        return 0
+    rows = list(csv.reader(open(p, encoding="utf-8-sig")))
+    ws = wb.create_sheet(title)
+    ws.append([ru.get(h, h) for h in rows[0]])
+    for r in rows[1:]:
+        ws.append([int(v) if v.isdigit() else v for v in r])
+    for c in ws[1]:
+        c.font = Font(bold=True)
+    ws.freeze_panes = "C2"
+    from openpyxl.utils import get_column_letter
+    for i, h in enumerate(rows[0], 1):
+        ws.column_dimensions[get_column_letter(i)].width = widths.get(h, 14)
     return len(rows) - 1
 
 
@@ -130,9 +187,10 @@ def main():
     legend(wb, rows)
     nph = phras_sheet(wb)
     nca = cands_sheet(wb)
+    ntab = {title: table_sheet(wb, fn, title, ru, w) for fn, title, ru, w in TABLES}
     wb.save(CK / "final.xlsx")
     print(f"final.xlsx: {len(rows) - 1} entries, {cut} cells cut at {LIMIT} chars; sheet «фразеология»: {nph} records; "
-          f"sheet «кандидаты»: {nca}")
+          f"sheet «кандидаты»: {nca}; " + "; ".join(f"sheet «{k}»: {v}" for k, v in ntab.items()))
 
 
 if __name__ == "__main__":

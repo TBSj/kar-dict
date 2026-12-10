@@ -18,6 +18,9 @@ checkpoints/07_final.jsonl
 checkpoints/final.csv
 checkpoints/final_phraseology.csv
 checkpoints/final_candidates.csv
+checkpoints/final_names.csv
+checkpoints/final_toponyms.csv
+checkpoints/final_spelling.csv
 checkpoints/final.xlsx
 # book page images rendered for the S7 audit (s7_audit_prep.py; copyright)
 checkpoints/qa/audit/*.png
@@ -30,3 +33,4 @@ checkpoints/qa/audit/*.png
 checkpoints/review_queues/
 checkpoints/review_data.json
 review/
+.codex
