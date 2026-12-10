@@ -229,10 +229,12 @@ def tables():
     final_spelling.csv, names.jsonl -> final_names.csv, toponyms.jsonl -> final_toponyms.csv (sheets «написания»,
     «имена», «топонимы» of final.xlsx)"""
     def src_text(ss):
-        by = {}
+        by, scan = {}, {}
         for s in ss:
             by.setdefault(s["book"], []).append(str(s["page"]))
-        return "; ".join(f"{b} с. {', '.join(dict.fromkeys(p))}" for b, p in by.items())
+            scan.setdefault(s["book"], []).extend(s.get("scan", []))   # s43 _scan_fix: the и/н of the КБРС scan
+        return "; ".join(f"{b} с. {', '.join(dict.fromkeys(p))}" +
+                         (f" (на скане: {', '.join(dict.fromkeys(scan[b]))})" if scan[b] else "") for b, p in by.items())
     specs = [
         ("spelling_pairs.jsonl", "final_spelling.csv",
          ["pid", "corpus", "ours", "other", "checked", "note"],
@@ -254,7 +256,7 @@ def tables():
                     "parts": "; ".join(f"{p['word']} «{p['gloss']}»" if p["gloss"] else p["word"] for p in r["parts"]),
                     "objects": "; ".join(f"{i}) {o['type']}, {o['where']}".rstrip(", ") for i, o in enumerate(r.get("objects", []), 1)),
                     "see": "; ".join(r["see"]), "same_name": "; ".join(r.get("same_name", [])),
-                    "source": f"{r['book']} с. {r['page']}"}),
+                    "source": f"{r['book']} с. {r['page']}" + (f" (на скане: {', '.join(r['scan'])})" if r.get("scan") else "")}),
     ]
     for src, dst, cols, row in specs:
         p = CK / src

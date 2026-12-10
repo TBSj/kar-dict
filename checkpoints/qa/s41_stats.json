@@ -1,0 +1,253 @@
+{
+ "units": {
+  "#02": 696,
+  "#03": 88,
+  "#07": 771,
+  "#08": 262,
+  "#09": 503,
+  "#12": 236,
+  "#13": 2227,
+  "#15": 1207,
+  "#17": 3261,
+  "#19": 5155,
+  "#20": 5103,
+  "#24": 372,
+  "#35": 1890,
+  "#40": 3388,
+  "#41": 854,
+  "#47": 1616,
+  "#50": 1511,
+  "#54": 4290
+ },
+ "sorted by the program": {
+  "#08": {
+   "no_ru": 8,
+   "word?": 106,
+   "sense?": 93,
+   "known": 55
+  },
+  "#12": {
+   "no_ru": 4,
+   "word?": 130,
+   "sense?": 40,
+   "known": 62
+  },
+  "#09": {
+   "known": 229,
+   "sense?": 139,
+   "word?": 123,
+   "no_ru": 12
+  },
+  "#13": {
+   "sense?": 610,
+   "no_ru": 31,
+   "word?": 1205,
+   "known": 381
+  },
+  "#24": {
+   "word?": 232,
+   "known": 73,
+   "sense?": 64,
+   "no_ru": 3
+  },
+  "#20": {
+   "word?": 94,
+   "known": 4528,
+   "sense?": 406,
+   "no_ru": 75
+  },
+  "#19": {
+   "known": 5010,
+   "word?": 145
+  },
+  "#54": {
+   "word?": 126,
+   "sense?": 777,
+   "known": 3231,
+   "no_ru": 156
+  },
+  "#17": {
+   "word?": 71,
+   "known": 2634,
+   "sense?": 472,
+   "no_ru": 84
+  },
+  "#32": {},
+  "#06": {},
+  "#15": {
+   "word?": 34,
+   "known": 1103,
+   "no_ru": 24,
+   "sense?": 46
+  },
+  "#02": {
+   "no_ru": 13,
+   "known": 310,
+   "word?": 222,
+   "sense?": 151
+  },
+  "#07": {
+   "word?": 102,
+   "sense?": 112,
+   "no_ru": 10,
+   "known": 547
+  },
+  "#03": {
+   "word?": 14,
+   "known": 65,
+   "sense?": 9
+  },
+  "#35": {
+   "known": 1535,
+   "sense?": 214,
+   "word?": 104,
+   "no_ru": 37
+  },
+  "#40": {
+   "sense?": 519,
+   "known": 2399,
+   "word?": 372,
+   "no_ru": 98
+  },
+  "#41": {
+   "known": 493,
+   "sense?": 256,
+   "word?": 74,
+   "no_ru": 31
+  },
+  "#47": {
+   "no_ru": 158,
+   "known": 970,
+   "sense?": 375,
+   "word?": 113
+  },
+  "#50": {
+   "known": 887,
+   "sense?": 348,
+   "word?": 239,
+   "no_ru": 37
+  }
+ },
+ "read": {
+  "decisions": 14258,
+  "by kind and verdict": {
+   "L no": 5581,
+   "L yes": 3046,
+   "N skip": 13,
+   "N ru": 465,
+   "N word": 36,
+   "N known": 33,
+   "N sense": 31,
+   "N variant": 8,
+   "S known": 709,
+   "S word": 672,
+   "S sense": 165,
+   "S skip": 58,
+   "S ru": 11,
+   "S variant": 55,
+   "W variant": 185,
+   "W word": 2145,
+   "W skip": 446,
+   "W known": 357,
+   "W sense": 18,
+   "W ru": 3,
+   "X no": 98,
+   "X same": 118,
+   "X refines": 5
+  },
+  "two readers agreed / disputed (N, X)": {
+   "agreed": 719,
+   "disputed": 88
+  }
+ },
+ "skeptics": {
+  "L yes -> no": 4,
+  "N ru -> ru": 3,
+  "N ru -> sense": 1,
+  "N sense -> known": 1,
+  "N sense -> ru": 7,
+  "N sense -> word": 1,
+  "N word -> known": 2,
+  "N word -> variant": 2,
+  "S ru -> known": 3,
+  "S ru -> word": 1,
+  "S sense -> known": 3,
+  "S sense -> variant": 1,
+  "S sense -> word": 16,
+  "S word -> known": 116,
+  "S word -> ru": 1,
+  "S word -> sense": 19,
+  "S word -> skip": 1,
+  "S word -> variant": 23,
+  "S word -> word": 2,
+  "W word -> known": 60,
+  "W word -> sense": 4,
+  "W word -> skip": 5,
+  "W word -> variant": 34,
+  "W word -> word": 11,
+  "X same -> no": 2,
+  "checked L yes": 131,
+  "checked N ru": 459,
+  "checked N sense": 39,
+  "checked N word": 39,
+  "checked S ru": 14,
+  "checked S sense": 166,
+  "checked S word": 815,
+  "checked W ru": 3,
+  "checked W sense": 14,
+  "checked W word": 2248,
+  "checked X refines": 5,
+  "checked X same": 120,
+  "kept W word (second opinion disagrees)": 2,
+  "refuted L yes": 4,
+  "refuted N ru": 4,
+  "refuted N sense": 9,
+  "refuted N word": 4,
+  "refuted S ru": 4,
+  "refuted S sense": 20,
+  "refuted S word": 162,
+  "refuted W word": 116,
+  "refuted X same": 2
+ },
+ "result": {
+  "candidates": {
+   "слово A": 436,
+   "слово B": 553,
+   "значение C": 77,
+   "слово C": 1714,
+   "значение A": 63,
+   "значение B": 39
+  },
+  "candidates by book": {
+   "Аппоев-2004": 78,
+   "Боташев-1998": 1581,
+   "ОбщПолит-1980": 277,
+   "Отаров-Габаева-2000": 90,
+   "Жарашуева-2005": 236,
+   "Акбаев-2010": 5,
+   "Акбаев-2011": 182,
+   "Базиев-Шаутаева-1999": 148,
+   "Хапаевы-2022": 144,
+   "Блимготов-2005": 139,
+   "Гузеев-2000": 15,
+   "Джулабов-1992": 23,
+   "Боташев-2010": 40,
+   "Гузеев-2003": 62,
+   "Салпагаров-Биджиев-2006": 41,
+   "Гочияева-1993": 6
+  },
+  "entries given a translation": 370,
+  "labels by book": {
+   "Боташев-2010": 1107,
+   "Аппоев-2004": 453,
+   "Акбаев-2011": 255,
+   "Отаров-Габаева-2000": 461,
+   "Хапаев-2013": 41,
+   "ОбщПолит-1980": 380,
+   "Акбаев-2010": 54,
+   "Хапаев-Айбазова-2005": 78,
+   "Салпагаров-Биджиев-2006": 60
+  },
+  "entries given Latin": 97
+ }
+}

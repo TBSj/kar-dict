@@ -414,8 +414,16 @@ def etym(a):
         if pt:
             pt_entries.add(pick[0]["entry_id"])
         st["56: linked"] += 1
+    read10 = {}                               # s42: the words at the spine and the meanings of the skewed pages of #10,
+    p = V42 / "10" / "units.jsonl"            # read on the images (uid u<line of 10.jsonl>)
+    if p.exists():
+        read10 = {u["uid"]: u for u in load_jsonl(p)}
     for fn in ("10.jsonl",):                  # the names of #10 (10_names) go to the layer of names, not here
-        for u in load_jsonl(ETYM / fn):
+        for i, u in enumerate(load_jsonl(ETYM / fn), 1):
+            r = read10.get(f"u{i:04d}")
+            if r:
+                u = {**u, "word": r.get("word") or u.get("word"), "ru": r.get("ru") or u.get("ru")}
+                st["10: read on the images"] += 1
             word = u.get("word") or u.get("name") or ""
             lang = u.get("lang") or u.get("origin") or ""
             if not word or not lang:
@@ -572,13 +580,62 @@ KIND_RU = {"male": "мужское имя", "female": "женское имя", "
            "stem": "основа фамилии", "other": "имя"}
 
 
+# The scan of the КБРС-1989 appendices (#26 names, #26g place names) prints «н» so that it reads «и» and the other way
+# round — even the column head «написание» reads «иаписаиие».  The readers kept such a letter as the scan shows it and
+# wrote «опечатка: ожидается X» in the note (s42 prompt, book 26).  The tables take a word of X in place of a word of
+# the field only when the two differ in и↔н alone (the same length; every other letter and the stress stay as the scan
+# shows them — an expected word given for the other column never leaks in); what the scan shows goes to the source
+# cell («на скане: …»).  Other notes (a missing letter, к/х, ь) leave the word as printed
+_EXPECT = re.compile(r"ожида(?:ется|лось)\s*«?([^;,.»()]+)")
+_WORD = re.compile(r"[А-ЯЁа-яёЎўЪъ́]+")
+
+
+def _flip_in(w, x):
+    """w with the и/н of x where the two words differ in и↔н only, else None"""
+    bw = [(i, c) for i, c in enumerate(w) if c != "́"]
+    bx = x.replace("́", "")
+    if len(bw) != len(bx):
+        return None
+    out, n = list(w), 0
+    for (i, c), d in zip(bw, bx):
+        if c.lower() == d.lower():
+            continue
+        if {c.lower(), d.lower()} != {"и", "н"}:
+            return None
+        out[i], n = (d.lower() if c.islower() else d.upper()), n + 1
+    return "".join(out) if n else None
+
+
+def _scan_fix(u, fields):
+    """-> (the unit with the и/н of the scan read as expected in `fields`, [the words as the scan shows them])"""
+    want = [w for m in _EXPECT.finditer(u.get("note") or "") for w in _WORD.findall(m.group(1)) if len(w) >= 3]
+    if not want:
+        return u, []
+    u, shown = dict(u), []
+    for f in fields:
+        if not u.get(f):
+            continue
+
+        def repl(m):
+            w = m.group(0)
+            for x in want:
+                y = _flip_in(w, x)
+                if y:
+                    shown.append(w)
+                    return y
+            return w
+        u[f] = _WORD.sub(repl, u[f])
+    return u, list(dict.fromkeys(shown))
+
+
 def _name_units(src, p):
     """a book's units -> [{name, kind, ru, variants, origin, page}] (s39; #26 from s42: kb, ru with the stress)"""
     out = []
     for u in load_jsonl(p):
         if src == "#26":
+            u, shown = _scan_fix(u, ("kb", "ru"))
             out.append({"name": u["kb"], "kind": u.get("kind", "other"), "ru": u.get("ru", ""), "variants": [],
-                        "origin": "", "page": u["page"]})
+                        "origin": "", "page": u["page"], "scan": shown})
             continue
         kind = "stem" if u.get("stem") else (u.get("kind") or "other")
         out.append({"name": (u.get("name") or "").strip(), "kind": kind, "ru": u.get("ru_form") or "",
@@ -613,7 +670,9 @@ def names(a):
                 if v not in r["variants"] and mf(v.lower()) != key[0]:
                     r["variants"].append(v)
             if not any(s["src"] == src and s["page"] == u["page"] for s in r["sources"]):
-                r["sources"].append({"src": src, "book": book, "page": u["page"]})
+                r["sources"].append({"src": src, "book": book, "page": u["page"], **({"scan": u["scan"]} if u.get("scan") else {})})
+                if u.get("scan"):
+                    st[f"{src}: a letter of the scan read as expected"] += 1
             st[f"units {src}"] += 1
     out = []
     for i, key in enumerate(order, 1):
@@ -661,10 +720,11 @@ def _topo_units(src, p):
                         "translation": u.get("meaning", ""), "parts": parts, "see": [], "section": sect,
                         "page": u["page"]})
         elif src == "#26":
+            u, shown = _scan_fix(u, ("kb", "ru", "kb_full", "ru_full", "capital"))
             out.append({"name": u["kb"], "variants": [], "ru": u.get("ru", ""), "type": u.get("section", ""),
                         "where": "", "translation": "", "parts": [], "see": [],
                         "full": " — ".join(x for x in (u.get("kb_full"), u.get("ru_full")) if x),
-                        "center": u.get("capital", ""), "page": u["page"]})
+                        "center": u.get("capital", ""), "page": u["page"], "scan": shown})
         elif src == "#40":
             reg = u.get("region", "")
             if reg and not re.search(r"край|област", reg):
@@ -704,9 +764,11 @@ def toponyms(a):
                  "type": _short(u["type"], 80), "where": _short(u["where"]), "translation": _short(u["translation"], 80),
                  "parts": [{"word": x["word"], "gloss": _short(x["gloss"], 80)} for x in u["parts"]][:8],
                  "see": u["see"][:8], "src": src, "book": book, "page": u["page"]}
-            for k in ("lang", "objects", "center", "full", "section"):
+            for k in ("lang", "objects", "center", "full", "section", "scan"):
                 if u.get(k):
                     r[k] = u[k]
+            if u.get("scan"):
+                st[f"{src}: a letter of the scan read as expected"] += 1
             out.append(r)
             st[f"records {src}"] += 1
 

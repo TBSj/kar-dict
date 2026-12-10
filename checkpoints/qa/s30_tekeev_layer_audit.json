@@ -1,0 +1,38 @@
+{
+ "records checked": 1975,
+ "by status": {
+  "unit": 1297,
+  "variant": 275,
+  "absent": 321,
+  "other_sense": 44,
+  "inside": 38
+ },
+ "words confirm": 47,
+ "links confirm": 122,
+ "links refute": 5,
+ "gloss confirm": 88,
+ "words unsure": 2,
+ "gloss refute": 1,
+ "gloss unsure": 1,
+ "errors (confirmed by the skeptic)": {
+  "links": {
+   "errors in the sample": 122,
+   "estimate for the layer": 186,
+   "plus-minus": 32,
+   "share": 0.062
+  },
+  "words": {
+   "errors in the sample": 47,
+   "estimate for the layer": 73,
+   "plus-minus": 21,
+   "share": 0.024
+  },
+  "gloss": {
+   "errors in the sample": 88,
+   "estimate for the layer": 137,
+   "plus-minus": 28,
+   "share": 0.045
+  }
+ },
+ "fixes": 257
+}

@@ -2860,6 +2860,7 @@ LAUD_IN, LAUD_OUT, LAUD_SKEP = (LOC / d for d in ("laudit_in", "laudit_out", "la
 LAYER_FIX = S23 / "layer_fixes.json"
 AUDIT_QUOTA = {"unit": 90, "variant": 60, "other_sense": 30, "inside": 30, "absent": 90}
 AUDIT_MUST = set()
+AUDIT_START = 0                                 # the batches already there (s30 auditprep more: A37, A38 …)
 
 
 def _metas():
@@ -2890,7 +2891,7 @@ def layerauditprep(a, per_file=30):
         e = es_by[eid]
         return f"{e['word']} [{' '.join(e.get('pos') or []) or '—'}] {_egloss(e, 70)}"
     for k in range(0, len(pick), per_file):
-        name = f"A{k // per_file + 1:02d}"
+        name = f"A{AUDIT_START + k // per_file + 1:02d}"
         out, meta = [], []
         for i in pick[k:k + per_file]:
             x, v, m = arts[i], final[i], metas[i]

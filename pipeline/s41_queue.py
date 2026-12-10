@@ -392,6 +392,7 @@ def readmerge(a):
 VIN, VOUT = LOC / "ver_in", LOC / "ver_out"
 VBATCH = 60
 VERIFY_V = ("ru", "sense", "word", "yes", "same", "refines")
+VERIFY_SAMPLE = {"L": 0.1}                       # `verifyprep all` checks every positive decision
 
 
 def verifyprep(a):
@@ -401,6 +402,14 @@ def verifyprep(a):
         for b in f.read_text(encoding="utf-8").split("\n## ")[1:]:
             blocks.setdefault(f.stem[0], {})[b.split()[0]] = b.rstrip()
     pos = [d for d in dec if d["v"] in VERIFY_V and d["how"] != "program"]
+    if a.arg != "all":                          # Ali 2026-12-10 (saving the model budget): a label of a book goes
+        import random, math                     # to the skeptics on a 10 % sample; the rest stays as the reader gave it
+        for kind, share in VERIFY_SAMPLE.items():
+            xs = sorted((d for d in pos if d["kind"] == kind), key=lambda d: d["q"])
+            random.Random(41).shuffle(xs)
+            keep = {d["q"] for d in xs[:math.ceil(len(xs) * share)]}
+            print(f"verifyprep: {kind} — {len(keep)} of {len(xs)} positive decisions sampled")
+            pos = [d for d in pos if d["kind"] != kind or d["q"] in keep]
     VIN.mkdir(parents=True, exist_ok=True)
     n = 0
     for kind in "NWSLX":
@@ -467,7 +476,9 @@ def verifymerge(a):
     dropped (word / sense / ru -> skip / known; yes -> no; same / refines -> no) -> checkpoints/shards/s41/verify.json"""
     dec = json.load(open(S41 / "decisions.json", encoding="utf-8"))
     es_by = {e["entry_id"]: e for e in load_jsonl(F06)}
-    by = {d["q"]: d for d in dec["items"]}
+    # an item may be asked twice (a label and a sense, a sense and a Latin name — 418 items): the decision is the
+    # one of the batch's kind
+    by = {(d["q"], d["kind"]): d for d in dec["items"]}
     out, st = [], Counter()
     for f in sorted(VIN.glob("V*.json")):
         bid = f.stem
@@ -478,7 +489,7 @@ def verifymerge(a):
         s1 = {i["id"]: i for i in json.load(open(p1, encoding="utf-8"))["items"]}
         s2 = {i["id"]: i for i in json.load(open(p2, encoding="utf-8"))["items"]} if p2.exists() else {}
         for q in json.load(open(f, encoding="utf-8")):
-            d, r1 = by[q], s1[q]
+            d, r1 = by[(q, bid[1])], s1[q]
             st[f"checked {d['kind']} {d['v']}"] += 1
             if r1["verdict"] == "holds":
                 d["verified"] = "checked"
@@ -488,7 +499,7 @@ def verifymerge(a):
                 st["refuted, no second opinion (kept)"] += 1
                 continue
             st[f"refuted {d['kind']} {d['v']}"] += 1
-            rec = {"q": q, "was": {k: d.get(k) for k in ("v", "e", "ru") if d.get(k)}, "skeptic": r1["reason"],
+            rec = {"q": q, "kind": d["kind"], "was": {k: d.get(k) for k in ("v", "e", "ru") if d.get(k)}, "skeptic": r1["reason"],
                    "second": r2["reason"], "agree": r2["verdict"] == "agree"}
             if r2["verdict"] == "agree":
                 fx = r1.get("fix") or {"v": {"L": "no", "X": "no"}.get(d["kind"], "skip")}

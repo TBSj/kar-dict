@@ -697,6 +697,16 @@ def auditprep(a):
     sts = ("unit", "variant", "other_sense", "inside", "absent", "unchecked")
     if getattr(a, "arg", None) == "all":
         s23.AUDIT_QUOTA = {st: 10 ** 6 for st in sts}
+    elif getattr(a, "arg", None) == "more":     # `auditprep more L050` (Ali 2026-12-10): every record of the batches
+        first = int(a.arg2[1:])                 # from L050 on (read by the cheaper model) not audited yet, as new
+        done = {m["id"] for f in s23.LAUD_IN.glob("A*.json")             # batches after the ones already there
+                for m in json.load(open(f, encoding="utf-8"))}
+        ids = {m["id"] for f in LAYER_IN.glob("L*.json") if int(f.stem[1:]) >= first
+               for m in json.load(open(f, encoding="utf-8"))}
+        s23.AUDIT_MUST, s23.AUDIT_QUOTA = ids - done, {st: 0 for st in sts}
+        s23.AUDIT_START = len(list(s23.LAUD_IN.glob("A*.json")))
+        print(f"auditprep more: {len(ids)} records in {a.arg2}…, {len(ids & done)} audited already, "
+              f"{len(ids - done)} to audit from A{s23.AUDIT_START + 1:02d}")
     else:                                       # the default (Ali 2026-12-04, saving the model budget): every phrase
         import math                             # the readers differed on + 10 % of each status of the rest
         s23.AUDIT_MUST = {x["id"] for f in sorted(LAYER_ADJ.glob("L*.json"))
