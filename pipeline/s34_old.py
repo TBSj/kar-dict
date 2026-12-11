@@ -150,7 +150,7 @@ def _vocab():
             for l in open(F07, encoding="utf-8"):
                 r = json.loads(l)
                 for k, v in r.items():
-                    if k.startswith(("def", "misc", "ru_other", "word1_orig", "word2_orig")):
+                    if k.startswith(("def", "misc", "ru_other", "word1_orig", "word2_orig")) and not k.endswith("_src"):
                         v = " ".join(map(str, v)) if isinstance(v, list) else v
                         if isinstance(v, str):
                             voc.update(re.findall(r"[а-яё]+", v.lower()))

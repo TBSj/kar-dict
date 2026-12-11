@@ -689,6 +689,9 @@ def layermerge(a):
 
 
 # ------------------------------------------------------------------ the skeptics: every record
+AUDIT_PER_REST = 50
+
+
 def auditprep(a):
     """every record of the merged layer -> laudit_in/ANN.{txt,json} (s23 layerauditprep with no sampling): skeptic 1
     looks for errors in the links, the word entries and the gloss and gives the fix; skeptic 2 rules on each
@@ -707,6 +710,16 @@ def auditprep(a):
         s23.AUDIT_START = len(list(s23.LAUD_IN.glob("A*.json")))
         print(f"auditprep more: {len(ids)} records in {a.arg2}…, {len(ids & done)} audited already, "
               f"{len(ids - done)} to audit from A{s23.AUDIT_START + 1:02d}")
+    elif getattr(a, "arg", None) == "rest":     # `auditprep rest` (Ali 2026-12-11 «давай всё»): every record the
+        done = {m["id"] for f in s23.LAUD_IN.glob("A*.json")             # skeptics have not seen yet, in batches of
+                for m in json.load(open(f, encoding="utf-8"))}           # AUDIT_PER_REST (fewer, bigger batches)
+        ids = {m["id"] for f in LAYER_IN.glob("L*.json") for m in json.load(open(f, encoding="utf-8"))}
+        s23.AUDIT_MUST, s23.AUDIT_QUOTA = ids - done, {st: 0 for st in sts}
+        s23.AUDIT_START = len(list(s23.LAUD_IN.glob("A*.json")))
+        print(f"auditprep rest: {len(ids)} records, {len(ids & done)} audited already, "
+              f"{len(ids - done)} to audit from A{s23.AUDIT_START + 1:02d}")
+        s23.layerauditprep(a, per_file=AUDIT_PER_REST)
+        return
     else:                                       # the default (Ali 2026-12-04, saving the model budget): every phrase
         import math                             # the readers differed on + 10 % of each status of the rest
         s23.AUDIT_MUST = {x["id"] for f in sorted(LAYER_ADJ.glob("L*.json"))

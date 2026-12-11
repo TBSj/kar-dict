@@ -15,6 +15,12 @@ Russian stem / no_ru / sense? / word?) and gives the readers five kinds of batch
      the reader picks the entry that is this word in this meaning and, for a field, says whether it is a special term
      (survey В27: ийнек is not «с.-х.») (one reader)
   X  a Latin name (#09, #12): the entry that names the same species (two readers)
+  R  sense? of a Russian–KB book (task «R»; added 2026-12-11): the program took the KB equivalent for a FORM of a
+     corpus word and the Russian head shares no stem with the entry's translations — often another word the program
+     cut an «ending» off (сатранч «шахматы» as a form of сат): a new word, a form or the corpus word in a sense said
+     otherwise (one reader)
+  H  the same with the KB equivalent = a corpus headword: a new sense or (mostly) a synonym of a translation (one
+     reader)
 Every positive decision then goes to two skeptics (s28 verify: skeptic 1 refutes and may fix, skeptic 2 rules).
 Results (nothing enters the entries):
   checkpoints/candidates_2.jsonl   new words and meanings with class (B1; one class up when a second book has the word)
@@ -64,16 +70,16 @@ SOURCES = {
             "file": L_ / "bilingual8" / "19.jsonl", "class": "A", "dir": "kbkb", "tasks": "W",
             "about": "школьный толковый словарь балкарского языка (толкования на балкарском)"},
     "#54": {"name": "Джулабов-1992", "title": "Джулабов У. А. и др. Школьный русско-балкарский словарь, 1992",
-            "file": L_ / "bilingual8" / "54.jsonl", "class": "B", "dir": "ru", "tasks": "NW",
+            "file": L_ / "bilingual8" / "54.jsonl", "class": "B", "dir": "ru", "tasks": "NWR",
             "about": "школьный русско-балкарский словарь: балкарские соответствия русских слов"},
     "#17": {"name": "Гочияева-1993", "title": "Гочияева С. А., Суюнчев Х. И., Эбзеева А. И. Орус-къарачай окъуу сёзлюк, 1993",
-            "file": L_ / "bilingual8" / "17.jsonl", "class": "B", "dir": "ru", "tasks": "NW",
+            "file": L_ / "bilingual8" / "17.jsonl", "class": "B", "dir": "ru", "tasks": "NWR",
             "about": "учебный русско-карачаевский словарь: карачаевские соответствия русских слов"},
     "#32": {"name": "Разговорник-1990", "title": "Хабичев М. А. (ред.) Орус къарачай-малкъар сёлешиу сёзлюк, 1990",
-            "file": L_ / "bilingual8" / "32.jsonl", "class": "B", "dir": "ru", "tasks": "NW",
+            "file": L_ / "bilingual8" / "32.jsonl", "class": "B", "dir": "ru", "tasks": "NWR",
             "about": "русско-карачаево-балкарский разговорник: тематические словники"},
     "#06": {"name": "Аппоев-2008", "title": "Аппоев А. К. Русско-карачаево-балкарский разговорник, 2008",
-            "file": L_ / "bilingual8" / "06.jsonl", "class": "B", "dir": "ru", "tasks": "NW",
+            "file": L_ / "bilingual8" / "06.jsonl", "class": "B", "dir": "ru", "tasks": "NWR",
             "about": "русско-карачаево-балкарский разговорник: словарик и формулы вежливости"},
     "#15": {"name": "Боташев-2010", "title": "Боташев М. П. Къарачай-малкъар тилни унутула баргъан сёзлерини сёзлюгю, 2010",
             "file": L_ / "old9" / "15.jsonl", "class": "B", "dir": "kb", "tasks": "NWSL", "label": "уходящее",
@@ -88,16 +94,16 @@ SOURCES = {
             "file": L_ / "names14" / "03_terms.jsonl", "class": "B", "dir": "kb", "tasks": "NWSL", "label": "миф.",
             "about": "реалии нартского эпоса и мифологии (имена эпоса — слой имён, шаг 14)"},
     "#35": {"name": "Отаров-Габаева-2000", "title": "Отаров И. М., Габаева А. Б. Русско-балкарский толковый словарь отраслевой лексики, 2000",
-            "file": L_ / "terms10" / "35.jsonl", "class": "C", "dir": "ru", "tasks": "NWL", "label": "отрасл.", "special": True,
+            "file": L_ / "terms10" / "35.jsonl", "class": "C", "dir": "ru", "tasks": "NWLR", "label": "отрасл.", "special": True,
             "about": "русско-балкарский словарь отраслевой лексики (с.-х., полит., лингв., лит., мат.)"},
     "#40": {"name": "ОбщПолит-1980", "title": "Хабичев М. А. и др. (ред.) Русско-карачаевский словарь общественно-политической терминологии, 1980",
-            "file": L_ / "terms10" / "40.jsonl", "class": "C", "dir": "ru", "tasks": "NWL", "label": "полит.", "special": True,
+            "file": L_ / "terms10" / "40.jsonl", "class": "C", "dir": "ru", "tasks": "NWLR", "label": "полит.", "special": True,
             "about": "русско-карачаевский словарь общественно-политической терминологии (советская лексика)"},
     "#41": {"name": "Салпагаров-Биджиев-2006", "title": "Салпагаров Х. М., Биджиев Дж. У. Русско-карачаевский толковый словарь начальных терминов математики, 2006",
-            "file": L_ / "terms10" / "41.jsonl", "class": "C", "dir": "ru", "tasks": "NWL", "label": "мат.", "special": True,
+            "file": L_ / "terms10" / "41.jsonl", "class": "C", "dir": "ru", "tasks": "NWLR", "label": "мат.", "special": True,
             "about": "русско-карачаевский словарь математических терминов; много авторских неологизмов"},
     "#47": {"name": "Хапаев-Айбазова-2005", "title": "Хапаев Б. А., Айбазова С. Р. Медицинский словарь, 2005",
-            "file": L_ / "terms10" / "47.jsonl", "class": "B", "dir": "ru", "tasks": "L", "label": "мед.", "special": True,
+            "file": L_ / "terms10" / "47.jsonl", "class": "B", "dir": "ru", "tasks": "LR", "label": "мед.", "special": True,
             "about": "медицинский словарь: карачаево-балкарские соответствия русских терминов"},
     "#50": {"name": "Хапаев-2013", "title": "Хапаев С. А. Географические названия Карачая и Балкарии, 2013",
             "file": L_ / "terms10" / "50.jsonl", "class": "B", "dir": "kb", "tasks": "L", "label": "геогр.", "special": True,
@@ -178,10 +184,12 @@ def match(a):
 # ------------------------------------------------------------------ the readers
 RIN, ROUT = LOC / "read_in", LOC / "read_out"
 VERDICTS = {"N": {"known", "ru", "sense", "word", "variant", "skip"}, "W": {"known", "ru", "sense", "word", "variant", "skip"},
-            "S": {"known", "ru", "sense", "word", "variant", "skip"}, "L": {"yes", "no"}, "X": {"same", "refines", "no"}}
+            "S": {"known", "ru", "sense", "word", "variant", "skip"}, "L": {"yes", "no"}, "X": {"same", "refines", "no"},
+            "R": {"known", "ru", "sense", "word", "variant", "skip"}, "H": {"known", "ru", "sense", "word", "variant", "skip"}}
+KINDS = "NWSLXRH"
 NEED_E = {"known", "ru", "sense", "variant", "yes", "same", "refines"}
 NEED_RU = {"ru", "sense", "word"}
-BATCH = {"N": 80, "W": 80, "S": 80, "L": 120, "X": 60}
+BATCH = {"N": 80, "W": 80, "S": 80, "L": 120, "X": 60, "R": 120, "H": 150}
 TWO = ("N", "X")                                    # read by two readers
 
 
@@ -214,6 +222,8 @@ def _kinds(it):
         out.append("W")
     if it["sort"] == "sense?" and "S" in s["tasks"]:
         out.append("S")
+    if it["sort"] == "sense?" and "R" in s["tasks"]:
+        out.append("H" if it["how"] == "head" else "R")      # a Russian–KB book: its own letters, the S ids untouched
     if it["entries"] and "L" in s["tasks"] and (it["sort"] == "known" if s.get("special") else it["sort"] in ("known", "sense?")) \
             and not _auto_label(it):
         out.append("L")                    # a field: only what the corpus knows in this sense; the rest — the reader
@@ -264,9 +274,14 @@ def readprep(a):
     RIN.mkdir(parents=True, exist_ok=True)
     head = {"N": "слово корпуса без русского перевода", "W": "заглавного слова нет в корпусе",
             "S": "слово есть, значение книги не совпало с переводом корпуса",
-            "L": "помета книги для статьи корпуса", "X": "латинское название вида для статьи корпуса"}
+            "L": "помета книги для статьи корпуса", "X": "латинское название вида для статьи корпуса",
+            "R": "русско-КБ словарь: программа сочла слово формой слова корпуса, перевод не совпал",
+            "H": "русско-КБ словарь: заглавное слово есть в корпусе, русское слово книги не совпало с переводом"}
+    kinds = a.arg or KINDS                      # `readprep RH`: only these kinds (the batches of the others exist)
+    if set(kinds) - set(KINDS):
+        raise SystemExit(f"readprep: kinds are letters of {KINDS}")
     n = Counter()
-    for kind in "NWSLX":
+    for kind in kinds:
         xs = [it for it in items if kind in _kinds(it)]
         for b in range(0, len(xs), BATCH[kind]):
             bid = f"{kind}{b // BATCH[kind] + 1:03d}"
@@ -279,7 +294,7 @@ def readprep(a):
             (RIN / f"{bid}.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
             json.dump(ids, open(RIN / f"{bid}.json", "w", encoding="utf-8"), ensure_ascii=False)
             n[kind] += 1
-    print("batches", dict(n), "units by kind:", {k: sum(1 for it in items if k in _kinds(it)) for k in "NWSLX"})
+    print("batches", dict(n), "units by kind:", {k: sum(1 for it in items if k in _kinds(it)) for k in KINDS})
 
 
 def _problems(x, ids, eids, kind):
@@ -404,15 +419,19 @@ def verifyprep(a):
     pos = [d for d in dec if d["v"] in VERIFY_V and d["how"] != "program"]
     if a.arg != "all":                          # Ali 2026-12-10 (saving the model budget): a label of a book goes
         import random, math                     # to the skeptics on a 10 % sample; the rest stays as the reader gave it
-        for kind, share in VERIFY_SAMPLE.items():
-            xs = sorted((d for d in pos if d["kind"] == kind), key=lambda d: d["q"])
+        for key, share in VERIFY_SAMPLE.items():    # «L»: a kind; «W word»: a kind and a verdict (s46)
+            kind, _, v = key.partition(" ")
+            xs = sorted((d for d in pos if d["kind"] == kind and (not v or d["v"] == v)), key=lambda d: d["q"])
             random.Random(41).shuffle(xs)
             keep = {d["q"] for d in xs[:math.ceil(len(xs) * share)]}
-            print(f"verifyprep: {kind} — {len(keep)} of {len(xs)} positive decisions sampled")
-            pos = [d for d in pos if d["kind"] != kind or d["q"] in keep]
+            print(f"verifyprep: {key} — {len(keep)} of {len(xs)} positive decisions sampled")
+            pos = [d for d in pos if d["kind"] != kind or (v and d["v"] != v) or d["q"] in keep]
     VIN.mkdir(parents=True, exist_ok=True)
     n = 0
-    for kind in "NWSLX":
+    kinds = a.arg if a.arg and a.arg != "all" else KINDS      # `verifyprep RH`: only these kinds
+    if set(kinds) - set(KINDS):
+        raise SystemExit(f"verifyprep: «all» or kinds — letters of {KINDS}")
+    for kind in kinds:
         xs = [d for d in pos if d["kind"] == kind]
         for b in range(0, len(xs), VBATCH):
             bid = f"V{kind}{b // VBATCH + 1:03d}"
@@ -545,11 +564,18 @@ def _latin(t):
     return (m.group(1).strip(), m.group(2).strip()) if m else ((t or "").strip(), "")
 
 
+def _gloss_set(g):
+    return frozenset(x.strip() for x in g.lower().split(",") if x.strip())
+
+
 def build(a):
     import s23_phraseology as s23
     items = {it["id"]: it for it in load_jsonl(LOC / "matched.jsonl")}
     es_by = {e["entry_id"]: e for e in load_jsonl(F06)}
     dec = json.load(open(S41 / "decisions.json", encoding="utf-8"))["items"]
+    # the kinds read first lead (the word and the first gloss of a candidate come from its first decision): the R and
+    # H reading of 2026-12-11 only adds a book to a candidate the earlier batches already had
+    dec = sorted(dec, key=lambda d: d["kind"] in "RH")
 
     def where(it):
         s = SOURCES[it["src"]]
@@ -593,7 +619,8 @@ def build(a):
         w = where(it)
         if d["v"] == "ru":
             r = ru.setdefault(d["e"], {"entry_id": d["e"], "word": es_by[d["e"]]["word"], "ru": []})
-            same = next((x for x in r["ru"] if x["ru"].lower() == d["ru"].lower() and x["src"] == w["src"]), None)
+            # the same gloss of the same book (in any order of its comma parts: «погрешность, ошибочность») is one
+            same = next((x for x in r["ru"] if _gloss_set(x["ru"]) == _gloss_set(d["ru"]) and x["src"] == w["src"]), None)
             if same:
                 same["pages"] = sorted(set(same.get("pages", [])) | set(w.get("pages", [])))
                 continue

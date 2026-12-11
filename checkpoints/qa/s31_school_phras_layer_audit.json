@@ -1,34 +1,36 @@
 {
- "records checked": 464,
+ "records checked": 1412,
  "by status": {
-  "absent": 14,
-  "unit": 388,
-  "variant": 53,
-  "inside": 5,
-  "other_sense": 4
+  "absent": 69,
+  "unit": 1175,
+  "variant": 139,
+  "inside": 12,
+  "other_sense": 17
  },
- "links confirm": 21,
+ "links confirm": 40,
  "words confirm": 2,
- "links refute": 2,
+ "links refute": 4,
+ "gloss confirm": 2,
+ "batches with no problem": 3,
  "errors (confirmed by the skeptic)": {
   "links": {
-   "errors in the sample": 21,
-   "estimate for the layer": 63,
-   "plus-minus": 26,
-   "share": 0.045
+   "errors in the sample": 40,
+   "estimate for the layer": 40,
+   "plus-minus": 12,
+   "share": 0.028
   },
   "words": {
    "errors in the sample": 2,
-   "estimate for the layer": 6,
-   "plus-minus": 8,
-   "share": 0.004
+   "estimate for the layer": 2,
+   "plus-minus": 3,
+   "share": 0.001
   },
   "gloss": {
-   "errors in the sample": 0,
-   "estimate for the layer": 0,
-   "plus-minus": 0,
-   "share": 0.0
+   "errors in the sample": 2,
+   "estimate for the layer": 2,
+   "plus-minus": 3,
+   "share": 0.001
   }
  },
- "fixes": 23
+ "fixes": 44
 }

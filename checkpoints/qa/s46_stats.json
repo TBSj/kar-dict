@@ -1,0 +1,44 @@
+{
+ "units": 1173,
+ "names": 1049,
+ "sorted by the program": {
+  "sense?": 158,
+  "word?": 872,
+  "known": 16,
+  "no_ru": 3
+ },
+ "read": {
+  "N ru": 1,
+  "N word": 1,
+  "N sense": 1,
+  "S word": 146,
+  "S known": 6,
+  "S variant": 3,
+  "S sense": 2,
+  "S skip": 1,
+  "W word": 868,
+  "W sense": 2,
+  "W variant": 2
+ },
+ "skeptics": {
+  "W word -> sense": 1,
+  "checked N ru": 1,
+  "checked N sense": 1,
+  "checked N word": 1,
+  "checked S known": 6,
+  "checked S sense": 2,
+  "checked S skip": 1,
+  "checked S variant": 3,
+  "checked S word": 15,
+  "checked W sense": 1,
+  "checked W variant": 2,
+  "checked W word": 87,
+  "refuted W word": 1
+ },
+ "candidates_4": {
+  "слово B": 86,
+  "слово C": 928,
+  "значение C": 4
+ },
+ "ru_other_4": 1
+}

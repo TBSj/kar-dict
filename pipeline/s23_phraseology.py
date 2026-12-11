@@ -3016,10 +3016,17 @@ def layerauditmerge(a):
         meta = json.load(open(f, encoding="utf-8"))
         try:
             chk = {x["id"]: x for x in json.load(open(LAUD_OUT / f.name, encoding="utf-8"))["items"]}
-            sk = {f"{x['id']}:{x['what']}": x for x in json.load(open(LAUD_SKEP / f.name, encoding="utf-8"))["items"]}
         except FileNotFoundError:
             stat["batches not finished"] += 1
             continue
+        if (LAUD_SKEP / f.name).exists():
+            sk = {f"{x['id']}:{x['what']}": x for x in json.load(open(LAUD_SKEP / f.name, encoding="utf-8"))["items"]}
+        elif any(x.get("problems") for x in chk.values()):
+            stat["batches not finished"] += 1
+            continue
+        else:                       # skeptic 1 found nothing: there is nothing for skeptic 2 (2026-12-11; before,
+            sk = {}                 # such batches were left out of the counts)
+            stat["batches with no problem"] += 1
         for mm in meta:
             i, m = mm["id"], metas[mm["id"]]
             got = {w: "ok" for w in AUDIT_WHAT}

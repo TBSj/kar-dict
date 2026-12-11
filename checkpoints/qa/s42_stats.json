@@ -1,10 +1,19 @@
 {
+ "note": "read: agreed — the two readers wrote the crop (a page, a column, an entry) the same; arbiter — the arbiter decided the crop: every unit of it, the ones the readers wrote the same too (#32 counted by rows: s45_stats.json)",
  "27": {
   "book": "Коков, Шахмурзаев 1970",
   "units": 1015,
   "read": {
    "arbiter": 775,
    "agreed": 240
+  }
+ },
+ "16": {
+  "book": "Гелаев 2015",
+  "units": 739,
+  "read": {
+   "arbiter": 234,
+   "agreed": 505
   }
  },
  "26": {
@@ -30,12 +39,28 @@
    "agreed": 86
   }
  },
+ "56": {
+  "book": "Семенец-Гоуаш",
+  "units": 766,
+  "read": {
+   "agreed": 710,
+   "arbiter": 56
+  }
+ },
  "10": {
   "book": "Батчаев",
   "units": 61,
   "read": {
    "agreed": 59,
    "arbiter": 2
+  }
+ },
+ "32": {
+  "book": "Разговорник 1990",
+  "units": 6025,
+  "read": {
+   "agreed": 4790,
+   "arbiter": 1235
   }
  }
 }

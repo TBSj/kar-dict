@@ -12,6 +12,8 @@ Books (BOOKS):
   56  Семенец-Гоуаш, KB words of Proto-Turkic origin: the PT and OT forms with their diacritics (the layer lost them) of
       the 766 units of s37
   10  Батчаев, Arabic and Persian loans: the meanings on the skewed half pages and the heads at the spine (s37 flags)
+  32  Разговорник 1990 (s45, survey step 8): the phrase pairs of the topics (two columns, Russian | KB, not aligned line
+      by line), the dialogues (the KB text, then the Russian), the proverbs; the text layer (with OCR errors) a hint
 Modes: «articles» — every article that starts on a crop; «rows» — every row of a list; «fix» — the given units of a
 parser: the named fields only.
 
@@ -89,6 +91,9 @@ BOOKS = {
     "56": {"src": "Семенец-Гоуаш", "mode": "fix", "units": ROOT / "local" / "etym12" / "56.jsonl",
            "pdf": D + "Эва Семенец-Гоуаш Карачаево-балкарская лексика прототюркского происхождения.pdf",
            "zoom": 2.6, "per_batch": 6, "printed": lambda pdf, s: None,
+           # the heads print g with a breve (ğ, U+011F; ž, č beside it have the caron): so the arbiters of R003, R004
+           # at 12x; the readers of R001, R002, R014 both wrote ǧ (the instruction listed it), so no one compared them
+           "letters": {"word": (("ǧ", "ğ"),)},
            "show": ("word", "variety", "pt", "ot"), "fields": {"word": "s", "pt": "s?", "ot": "s?"},
            "compare": ("word", "pt", "ot")},
     "10": {"src": "Батчаев", "mode": "fix", "units": ROOT / "local" / "etym12" / "10.jsonl",
@@ -98,6 +103,14 @@ BOOKS = {
            # the heads at the spine the parser restored by the alphabet (its report)
            "spine": {("найыб", 37), ("ысхат", 44), ("та", 45), ("элиб", 58), ("эр", 58), ("эреджеб", 58), ("эрекет", 58)},
            "show": ("word", "ru"), "fields": {"word": "s", "ru": "l"}, "compare": ("word", "ru")},
+    "32": {"src": "Разговорник 1990", "mode": "rows", "idp": "pb32_",
+           "pdf": D + "Орус къарачай-малкъар сёлешиу сёзлюк.pdf",
+           # the topics PDF 7–156, the dialogues 157–184, the proverbs 220–223 (185–217: the grammar; 218 and 219 are
+           # second scans of pp. 217 and 216)
+           "crops": [(p, "") for p in list(range(7, 185)) + list(range(220, 224))], "zoom": 2.4, "per_batch": 4,
+           "printed": lambda pdf, s: pdf - 1 if pdf <= 217 else pdf - 3, "layer": True,
+           "fields": {"ru": "s?", "kb": "s?", "kind": "s"}, "kinds": ("heading", "row"),
+           "compare": ("ru", "kb", "kind")},
 }
 BOOK = None
 
@@ -212,6 +225,33 @@ def _hint(pdf):
     return [u for u in load_jsonl(p) if u.get("pdf") == pdf]
 
 
+def _layer(pdf):
+    """BOOK «layer»: the text layer of the page as lines, by columns (a line = the spans at one height)"""
+    import fitz
+    pg = fitz.open(BOOK["pdf"])[pdf - 1]
+    W = pg.rect.width
+    spans = []
+    for b in pg.get_text("dict")["blocks"]:
+        for l in b.get("lines", []):
+            t = " ".join(x["text"] for x in l["spans"]).strip()
+            if t:
+                spans.append((l["bbox"][1], l["bbox"][0], t))
+    two = sum(1 for y, x, t in spans if x > W * 0.48) >= 5
+    cols = {"левая колонка": [], "правая колонка": []} if two else {"текст": []}
+    for y, x, t in sorted(spans):
+        k = ("левая колонка" if x < W * 0.48 else "правая колонка") if two else "текст"
+        c = cols[k]
+        if c and abs(y - c[-1][0]) <= 3:
+            c[-1][1] += " " + t
+        else:
+            c.append([y, t])
+    out = []
+    for k, c in cols.items():
+        out.append(f"    [{k}]")
+        out += ["      " + re.sub(r"\s+", " ", t) for _, t in c]
+    return out
+
+
 def readprep(a):
     _book(a.arg)
     img, rin, *_ = _dirs()
@@ -237,6 +277,9 @@ def readprep(a):
                     out.append(f"    {u['uid']}  {show}" + (f"  [{u['why']}]" if u.get("why") else "") +
                                (f"  флаги слоя: {', '.join(u['flags'])}" if u.get("flags") else ""))
                     out.append(f"        текстовый слой: {u['raw']}")
+            elif BOOK.get("layer"):
+                out.append("  текстовый слой страницы (с ошибками распознавания, только подсказка):")
+                out += _layer(pdf)
             else:
                 h = _hint(pdf)
                 if h:
@@ -405,6 +448,13 @@ def readcompare(a):
 
 
 # ------------------------------------------------------------------ the merge
+def _letters(k, v):
+    """BOOK «letters»: a letter the scan prints otherwise than both readers wrote it (agreed, so no arbiter saw it)"""
+    for x, y in BOOK.get("letters", {}).get(k, ()):
+        v = v.replace(x, y) if isinstance(v, str) else v
+    return v
+
+
 def readmerge(a):
     _book(a.arg)
     _, rin, _, rcmp, _ = _dirs()
@@ -430,7 +480,7 @@ def readmerge(a):
                 how = "arbiter" if uid in uadj else "agreed"
                 stat[how] += 1
                 out.append({"uid": uid, "pdf": fu[uid]["pdf"], "word_parser": fu[uid]["word"],
-                            **{k: u.get(k) for k in BOOK["fields"]}, "read": how,
+                            **{k: _letters(k, u.get(k)) for k in BOOK["fields"]}, "read": how,
                             **({"note": u["note"]} if u.get("note") else {})})
             continue
         cadj = {c["crop"]: c for c in adj.get("crops", [])}
@@ -462,7 +512,9 @@ def readmerge(a):
 
 
 def stats(a):
-    rep = {}
+    rep = {"note": "read: agreed — the two readers wrote the crop (a page, a column, an entry) the same; arbiter — the "
+                   "arbiter decided the crop: every unit of it, the ones the readers wrote the same too (#32 counted "
+                   "by rows: s45_stats.json)"}
     for nn in BOOKS:
         _book(nn)
         p = BOOK["loc"] / "units.jsonl"

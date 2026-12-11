@@ -28,6 +28,10 @@ Phases:
   sample NN  20+ random units from different pages -> local/bilingual8/check/NN_sample.json (for the check by the
              images; the verdicts are written to check/NN_verdicts.json by hand)
   stats      the numbers of all the books -> local/bilingual8/stats.json
+  examples NN  the example pairs of #17, #54, #20 (Ali 2026-12-11: «вставишь в final, просто без публикации») ->
+             local/bilingual8/NN_examples.jsonl, local only (survey В3): the book parsed again into local/bilingual8/
+             tmp/examples/ (NN.jsonl itself stays: the queue ids of s41 refer to it), the parsers handing their example
+             pairs over on the way (EX)
 """
 import json, re, sys, argparse, random, itertools
 from pathlib import Path
@@ -173,6 +177,37 @@ def kb_ru_cut(toks, voc, need_ru=True):
             acc += sc[k - 1]
         v = acc - (tot - acc)
         if v > best + 1e-9:
+            best, cut = v, k
+    return cut
+
+
+def kb_ru_cut_ex(toks, voc):
+    """kb_ru_cut for an example sentence of #20 «KB sentence Russian sentence»: on a tie the cut goes later (a KB verb
+    form neither vocabulary knows ends the KB sentence: «… машиналагъа миндиле | девушки …»), a cut right after «?»,
+    «!» or «.» is preferred (the KB sentence ends there)"""
+    sc = []
+    for i, t in enumerate(toks):
+        if re.fullmatch(LABRX + r"[.,]", t):
+            sc.append(-6.0)
+            continue
+        t0 = t.strip(",.;:!?()«»")
+        x = voc.score(fix_kb(t0))
+        if x >= 0 and re.search(r"[ёйбд]", t0.lower()) and not re.search(r"къ|гъ|нг|ў", t0.lower()):
+            d0 = destress(t0, voc)                       # «ймя» = «и́мя»: a Russian word with its stress mark
+            if d0.lower() != t0.lower() and d0.lower() in voc.ru:
+                x = min(x, voc.score(d0))
+        if t.endswith(",") and i < len(toks) - 1 and "~" not in t:
+            x -= 1.5
+        sc.append(x)
+    lab = next((i for i, t in enumerate(toks) if i and re.fullmatch(LABRX + r"[.,]", t)), None)
+    if lab is not None:
+        return lab
+    best, cut, acc, tot = -1e9, 0, 0.0, sum(sc)
+    for k in range(0, len(toks)):
+        if k:
+            acc += sc[k - 1]
+        v = acc - (tot - acc) + (1.5 if k and re.search(r"[.?!]»?$", toks[k - 1]) else 0.0)
+        if v >= best - 1e-9:
             best, cut = v, k
     return cut
 
@@ -838,7 +873,11 @@ def parse20(a, voc=None):
             body = "1)" + body[2:]
         if see_flag:
             body = "см. " + body
+        n_rows = len(EX["rows"])
         au = article20(art["pdf"], word, hom, pos, labels, body, s, how, voc, rep, anomalies, note)
+        for r_ in EX["rows"][n_rows:]:
+            r_["pdf"] = art["text"].page_of(s, r_["raw"], art["pdf"])
+            r_["page"] = printed20(r_["pdf"])
         for cu in au[1:]:                                # a compound may stand on the next page
             pdf = art["text"].page_of(s, cu["raw"].replace("~", "~"), art["pdf"])
             cu["pdf"], cu["page"] = pdf, printed20(pdf)
@@ -896,6 +935,8 @@ def senses_ru(body, voc):
             if ex_started or (j > 0 and is_example(sg, voc)):
                 ex_started = True
                 n_ex += 1
+                if EX["on"]:
+                    EX["cur"].append((num, sg))
                 continue
             if "~" in sg:                                 # an example not cut off by «;»
                 toks = sg.split(" ")
@@ -903,6 +944,8 @@ def senses_ru(body, voc):
                 st = ti
                 while st > 0 and voc.score(toks[st - 1]) > 0:
                     st -= 1
+                if EX["on"]:
+                    EX["cur"].append((num, " ".join(toks[st:])))
                 sg = " ".join(toks[:st])
                 ex_started = True
                 n_ex += 1
@@ -933,6 +976,8 @@ def senses_ru(body, voc):
             for q, pc in enumerate(pieces[1:], 1):        # «… новое состояние чего-л., костюмну жангылыгъы …»
                 tt = TOK.findall(pc)
                 if tt and voc.score(tt[0]) >= 2 and (len(tt) == 1 or max(voc.score(x) for x in tt[1:3]) >= 2):
+                    if EX["on"]:
+                        EX["cur"].append((num, ", ".join(pieces[q:])))
                     sg = ", ".join(pieces[:q])
                     n_ex += 1
                     ex_started = True
@@ -959,6 +1004,8 @@ def compounds20(txt, head, pdf, page, parent, voc, colon=False):
             continue
         if colon and prev is not None and not re.match(r"~(\s|$|(?:" + "|".join(LIGHT) + r")\b)", sg):
             n_ex += 1                                    # «гурт: ~ тауукъ …; ~ну балалары …»: an example
+            if EX["on"]:
+                EX["cur"].append(("", sg))
             continue
         csee, labs = [], []
         ms = re.match(r"^(.*?)\bсм\.\s*(.+)$", sg)
@@ -990,6 +1037,7 @@ def compounds20(txt, head, pdf, page, parent, voc, colon=False):
 
 def article20(pdf, word, hom, pos, labels, body, raw, how, voc, rep, anomalies, note):
     page = printed20(pdf)
+    EX["cur"] = []
     body = re.sub(r"(?<=[а-яё]) ?■ ?(?=[а-яё])", "", body)           # a blot inside a word
     body = re.sub(r"(?<![\w(-])(\d{1,2}) ?\.? ?\)\s*", r"\1) ", body)  # «3 )справедливо», «1.)»
     body = re.sub(r"\bпинге[.,]", "лингв.", body)
@@ -1007,6 +1055,13 @@ def article20(pdf, word, hom, pos, labels, body, raw, how, voc, rep, anomalies, 
         comps += cs
         n_ex += n2
     u["examples"] = n_ex
+    if EX["on"]:
+        for num, seg in EX["cur"]:
+            toks = seg.split()
+            k = kb_ru_cut_ex(toks, voc) if toks else 0
+            EX["rows"].append({"src": "#20", "pdf": pdf, "page": page, "head": word + (" " + hom if hom else ""),
+                               "sense": num, "kb": fix_kb(expand_tilde(" ".join(toks[:k]), word, voc)).strip(" ,.:;"),
+                               "ru": clean_ru(" ".join(toks[k:])), "raw": seg})
     if how == "colon":
         u["note"] = (note + "; " if note else "") + "head only in the phrases that follow"
     rep["compounds"] += len(comps)
@@ -1213,6 +1268,7 @@ ANT19 = re.compile(r"антоним(?:и|лери|::|:)?\s*[—–-]\s*(?P<x>[^.
 
 
 VOC_REF = [None]                                          # the vocabulary, for syn_word
+EX = {"on": False, "cur": [], "rows": []}                 # `examples`: the example pairs the parsers meet
 
 
 def syn_word(x):
@@ -2031,6 +2087,8 @@ def body54(toks, start, voc):
             refs.append(mr.group(1).strip(" ;:.") if mr else kbt.strip(" ;:."))
             kbt = ""
         n_ex += sum(1 for t, f, _ in toks[k:b] if f and re.search(r"[;]$", t)) + (1 if k < b else 0)
+        if EX["on"] and k < b:
+            EX["cur"].append((num, [(t, f) for t, f, _ in toks[k:b]]))
         labs = [x for x in labs]
         if labs:
             labs[-1] = labs[-1].rstrip(",;")                 # the commas inside «(район, край)» are kept
@@ -2128,7 +2186,10 @@ def parse_ru(a, voc, nn, first, last, printed, cols=2, style=None):
         head = norm_head_tok(head)
         head_ru = destress_ru(head.strip(",;"), voc)
         rep["articles"] += 1
+        EX["cur"] = []
         senses, idioms, n_ex = body54(toks, k, voc)
+        if EX["on"]:
+            ex_rows_ru(nn, art, s, head_ru, hom, senses, printed, voc)
         byword = {}
         for num, labs, kbt, refs in senses:
             if refs and not kbt:
@@ -2303,16 +2364,260 @@ def stats(a):
 PARSERS = {"20": parse20, "19": parse19, "54": parse54, "17": parse17}
 
 
+# ------------------------------------------------------------------ the examples (local only, survey В3)
+EX_GOV = (r"(?:к|на|в|во|о|об|от|с|со|за|по|из|для|при|над|под|у|до|перед|между)\s+"
+          r"(?:чему|кому|чем|ком|что|кого|чего|чём)(?:-л(?:ибо)?\.?)?(?:\s+(?:и|или)\s+.*)?")    # «к чему»: government
+EX_NOT_RU = (r"(?:что|кого|кому|чему|чего|чем|кем|ком|о ком|о чём|кого-что|кому-чему|кого-чего|кем-чем|мн|мн\. ч|"
+             r"с вин\. п|с род\. п|с дат\. п|с твор\. п|с предл\. п|безл|в знач\. сказ|сов|несов|перен|разг)\.?")
+# a «Russian side» that is only grammar labels («сов., перех», «числ», «нареч»): the head's own KB equivalents follow,
+# not an example (the check of 2026-12-11: 3 of 40 pairs of #17)
+EX_GRAM = re.compile(r"(?:(?:сов|несов|перех|неперех|прош|наст|буд|повел|мн|ед|ч|ср|м|ж|род|дат|вин|твор|предл|кр|ф|"
+                     r"сравн|ст|деепр|прич|страд|возвр|безл|нареч|прил|сущ|числ|мест|союз|предлог|частица|межд)"
+                     r"\.?(?:\s*[,;]\s*|\s+|$))+")
+
+
+def ex_pairs54(run):
+    """the examples of a sense of #54 / #17 -> [(ru, kb)]: a Russian run (italic in #54, bold in #17), then its KB run
+    (roman); a bracket stays on the side it opened on (an italic «(перен.)» inside the KB, «(о погоде)» in the Russian)"""
+    pairs, ru, kb, depth = [], [], [], 0
+    for t, f in run:
+        if depth:
+            (kb if kb else ru).append(t)
+            depth = max(0, depth + t.count("(") - t.count(")"))
+            continue
+        if t.startswith("(") and (ru or kb):
+            (kb if kb else ru).append(t)
+            depth = max(0, t.count("(") - t.count(")"))
+            continue
+        if f and kb:
+            pairs.append((ru, kb))
+            ru, kb = [], []
+        (ru if f else kb).append(t)
+    if ru or kb:
+        pairs.append((ru, kb))
+    return [(" ".join(r), " ".join(k)) for r, k in pairs]
+
+
+def ex_fix17(run, head_ru, voc):
+    """#17, the examples only (the main parse keeps its flags): where the text layer lost the bold of the Russian
+    (the check of 2026-12-11: 4 of 40 pairs cut) —
+      a Russian word right before a bold one is bold: the continuation of a word hyphenated at the line end, set in the
+      regular font by the OCR («выра-/зить одобрение»: «зить» regular, 4 bold letters of 8), and on the pages without
+      bold (PDF 161–213) a stressed «и» read «й» that the vocabulary does not know («поразйло», «отойтй от окна»);
+      from the right, so a run of them («отойтй от») goes over; not over «;» «:» «,» «.» (the end of a KB series);
+      a form of the head right after a bold word is bold when a bold word follows it too («встать в очередь за») or
+      the KB after it has the head again («пятилетний план бешджыллыкъ план», «по очереди очередь бла»); not when the
+      KB starts with the head as a loan word («заочный институт заочный институт», «лифт бла …»)"""
+    fl = [f for _, f in run]
+    was = list(fl)
+    for i in range(len(run) - 2, -1, -1):
+        t = run[i][0]
+        if fl[i] or not fl[i + 1] or re.search(r"[;:,.]$", t):
+            continue
+        w = destress_ru(t, voc).strip("()«»!?").lower()
+        if re.search(r"[а-яё]", w) and voc.score(w) <= -1.5:
+            fl[i] = True
+    for i in range(1, len(run)):        # a word only Russian has right after a bold one («заехать к знакомым»,
+        t = run[i][0]                   # «перевести дух», «подруга жизни»): bold too, from the left
+        if fl[i] or not fl[i - 1] or re.search(r"[;:,.]$", run[i - 1][0]):
+            continue
+        w = destress_ru(t, voc).strip("()«»!?;:,.").lower()
+        if re.search(r"[а-яё]", w) and voc.lang.cls(w) == "ru" and voc.score(w) <= -2:
+            fl[i] = True
+    h = head_ru.split()[0].strip(",;").lower() if head_ru.strip() else ""
+    stem = h[:max(4, len(h) - 2)]
+    for i in range(1, len(run)):
+        if fl[i] or not was[i - 1] or len(h) < 4:
+            continue
+        w = destress_ru(run[i][0], voc).strip("()«»!?;:,.").lower()
+        if not (w.startswith(stem) and voc.lang.cls(w) in ("ru", "both")):
+            continue
+        rest = []
+        for t, f in run[i + 1:]:
+            if f:
+                break
+            rest.append(t.lower().strip("()«»!?;:,."))
+            if t.endswith(";"):                 # the end of the KB series: the next head («полев/ой») is no repeat
+                break
+        if (i + 1 < len(run) and was[i + 1]) or any(x.startswith(stem) for x in rest):
+            fl[i] = True
+    return [(t, f) for (t, _), f in zip(run, fl)]
+
+
+def ex_rows_ru(nn, art, s, head_ru, hom, senses, printed, voc):
+    """the example pairs of one article of #54 / #17 -> EX["rows"]; the KB equivalents of the article go along (the
+    word of the example is often one of them)"""
+    equiv = list(dict.fromkeys(w for _, _, kbt, _ in senses for w, _ in kb_items(kbt, voc)))
+    for num, run in EX["cur"]:
+        if nn == "17":
+            run = ex_fix17(run, head_ru, voc)
+        for ru_x, kb_x in ex_pairs54(run):
+            ru_c = destress_ru(re.sub(r"[■•|\\]", "", ru_x).strip(" ;:,"), voc)
+            if nn == "17":
+                ru_c = re.sub(r"^[ОO0]\s+(?=\S)", "", ru_c)       # «◊» read «О» / «0» (71 pairs, 2026-12-11)
+            kb_c = join_kb_letters(fix_kb(re.sub(r"[■•|\\]", "", kb_x))).strip(" ;:,")
+            kb_c = kb_repair(re.sub(r"(?<=[а-яё])- (?=[а-яё])", "", kb_c), voc).strip(" ;:,")
+            pdf = art["text"].page_of(s, (ru_x or kb_x).split(" ")[0], art["pdf"])
+            EX["rows"].append({"src": "#" + nn, "pdf": pdf, "page": printed(pdf), "head": head_ru + (" " + hom if hom else ""),
+                               "sense": num, "equiv": equiv, "ru": ru_c, "kb": kb_c})
+
+
+def examples(a):
+    global LOC
+    import hashlib
+    nn = a.arg
+    if nn not in ("17", "54", "20"):
+        raise SystemExit("examples: 17, 54 or 20")
+    keep, tmp = LOC, LOC / "tmp" / "examples"
+    tmp.mkdir(parents=True, exist_ok=True)
+    voc = Vocab()
+    EX.update(on=True, cur=[], rows=[])
+    LOC = tmp
+    try:
+        PARSERS[nn](a, voc)
+    finally:
+        LOC = keep
+        EX["on"] = False
+    same = hashlib.sha1((tmp / f"{nn}.jsonl").read_bytes()).hexdigest() == \
+        hashlib.sha1((LOC / f"{nn}.jsonl").read_bytes()).hexdigest()
+    rows, st = [], Counter()
+    for r in EX["rows"]:
+        r.pop("raw", None)
+        if nn == "20":
+            r["ru"] = destress_text(r["ru"], voc)
+        else:
+            # the next sense's KB series («… 2. (свет) …»), or its number alone at the end («… тёлерге 3.»)
+            r["kb"] = re.split(r"\s\d{1,2}\.(?:\s|$)", r["kb"])[0].strip(" ,;:")
+            r["ru"] = re.sub(r"\s\d{1,2}\.?$", "", r["ru"]).strip(" ,;:")
+            # the next article's head glued on the KB («… къысаргъа лень, лени (мн. нет)»)
+            r["kb"] = re.sub(r"(?:\s\S+,)?\s*\S+\s\((?:мн|ед)\.\s*(?:нет|ч\.?)\).*$", "", r["kb"]).strip(" ,;:")
+        ok_ru = len(re.findall(r"[а-яё]", r["ru"].lower())) >= 2
+        ok_kb = len(re.findall(r"[а-яё]", r["kb"].lower())) >= 2
+        if not (ok_ru and ok_kb):
+            st["dropped: one side empty"] += 1
+            continue
+        if r["ru"].startswith("-") or r["kb"].startswith("-") or re.match(r"^\d{1,2}\.\s", r["ru"]) or \
+                re.fullmatch(EX_NOT_RU, r["ru"].strip(" .,;:")) or re.fullmatch(EX_GOV, r["ru"].strip(" .,;:")) or \
+                re.search(r"(?:^|[\s,])-[а-яё]{1,6}(?=[\s,;.]|$)", r["ru"]):
+            st["dropped: forms, a sense number or a label, no example"] += 1
+            continue
+        if nn != "20" and (EX_GRAM.fullmatch(r["ru"].strip(" .,;:").lower() + " ") or re.search(r"-л[аио]сь", r["kb"])):
+            st["dropped: grammar labels or the forms of a Russian verb, no example"] += 1
+            continue
+        if nn == "17":      # the next article's head glued on the KB: «тюздеги шахар; степн/ой, -ая, -ое, -ые»,
+            r["kb"] = re.sub(r"\s*;\s*\S*[а-яё]/\S*,\s*-.*$", "", r["kb"])      # «джазыб, джазылыб письм/6, -а»
+            r["kb"] = re.sub(r"^((?:\S+\s+){2,}?)\S*[а-яё]/\S*,\s*-.*$", r"\1", r["kb"]).strip(" ,;:")
+            r["ru"] = re.sub(r"^\)?(?:м|ж|ср|с)\.\s*[^;]*;\s*", "", r["ru"])  # «м. профессор; слушать лекции …»
+        if nn == "17":      # the head zone that ex_fix17 now joins into one run (2026-12-11): «откажутся сов.
+            ru_core = re.sub(r"\([^)]*\)", " ", r["ru"]).strip(" .,;:")        # (отказываться несов.)», «увле/кусь,
+            if re.search(r"(?:^|[\s(])(?:несов|сов|перех|неперех|мн|ед|прош|наст)\.(?=[\s,;)]|$)", r["ru"]) or \
+                    re.search(r"(?:^|[\s,])-[а-яё]{1,6}(?=[\s,;.]|$)", r["kb"]) or re.search(r"[а-яё]/[а-яё]", r["kb"]) or \
+                    re.fullmatch(LABRX + r"\.?", ru_core) or re.fullmatch(r"\)?(?:м|ж|ср|с)", ru_core) or \
+                    re.fullmatch(EX_NOT_RU, ru_core) or re.fullmatch(EX_GOV, ru_core):     # -чёшься», «кому-чему
+                st["dropped: grammar labels or forms (#17), no example"] += 1     # (доверять)»
+                continue
+        kt = [t for t in re.findall(r"[а-яёў]+", r["kb"].lower())]
+        if kt and not re.search(r"къ|гъ|нг|ў", r["kb"].lower()) and all(voc.score(t) <= -2 for t in kt):
+            st["dropped: the KB side is Russian"] += 1
+            continue
+        rows.append(r)
+    for i, r in enumerate(rows, 1):
+        r["n"] = i
+    save_jsonl(LOC / f"{nn}_examples.jsonl", rows)
+    st.update({"pairs": len(rows), "articles": len({(r["pdf"], r["head"]) for r in rows}),
+               "the scratch parse equals NN.jsonl": same})
+    print(json.dumps(dict(st), ensure_ascii=False, indent=1))
+
+
 def parse(a):
     PARSERS[a.arg](a)
 
 
+def exsample(a):
+    """exsample NN [N]: N (40) random example pairs of NN_examples.jsonl, each from another page, and a crop of the
+    page around each (the column where its text is found; the whole page if not) -> local/bilingual8/check/
+    NN_ex_sample.json, check/NN_ex/eNNNNN.png — for the check by the images (verdicts by the checker in
+    check/NN_ex_verdicts.json: {"items": [{"n", "v": ok | cut | text | not_example, "note"}]})"""
+    import fitz
+    nn = a.arg
+    rows = load_jsonl(LOC / f"{nn}_examples.jsonl")
+    rnd = random.Random(2026)
+    by_page = defaultdict(list)
+    for r in rows:
+        by_page[r["pdf"]].append(r)
+    pp = sorted(by_page)
+    rnd.shuffle(pp)
+    pick = sorted((rnd.choice(by_page[p]) for p in pp[:int(a.arg2 or 40)]), key=lambda r: r["n"])
+    doc = fitz.open(SRC[nn])
+    d = LOC / "check" / f"{nn}_ex"
+    d.mkdir(parents=True, exist_ok=True)
+    for r in pick:
+        pg = doc[r["pdf"] - 1]
+        W, H = pg.rect.width, pg.rect.height
+        hit = None
+        for side in ("kb", "ru"):
+            words = [w for w in re.findall(r"[А-Яа-яЁё]{4,}", r[side])][:3]
+            for n in (3, 2, 1):
+                if len(words) >= n:
+                    hs = pg.search_for(" ".join(words[:n]))
+                    if hs:
+                        hit = hs[0]
+                        break
+            if hit:
+                break
+        if hit is None:
+            clip, zoom = pg.rect, 1.6
+        else:
+            half = W * (0.5 if nn != "17" else 1.0)
+            x0 = 0 if hit.x0 < half or nn == "17" else W * 0.47
+            x1 = W if nn == "17" or hit.x0 >= half else W * 0.53
+            clip, zoom = fitz.Rect(x0, max(0, hit.y0 - 60), x1, min(H, hit.y0 + 110)), 2.6
+        pg.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip).save(d / f"e{r['n']:05d}.png")
+    json.dump(pick, open(LOC / "check" / f"{nn}_ex_sample.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(pick)} pairs -> check/{nn}_ex_sample.json, crops check/{nn}_ex/")
+
+
+EX_V = ("ok", "cut", "text", "not_example")
+
+
+def excheck(a):
+    """excheck NN: the checker's file check/NN_ex_verdicts.json gives each pair of the sample one verdict"""
+    nn = a.arg
+    want = {r["n"] for r in json.load(open(LOC / "check" / f"{nn}_ex_sample.json", encoding="utf-8"))}
+    try:
+        v = json.load(open(LOC / "check" / f"{nn}_ex_verdicts.json", encoding="utf-8"))["items"]
+    except (OSError, ValueError, KeyError, TypeError) as e:
+        print(f"ERROR: {e}")
+        return
+    errs = []
+    got = [x.get("n") for x in v]
+    if set(got) != want or len(got) != len(set(got)):
+        errs.append(f"«items» must give each n of the sample once: {sorted(want)}")
+    errs += [f"n={x.get('n')}: «v» must be one of {', '.join(EX_V)}" for x in v if x.get("v") not in EX_V]
+    errs += [f"n={x.get('n')}: a verdict other than ok needs a «note»" for x in v
+             if x.get("v") in EX_V and x["v"] != "ok" and not str(x.get("note", "")).strip()]
+    print("OK" if not errs else "ERRORS:\n" + "\n".join(errs[:30]))
+
+
+def exstats(a):
+    out = {}
+    for nn in ("54", "17", "20"):
+        p = LOC / "check" / f"{nn}_ex_verdicts.json"
+        if p.exists():
+            v = json.load(open(p, encoding="utf-8"))["items"]
+            out["#" + nn] = {"checked": len(v), **dict(Counter(x["v"] for x in v))}
+    json.dump(out, open(LOC / "check" / "examples_check.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("phase", choices=["parse", "pages", "sample", "crops", "stats"])
+    ap.add_argument("phase", choices=["parse", "pages", "sample", "crops", "stats", "examples", "exsample", "excheck",
+                                      "exstats"])
     ap.add_argument("arg", nargs="?")
     ap.add_argument("arg2", nargs="?")
     ap.add_argument("-n", default=None)
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
-    {"parse": parse, "pages": pages, "sample": sample, "crops": crops, "stats": stats}[a.phase](a)
+    {"parse": parse, "pages": pages, "sample": sample, "crops": crops, "stats": stats, "examples": examples,
+     "exsample": exsample, "excheck": excheck, "exstats": exstats}[a.phase](a)

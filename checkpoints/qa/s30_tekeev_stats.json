@@ -51,24 +51,24 @@
  },
  "in the corpus": {
   "единица": 1438,
-  "нет": 851,
-  "вариант": 512,
+  "нет": 848,
+  "вариант": 515,
   "внутри текста": 124,
   "другое значение": 97
  },
  "linked to the records of other books": {
-  "Жарашуева 2017: единица": 1231,
-  "Жарашуева 2017: вариант": 588,
-  "Жарашуева 2017: другое значение": 67
+  "Жарашуева 2017: единица": 1234,
+  "Жарашуева 2017: вариант": 586,
+  "Жарашуева 2017: другое значение": 66
  },
- "records with a record of another book (unit or variant)": 1498,
+ "records with a record of another book (unit or variant)": 1499,
  "in no other book and not in the corpus": 511,
  "corpus links": {
   "КБРС: единица": 1657,
-  "КБРС: вариант": 1096,
+  "КБРС: вариант": 1098,
   "ТСКБЯ, текст статьи: внутри текста": 472,
   "ТСКБЯ: единица": 381,
-  "КБРС: внутри текста": 287,
+  "КБРС: внутри текста": 288,
   "ТСКБЯ: вариант": 269,
   "КБРС: другое значение": 186,
   "ТСКБЯ: другое значение": 77,
@@ -80,58 +80,60 @@
  "decided": {
   "links": {
    "adjudicated": 566,
-   "agreed": 2334,
-   "audit": 122
+   "agreed": 2310,
+   "audit": 146
   },
   "words": {
-   "agreed": 2696,
+   "agreed": 2694,
    "adjudicated": 279,
-   "audit": 47
+   "audit": 49
   },
   "ru": {
-   "A": 2818,
+   "A": 2815,
    "B": 88,
-   "adjudicator": 28,
-   "audit": 88
+   "audit": 91,
+   "adjudicator": 28
   }
  },
- "glosses marked uncertain («?»)": 246,
+ "glosses marked uncertain («?»)": 245,
  "skeptics": {
-  "records checked": 1975,
+  "records checked": 3022,
   "by status": {
-   "unit": 1297,
-   "variant": 275,
-   "absent": 321,
-   "other_sense": 44,
-   "inside": 38
+   "unit": 1953,
+   "variant": 416,
+   "absent": 518,
+   "other_sense": 64,
+   "inside": 71
   },
-  "words confirm": 47,
-  "links confirm": 122,
-  "links refute": 5,
-  "gloss confirm": 88,
+  "words confirm": 49,
+  "links confirm": 146,
+  "links refute": 6,
+  "gloss confirm": 91,
   "words unsure": 2,
   "gloss refute": 1,
   "gloss unsure": 1,
+  "batches with no problem": 5,
+  "words refute": 1,
   "errors (confirmed by the skeptic)": {
    "links": {
-    "errors in the sample": 122,
-    "estimate for the layer": 186,
-    "plus-minus": 32,
-    "share": 0.062
+    "errors in the sample": 146,
+    "estimate for the layer": 146,
+    "plus-minus": 23,
+    "share": 0.048
    },
    "words": {
-    "errors in the sample": 47,
-    "estimate for the layer": 73,
-    "plus-minus": 21,
-    "share": 0.024
+    "errors in the sample": 49,
+    "estimate for the layer": 49,
+    "plus-minus": 14,
+    "share": 0.016
    },
    "gloss": {
-    "errors in the sample": 88,
-    "estimate for the layer": 137,
-    "plus-minus": 28,
-    "share": 0.045
+    "errors in the sample": 91,
+    "estimate for the layer": 91,
+    "plus-minus": 18,
+    "share": 0.03
    }
   },
-  "fixes": 257
+  "fixes": 286
  }
 }

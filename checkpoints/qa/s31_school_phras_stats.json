@@ -45,29 +45,29 @@
   "фразеологизм": 1412
  },
  "in the corpus": {
-  "единица": 586,
-  "нет": 454,
-  "вариант": 218,
-  "внутри текста": 80,
-  "другое значение": 74
+  "единица": 587,
+  "нет": 453,
+  "вариант": 220,
+  "внутри текста": 79,
+  "другое значение": 73
  },
  "linked to the records of other books": {
   "Жарашуева 2017: единица": 1117,
-  "Жарашуева 2017: вариант": 418,
-  "Текеев 1992: единица": 377,
+  "Жарашуева 2017: вариант": 419,
+  "Текеев 1992: единица": 379,
   "Текеев 1992: вариант": 232,
-  "Жарашуева 2017: другое значение": 44,
-  "Текеев 1992: другое значение": 33
+  "Жарашуева 2017: другое значение": 45,
+  "Текеев 1992: другое значение": 35
  },
- "records with a record of another book (unit or variant)": 1236,
- "in no other book and not in the corpus": 68,
+ "records with a record of another book (unit or variant)": 1235,
+ "in no other book and not in the corpus": 67,
  "corpus links": {
-  "КБРС: единица": 517,
+  "КБРС: единица": 518,
   "КБРС: вариант": 395,
-  "ТСКБЯ: единица": 341,
-  "ТСКБЯ, текст статьи: внутри текста": 326,
-  "ТСКБЯ: вариант": 205,
-  "КБРС: другое значение": 153,
+  "ТСКБЯ: единица": 342,
+  "ТСКБЯ, текст статьи: внутри текста": 325,
+  "ТСКБЯ: вариант": 208,
+  "КБРС: другое значение": 154,
   "КБРС: внутри текста": 146,
   "ТСКБЯ: другое значение": 70,
   "ТСКБЯ, текст статьи: единица": 43,
@@ -77,9 +77,9 @@
  },
  "decided": {
   "links": {
-   "agreed": 1108,
+   "agreed": 1089,
    "adjudicated": 283,
-   "audit": 21
+   "audit": 40
   },
   "words": {
    "agreed": 1338,
@@ -87,44 +87,47 @@
    "audit": 2
   },
   "ru": {
-   "A": 1400,
+   "A": 1398,
    "B": 11,
+   "audit": 2,
    "adjudicator": 1
   }
  },
- "glosses marked uncertain («?»)": 10,
+ "glosses marked uncertain («?»)": 9,
  "skeptics": {
-  "records checked": 464,
+  "records checked": 1412,
   "by status": {
-   "absent": 14,
-   "unit": 388,
-   "variant": 53,
-   "inside": 5,
-   "other_sense": 4
+   "absent": 69,
+   "unit": 1175,
+   "variant": 139,
+   "inside": 12,
+   "other_sense": 17
   },
-  "links confirm": 21,
+  "links confirm": 40,
   "words confirm": 2,
-  "links refute": 2,
+  "links refute": 4,
+  "gloss confirm": 2,
+  "batches with no problem": 3,
   "errors (confirmed by the skeptic)": {
    "links": {
-    "errors in the sample": 21,
-    "estimate for the layer": 63,
-    "plus-minus": 26,
-    "share": 0.045
+    "errors in the sample": 40,
+    "estimate for the layer": 40,
+    "plus-minus": 12,
+    "share": 0.028
    },
    "words": {
     "errors in the sample": 2,
-    "estimate for the layer": 6,
-    "plus-minus": 8,
-    "share": 0.004
+    "estimate for the layer": 2,
+    "plus-minus": 3,
+    "share": 0.001
    },
    "gloss": {
-    "errors in the sample": 0,
-    "estimate for the layer": 0,
-    "plus-minus": 0,
-    "share": 0.0
+    "errors in the sample": 2,
+    "estimate for the layer": 2,
+    "plus-minus": 3,
+    "share": 0.001
    }
   },
-  "fixes": 23
+  "fixes": 44
  }
 }

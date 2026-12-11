@@ -10,6 +10,15 @@ Phases:
   orthpairs  step 11: the spelling differences — a corpus headword no orthographic dictionary has, while two of them
              agree on a spelling one letter away that is no corpus headword -> local/orth11/pairs.{jsonl,txt}, crops of
              the lines for the readers (prompts/s43_pairs.md) -> checkpoints/spelling_pairs.jsonl after the check
+  orthpairs22  the same for the pairs only #22 gives (a plausible alternation; 2026-12-11) -> local/orth11/pairs22.jsonl,
+             pids after pairs.jsonl, batches `pairprep 22` after the others; pairimg / pairmerge read both files
+  pairsecond PNNN  (the #22 batches; Ali 2026-12-11, the model budget) after reader A: the pairs A found «variant» or
+             «corpus_typo» — the only ones that reach the output — and a 10 % sample of the rest go to reader B
+             (pairs_cmp/PNNN_second.json); paircheck B and paircompare then take just these pids
+  typofix    the one exception to «nothing changes in the entries» (Ali 2026-12-11): the corpus errors the #22 pairs
+             found («corpus_typo»), each checked on the scan of our own book -> 06_lextagged.jsonl (TYPO_FIX, flag
+             orth22_fixed); in the rebuild after s20, before the export chain; then pairmerge again (their pairs leave
+             the sheet)
 """
 import json, re, sys, argparse
 from pathlib import Path
@@ -175,6 +184,61 @@ def orthpairs(a):
     print(json.dumps(dict(sorted(st.items())), ensure_ascii=False, indent=1))
 
 
+def orthpairs22(a):
+    """the pairs only #22 gives (Ali 2026-12-11 «давай всё»; survey В4 by its default: no norm is chosen, the list
+    only): a corpus headword (one word, 4 letters or more) that no orthographic dictionary has, with a spelling one
+    letter away that only #22 has, that is no corpus headword and differs by a plausible alternation (_plausible) ->
+    local/orth11/pairs22.jsonl; the pids go on after pairs.jsonl (never re-run orthpairs: its pids are the readers')"""
+    import s23_phraseology as s23
+    if (ORTH / "pairs22.jsonl").exists() and a.arg != "force":
+        raise SystemExit("pairs22.jsonl exists: the readers' answers refer to its pids — `orthpairs22 force` only before pairprep")
+    mf = s23.mfold
+    es = load_jsonl(F06)
+    ours = {}
+    for e in es:
+        w = re.sub(r"\d+$", "", e["word"]).strip().lower()
+        if " " not in w and "-" not in w:
+            ours.setdefault(mf(w), []).append(e)
+    books = []
+    for src, name, p, pdf in ORTH_BOOKS + [O22]:
+        rows = load_jsonl(p)
+        field = "word" if src != "#22" else "head"
+        books.append((src, name, pdf, _orth_keys(rows, mf, s23.inf_stems, field), field))
+    allkeys = set().union(*(set(k) for *_, k, _ in books))
+    k22 = books[-1][3]
+    start = sum(1 for _ in open(ORTH / "pairs.jsonl", encoding="utf-8"))
+    out, st = [], Counter()
+    for f, ents in sorted(ours.items()):
+        if len(f) < 4 or any(f in keys for *_, keys, _ in books):
+            continue
+        verb = any(_is_verb(e) for e in ents)
+        for g in sorted(set(_near(f, allkeys))):
+            if g in ours or g in (f + "у", f + "ю") or [b[0] for b in books if g in b[3]] != ["#22"]:
+                continue
+            if not _plausible(f, g):
+                st["#22 only, not a plausible alternation (left out)"] += 1
+                continue
+            rs = [r for r, inf in k22[g] if inf == verb] or [r for r, _ in k22[g]]
+            r = rs[0]
+            out.append({"pid": f"q{start + len(out) + 1:05d}", "kind": "наше написание — ни в одном; другое — только в #22",
+                        "corpus": [{"entry_id": e["entry_id"], "word": e["word"], "dict": e.get("dict_id"),
+                                    "ru": (e.get("def1") or "")[:80]} for e in ents],
+                        "ours_in": [],
+                        "orth": [{"src": "#22", "book": O22[1], "form": r["head"], "page": r["page"], "pdf": r.get("pdf"),
+                                  "box": r.get("box")}]})
+            st["pairs"] += 1
+    save_jsonl(ORTH / "pairs22.jsonl", out)
+    print(json.dumps(dict(sorted(st.items())), ensure_ascii=False, indent=1))
+
+
+def _all_pairs():
+    """the pairs of step 11 and the #22-only pairs (pids go on)"""
+    ps = load_jsonl(ORTH / "pairs.jsonl")
+    if (ORTH / "pairs22.jsonl").exists():
+        ps += load_jsonl(ORTH / "pairs22.jsonl")
+    return ps
+
+
 PDFS = {src: pdf for src, _, _, pdf in ORTH_BOOKS + [O22]}
 PDFS["#45"] = D + "Теммоев Хамзат Орфография сёзлюк 2.pdf"
 PAIR_IMG, PAIR_IN, PAIR_OUT, PAIR_CMP, PAIR_ADJ = (ORTH / d for d in ("pairs_img", "pairs_in", "pairs_out", "pairs_cmp", "pairs_adj"))
@@ -191,7 +255,7 @@ def pairimg(a):
     import fitz
     PAIR_IMG.mkdir(parents=True, exist_ok=True)
     docs, st = {}, Counter()
-    for p in load_jsonl(ORTH / "pairs.jsonl"):
+    for p in _all_pairs():
         for k, (side, o) in enumerate(_rows_of(p), 1):
             f = PAIR_IMG / f"{p['pid']}_{k}.png"
             if f.exists():
@@ -219,10 +283,19 @@ def pairimg(a):
 
 
 def pairprep(a):
+    """`pairprep` — the pairs of step 11 (P001…); `pairprep 22` — the #22-only pairs, batches after those already there"""
     PAIR_IN.mkdir(parents=True, exist_ok=True)
-    ps = load_jsonl(ORTH / "pairs.jsonl")
+    first = 0
+    if a.arg == "22":
+        ps = load_jsonl(ORTH / "pairs22.jsonl")
+        done = {m["pid"] for f in PAIR_IN.glob("P*.json") for m in json.load(open(f, encoding="utf-8"))}
+        if done & {p["pid"] for p in ps}:
+            raise SystemExit("the #22 pairs have their batches already")
+        first = len(list(PAIR_IN.glob("P*.json")))
+    else:
+        ps = load_jsonl(ORTH / "pairs.jsonl")
     for i in range(0, len(ps), PER_PAIRS):
-        name = f"P{i // PER_PAIRS + 1:03d}"
+        name = f"P{first + i // PER_PAIRS + 1:03d}"
         out, meta = [], []
         for p in ps[i:i + PER_PAIRS]:
             out.append(f"=== {p['pid']}  корпус: " + "; ".join(f"{c['word']} [{c['entry_id']}, dict {c['dict']}] — {c['ru'] or '(нет перевода)'}"
@@ -238,7 +311,7 @@ def pairprep(a):
     print("batches:", (len(ps) + PER_PAIRS - 1) // PER_PAIRS, "pairs:", len(ps))
 
 
-V_PAIR = ("variant", "different", "misread")
+V_PAIR = ("variant", "different", "misread", "corpus_typo")    # corpus_typo: the #22-only pairs (our spelling is a slip)
 
 
 def _pload(name, who):
@@ -250,6 +323,8 @@ def paircheck(a):
     name, who = a.arg, a.arg2
     meta = {m["pid"]: m for m in json.load(open(PAIR_IN / f"{name}.json", encoding="utf-8"))}
     want = set(json.load(open(PAIR_CMP / f"{name}.json", encoding="utf-8"))["pids"]) if who == "adj" else set(meta)
+    if who == "B" and (PAIR_CMP / f"{name}_second.json").exists():
+        want = set(json.load(open(PAIR_CMP / f"{name}_second.json", encoding="utf-8"))["pids"])
     try:
         r = _pload(name, who)
     except (OSError, json.JSONDecodeError) as e:
@@ -277,12 +352,27 @@ def _psig(x):
     return (x["v"], tuple(sorted((k, s23.mfold(v.strip().lower())) for k, v in x["printed"].items())))
 
 
+def pairsecond(a):
+    """pairsecond PNNN: the pairs reader A found «variant» / «corpus_typo» and a 10 % sample of the others (so that B
+    cannot tell them apart, and A's misses get measured) -> pairs_cmp/PNNN_second.json for reader B"""
+    import random, math
+    name = a.arg
+    PAIR_CMP.mkdir(parents=True, exist_ok=True)
+    items = _pload(name, "A")["items"]
+    pos = [x["pid"] for x in items if x["v"] in ("variant", "corpus_typo")]
+    neg = sorted(x["pid"] for x in items if x["v"] not in ("variant", "corpus_typo"))
+    random.Random(int(name[1:])).shuffle(neg)
+    pids = sorted(pos + neg[:math.ceil(len(neg) * 0.1)])
+    json.dump({"batch": name, "pids": pids, "positive": len(pos)}, open(PAIR_CMP / f"{name}_second.json", "w", encoding="utf-8"))
+    print(f"{name}: to reader B: {', '.join(pids) or 'none'}")
+
+
 def paircompare(a):
     name = a.arg
     PAIR_CMP.mkdir(parents=True, exist_ok=True)
     ia = {x["pid"]: x for x in _pload(name, "A")["items"]}
     ib = {x["pid"]: x for x in _pload(name, "B")["items"]}
-    diff = [p for p in ia if _psig(ia[p]) != _psig(ib[p])]
+    diff = [p for p in ia if p in ib and _psig(ia[p]) != _psig(ib[p])]     # B may have read only A's positives
     blocks = (PAIR_IN / f"{name}.txt").read_text(encoding="utf-8").split("=== ")
     for p in diff:
         print("=== " + next(b for b in blocks if b.startswith(p)).rstrip())
@@ -294,8 +384,9 @@ def paircompare(a):
 def pairmerge(a):
     """-> checkpoints/spelling_pairs.jsonl (tracked): the pairs the readers found to be one word spelled two ways, with
     what every book prints and its page; no norm is chosen (survey В4)"""
-    ps = {p["pid"]: p for p in load_jsonl(ORTH / "pairs.jsonl")}
+    ps = {p["pid"]: p for p in _all_pairs()}
     out, st = [], Counter()
+    fixed = {e["entry_id"] for e in load_jsonl(F06) if TYPO_FLAG in (e.get("flags") or [])}
     for f in sorted(PAIR_IN.glob("P*.json")):
         name = f.stem
         try:
@@ -308,16 +399,118 @@ def pairmerge(a):
         for m in json.load(open(f, encoding="utf-8")):
             x = adj.get(m["pid"]) or ia[m["pid"]]
             how = "арбитр" if m["pid"] in adj else "два чтеца"
+            if m["pid"] in PAIR_LEAD:
+                x = {**x, "v": PAIR_LEAD[m["pid"]][0], "note": PAIR_LEAD[m["pid"]][1]}
+                how += "; ведущий по скану"
             st[f"{x['v']}"] += 1
-            if x["v"] != "variant":
+            if x["v"] not in ("variant", "corpus_typo"):
                 continue
             p = ps[m["pid"]]
+            if x["v"] == "corpus_typo" and all(c["entry_id"] in fixed for c in p["corpus"]):
+                st["corpus_typo fixed in the corpus (typofix): not in the sheet"] += 1
+                continue
             rows = []
             for k, (side, o) in enumerate(_rows_of(p), 1):
                 rows.append({"side": side, "src": o["src"], "book": o["book"], "printed": x["printed"][str(k)], "page": o["page"]})
+            note = "; ".join(t for t in (("наше написание — ошибка корпуса" if x["v"] == "corpus_typo" else ""),
+                                         x.get("note", "")) if t)
             out.append({"pid": p["pid"], "corpus": [{"entry_id": c["entry_id"], "word": c["word"]} for c in p["corpus"]],
-                        "books": rows, "checked": how, **({"note": x["note"]} if x.get("note") else {})})
+                        "books": rows, "checked": how, **({"corpus_typo": True} if x["v"] == "corpus_typo" else {}),
+                        **({"note": note} if note else {})})
     save_jsonl(CK / "spelling_pairs.jsonl", out)
+    print(json.dumps(dict(st), ensure_ascii=False))
+
+
+# ------------------------------------------------------------------ the corpus errors the #22 pairs found
+# Ali 2026-12-11 («давай» to fixing them in the entries).  Every «corpus_typo» pair was checked by the lead on the scan of
+# our own book (КБРС-1989 / ТСКБЯ), not only on #22:
+#   ocr   the book prints the right word, our text misreads it — fixed wherever the entry has the misreading;
+#   typo  the book itself misprints it — the right word and the flag source_typo_fixed (the linguist's rule В1, as in
+#         s10 / s17), in the headword fields and where the book stands for the headword (КБРС «~», the head of a ◊
+#         phrase); the quotations of ТСКБЯ stay as printed (as s22: changed words are not looked for in examples).
+# q00254 гопхуууурт is no error: ТСКБЯ spells «ууурт» with three «у» in every article (уууртланы, уууртлары) — PAIR_LEAD.
+# In the rebuild: after s20, before the export chain (s18's order).  The flag TYPO_FLAG marks the entries; pairmerge
+# leaves their pairs out of the sheet «написания»; journal checkpoints/qa/s43_typofix.jsonl.
+TYPO_FLAG = "orth22_fixed"
+TYPO_FIX = [  # (pid, entry_id, kind, what the scan shows, [(field, old, new, count)]); «word» follows word_base
+    ("q00263", "e_39678", "ocr", "ТСКБЯ т. 1 с. 750: «ЁЧЮЛТЮШЮУ и. д. от ёчюлтюш»",
+     [("word_base", "ёчюлтющюу", "ёчюлтюшюу", 1), ("word2_orig", "ёчюлтющюу", "ёчюлтюшюу", 1)]),
+    ("q00275", "e_11942", "ocr", "ТСКБЯ т. 1 с. 966: «ЖУУУШУУСУЗЛУКЪ ат.», в примере «Жууушуусузлукъ осал илишанды»",
+     [("word_base", "jуушуусузлукъ", "jууушуусузлукъ", 1), ("word2_orig", "жуушуусузлукъ", "жууушуусузлукъ", 1),
+      ("misc2", "Жуушуусузлукъ", "Жууушуусузлукъ", 1)]),
+    ("q00327", "e_23551", "ocr", "ТСКБЯ т. 2 с. 1098: «ПАРАЛАНЫУ и.д. от паралан»",
+     [("word_base", "паралануу", "параланыу", 1), ("word2_orig", "паралануу", "параланыу", 1),
+      ("tags", "паралап", "паралан", 1), ("derived", "паралап", "паралан", 1)]),
+    ("q00246", "e_02823", "typo", "КБРС-1989 с. 52: «аллайлык (-гъы) отвлеч. к аллай; биз да ~ болдукъ» — помета -гъы: основа на къ",
+     [("word_base", "аллайлык", "аллайлыкъ", 1), ("word1_orig", "аллайлык", "аллайлыкъ", 1), ("misc1", "аллайлык", "аллайлыкъ", 1)]),
+    ("q00251", "e_08098", "typo", "КБРС-1989 с. 179: «волтлу» среди «вольт», «вольтаж», «вольтметр»; в примерах «~»",
+     [("word_base", "волтлу", "вольтлу", 1), ("word1_orig", "волтлу", "вольтлу", 1), ("misc1", "волтлу", "вольтлу", 3)]),
+    ("q00266", "e_10055", "typo", "КБРС-1989 с. 239: «джаякъламаклыкъ», а следующая статья — «джаякълатмакълыкъ»",
+     [("word_base", "jаякъламаклыкъ", "jаякъламакълыкъ", 1), ("word1_orig", "джаякъламаклыкъ", "джаякъламакълыкъ", 1)]),
+    ("q00262", "e_11187", "typo", "ТСКБЯ т. 1 с. 706: «▲ДЫППЫДЫГЫЛЫК: Дыппыдыгылык бол» (рядом «ДЫППЫЛЛЫКЪ»); к/къ",
+     [("word_base", "дыппыдыгылык", "дыппыдыгылыкъ", 1), ("word2_orig", "дыппыдыгылык", "дыппыдыгылыкъ", 1),
+      ("misc2", "◊ Дыппыдыгылык бол", "◊ Дыппыдыгылыкъ бол", 1), ("misc2_phras", "Дыппыдыгылык бол.", "Дыппыдыгылыкъ бол.", 1)]),
+    ("q00332", "e_07509", "typo", "ТСКБЯ т. 1 с. 541: «БЫДЫРКАЙ сыф.» (и в примерах); к/къ",
+     [("word_base", "быдыркай", "быдыркъай", 1), ("word2_orig", "быдыркай", "быдыркъай", 1)]),
+    ("q00330", "e_06461", "typo", "ТСКБЯ т. 1 с. 443: заголовок «БИТЕУРОСЕЙ», в примерах «битеуроссей» и «битеуросей»",
+     [("word_base", "битеуросей", "битеуроссей", 1), ("word2_orig", "битеуросей", "битеуроссей", 1)]),
+]
+PAIR_LEAD = {"q00254": ("variant", "ТСКБЯ (т. 1 с. 604) печатает «ГОПХУУУУРТ»: у ТСКБЯ «ууурт» с тремя «у» во всех статьях "
+                                   "(уууртланы, уууртлары) — написание книги, не ошибка корпуса (скан проверен 11 декабря)")}
+
+
+def _wsub(v, old, new):
+    """old -> new as a whole word (not inside a longer word) in a string or the strings of a list / dict -> (v, n)"""
+    if isinstance(v, str):
+        return re.subn(r"(?<![^\W\d_])" + re.escape(old) + r"(?![^\W\d_])", new, v)
+    if isinstance(v, list):
+        out, n = [], 0
+        for x in v:
+            x, k = _wsub(x, old, new)
+            out.append(x)
+            n += k
+        return out, n
+    if isinstance(v, dict):
+        out, n = {}, 0
+        for key, x in v.items():
+            out[key], k = _wsub(x, old, new)
+            n += k
+        return out, n
+    return v, 0
+
+
+def typofix(a):
+    """TYPO_FIX -> checkpoints/06_lextagged.jsonl (the entries' fields, the flags) and checkpoints/qa/s43_typofix.jsonl;
+    a second run changes nothing (a fix whose old text is gone and new text is there is done)"""
+    es = load_jsonl(F06)
+    by = {e["entry_id"]: e for e in es}
+    jour, st = [], Counter()
+    for pid, eid, kind, scan, subs in TYPO_FIX:
+        e = by[eid]
+        done = []
+        for field, old, new, cnt in subs:
+            _, n_old = _wsub(e.get(field), old, new)
+            if n_old == 0:
+                _, n_new = _wsub(e.get(field), new, new)
+                assert n_new >= cnt, f"{eid} {field}: neither «{old}» nor «{new}»"
+                st["already done"] += 1
+                continue
+            assert n_old == cnt, f"{eid} {field}: «{old}» {n_old} times, expected {cnt}"
+            e[field], _ = _wsub(e[field], old, new)
+            if field == "word_base" and e.get("word", "").startswith(old):
+                e["word"] = new + e["word"][len(old):]
+            done.append([field, old, new, n_old])
+            st[f"fixed: {field}"] += 1
+        if not isinstance(e.get("flags"), list):
+            e["flags"] = []
+        for f_ in (TYPO_FLAG, "source_typo_fixed") if kind == "typo" else (TYPO_FLAG,):
+            if f_ not in e["flags"]:
+                e["flags"].append(f_)
+        jour.append({"pid": pid, "entry_id": eid, "word": e["word_base"], "kind": kind, "scan": scan, "changes": done})
+        st[f"entries {kind}"] += 1
+    if any(j["changes"] for j in jour):
+        save_jsonl(F06, es)
+        save_jsonl(CK / "qa" / "s43_typofix.jsonl", jour)
     print(json.dumps(dict(st), ensure_ascii=False))
 
 
@@ -353,12 +546,34 @@ def _lat_stems(t, cyr=False):
     return {w[:4] for w in re.findall(r"[a-z]{4,}", t)}
 
 
+def _recyr56(units, read56, st):
+    """{line of 56.jsonl: corpus word}: the heads the readers corrected on the images (the text layer garbled them:
+    «Hn» = tïn, «kobeiek» = köbelek) are looked up in the corpus again with the head as read — the same lookup as
+    s37 add_cyr56 (the KBRS page of the article, the skeleton, the KBRS gloss); the first of «andïz, ïndïz»"""
+    import s37_etym as s37
+    redo = {}
+    for i, u in enumerate(units, 1):
+        w = ((read56.get(f"u{i:04d}") or {}).get("word") or "").split(",")[0].strip()
+        if w and s37.skel_lat(w) != s37.skel_lat(u.get("word") or ""):
+            redo[i] = {"word": w, "kbrs_pages": u.get("kbrs_pages") or [], "kbrs_gloss": u.get("kbrs_gloss") or ""}
+    if redo:
+        s37.add_cyr56(list(redo.values()))
+    out = {}
+    for i, x in redo.items():
+        st["56: head corrected on the image"] += 1
+        if x["word_cyr"] and x["word_cyr"] != (units[i - 1].get("word_cyr") or ""):
+            out[i] = x["word_cyr"]
+            st["56: corpus word found by the head read on the image"] += 1
+    return out
+
+
 def etym(a):
     """-> checkpoints/etym.jsonl (tracked; column «etym»): per corpus entry the etymologies the books give, each with
     the book and page —
       #56 Семенец-Гоуаш 2000: the Proto-Turkic form and the Old Turkic forms, as the readers read them on the images
           (s42 book 56; the text layer only where they have not); the author's own reconstruction is marked «версия»;
           the entry is the one of the word's KBRS page (homonyms on the same page: the reader-free choice is skipped);
+          a head the readers corrected is looked up again (_recyr56: «kobeiek» → köbelek → кёбелек);
       #10 Батчаев 2010: the source language of the loan (ар., фарс. …); the entry by the meanings when the spelling
           has homonyms; dropped where #56 gives a Proto-Turkic form (survey В29: the wrong labels of #10);
       #55 Щербак 1961: the Turkic name of the animal (10 words)"""
@@ -376,9 +591,13 @@ def etym(a):
     p = V42 / "56" / "units.jsonl"
     if p.exists():
         read56 = {u["uid"]: u for u in load_jsonl(p)}
+    units56 = load_jsonl(ETYM / "56.jsonl")
+    cyr56 = _recyr56(units56, read56, st)
     pt_entries, amb56, amb10 = set(), [], []
-    for i, u in enumerate(load_jsonl(ETYM / "56.jsonl"), 1):
+    for i, u in enumerate(units56, 1):
         r = read56.get(f"u{i:04d}")
+        if i in cyr56:
+            u = {**u, "word_cyr": cyr56[i]}
         pt, ot = (r.get("pt") or "", r.get("ot") or "") if r else (u.get("pt") or "", u.get("ot") or "")
         st["56: read on the images" if r else "56: the text layer only"] += 1
         if not (pt or ot) or not u.get("word_cyr"):
@@ -721,10 +940,12 @@ def _topo_units(src, p):
                         "page": u["page"]})
         elif src == "#26":
             u, shown = _scan_fix(u, ("kb", "ru", "kb_full", "ru_full", "capital"))
+            # the full names and the capital apart, each in its language (В36: no data glued to data); the capital is
+            # printed in the Russian half of the row («…, столица Баку́»)
             out.append({"name": u["kb"], "variants": [], "ru": u.get("ru", ""), "type": u.get("section", ""),
                         "where": "", "translation": "", "parts": [], "see": [],
-                        "full": " — ".join(x for x in (u.get("kb_full"), u.get("ru_full")) if x),
-                        "center": u.get("capital", ""), "page": u["page"], "scan": shown})
+                        "full_kb": u.get("kb_full", ""), "full_ru": u.get("ru_full", ""),
+                        "center_ru": u.get("capital", ""), "page": u["page"], "scan": shown})
         elif src == "#40":
             reg = u.get("region", "")
             if reg and not re.search(r"край|област", reg):
@@ -733,7 +954,7 @@ def _topo_units(src, p):
                 reg = "Карачаево-Черкесская автономная область, " + reg
             out.append({"name": u["kb"], "variants": [], "ru": u.get("ru", ""), "type": "", "where": reg,
                         "translation": "", "parts": [], "see": [],
-                        "center": " — ".join(x for x in (u.get("kb_center"), u.get("ru_center")) if x), "page": u["page"]})
+                        "center": u.get("kb_center", ""), "center_ru": u.get("ru_center", ""), "page": u["page"]})
         else:
             parts = []
             for w in u.get("words") or []:
@@ -764,7 +985,7 @@ def toponyms(a):
                  "type": _short(u["type"], 80), "where": _short(u["where"]), "translation": _short(u["translation"], 80),
                  "parts": [{"word": x["word"], "gloss": _short(x["gloss"], 80)} for x in u["parts"]][:8],
                  "see": u["see"][:8], "src": src, "book": book, "page": u["page"]}
-            for k in ("lang", "objects", "center", "full", "section", "scan"):
+            for k in ("lang", "objects", "center", "center_ru", "full_kb", "full_ru", "section", "scan"):
                 if u.get(k):
                     r[k] = u[k]
             if u.get("scan"):
@@ -790,8 +1011,8 @@ def toponyms(a):
     print(json.dumps(dict(sorted(st.items())), ensure_ascii=False, indent=1))
 
 
-PHASES = {"orth": orth, "orthpairs": orthpairs, "pairimg": pairimg, "pairprep": pairprep, "paircheck": paircheck,
-          "paircompare": paircompare, "pairmerge": pairmerge, "etym": etym, "hqprep": hqprep, "hqcheck": hqcheck,
+PHASES = {"orth": orth, "orthpairs": orthpairs, "orthpairs22": orthpairs22, "pairimg": pairimg, "pairprep": pairprep, "paircheck": paircheck,
+          "pairsecond": pairsecond, "paircompare": paircompare, "pairmerge": pairmerge, "typofix": typofix, "etym": etym, "hqprep": hqprep, "hqcheck": hqcheck,
           "hqcompare": hqcompare, "names": names, "toponyms": toponyms}
 
 
