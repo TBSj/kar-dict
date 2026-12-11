@@ -1061,7 +1061,7 @@ def article20(pdf, word, hom, pos, labels, body, raw, how, voc, rep, anomalies, 
             k = kb_ru_cut_ex(toks, voc) if toks else 0
             EX["rows"].append({"src": "#20", "pdf": pdf, "page": page, "head": word + (" " + hom if hom else ""),
                                "sense": num, "kb": fix_kb(expand_tilde(" ".join(toks[:k]), word, voc)).strip(" ,.:;"),
-                               "ru": clean_ru(" ".join(toks[k:])), "raw": seg})
+                               "ru": clean_ru(" ".join(toks[k:])), "raw": seg, "k": k})
     if how == "colon":
         u["note"] = (note + "; " if note else "") + "head only in the phrases that follow"
     rep["compounds"] += len(comps)
@@ -2482,7 +2482,7 @@ def examples(a):
         hashlib.sha1((LOC / f"{nn}.jsonl").read_bytes()).hexdigest()
     rows, st = [], Counter()
     for r in EX["rows"]:
-        r.pop("raw", None)
+        r["_raw"] = r.pop("raw", None)
         if nn == "20":
             r["ru"] = destress_text(r["ru"], voc)
         else:
@@ -2508,6 +2508,10 @@ def examples(a):
             r["kb"] = re.sub(r"\s*;\s*\S*[а-яё]/\S*,\s*-.*$", "", r["kb"])      # «джазыб, джазылыб письм/6, -а»
             r["kb"] = re.sub(r"^((?:\S+\s+){2,}?)\S*[а-яё]/\S*,\s*-.*$", r"\1", r["kb"]).strip(" ,;:")
             r["ru"] = re.sub(r"^\)?(?:м|ж|ср|с)\.\s*[^;]*;\s*", "", r["ru"])  # «м. профессор; слушать лекции …»
+            kb = re.sub(r"(?:\s+ф\b[,;]?)+\s*$", "", r["kb"])     # the sign ◇ after the example read as «ф»: «насыблы
+            if kb != r["kb"]:                                       # адам ф», «илму учреждение ф, ф» (check of
+                r["kb"] = kb                                        # 2026-12-11, seed 2027)
+                st["#17: the sign ◇ read as «ф» cut off the KB side"] += 1
         if nn == "17":      # the head zone that ex_fix17 now joins into one run (2026-12-11): «откажутся сов.
             ru_core = re.sub(r"\([^)]*\)", " ", r["ru"]).strip(" .,;:")        # (отказываться несов.)», «увле/кусь,
             if re.search(r"(?:^|[\s(])(?:несов|сов|перех|неперех|мн|ед|прош|наст)\.(?=[\s,;)]|$)", r["ru"]) or \
@@ -2521,8 +2525,15 @@ def examples(a):
             st["dropped: the KB side is Russian"] += 1
             continue
         rows.append(r)
+    raws = []
     for i, r in enumerate(rows, 1):
         r["n"] = i
+        raws.append({"n": i, "raw": r.pop("_raw"), "k": r.pop("k", None)})
+    if nn == "20":                  # the segment and the program's cut: excut gives the unsure ones to the readers,
+        cuts = cut20_load()         # their cuts (cut20/out_NN.json) are applied here
+        if cuts:
+            st.update(cut20_apply(rows, raws, cuts, voc))
+        save_jsonl(LOC / "20_examples_raw.jsonl", raws)
     save_jsonl(LOC / f"{nn}_examples.jsonl", rows)
     st.update({"pairs": len(rows), "articles": len({(r["pdf"], r["head"]) for r in rows}),
                "the scratch parse equals NN.jsonl": same})
@@ -2534,14 +2545,15 @@ def parse(a):
 
 
 def exsample(a):
-    """exsample NN [N]: N (40) random example pairs of NN_examples.jsonl, each from another page, and a crop of the
-    page around each (the column where its text is found; the whole page if not) -> local/bilingual8/check/
-    NN_ex_sample.json, check/NN_ex/eNNNNN.png — for the check by the images (verdicts by the checker in
-    check/NN_ex_verdicts.json: {"items": [{"n", "v": ok | cut | text | not_example, "note"}]})"""
+    """exsample NN [N] [--seed S]: N (40) random example pairs of NN_examples.jsonl, each from another page, and a
+    crop of the page around each (the column where its text is found; the whole page if not) -> local/bilingual8/
+    check/NN_ex_sample.json, check/NN_ex/eNNNNN.png — for the check by the images (verdicts by the checker in
+    check/NN_ex_verdicts.json: {"items": [{"n", "v": ok | cut | text | not_example, "note"}]}).  Another seed
+    than 2026 (the first check) draws a fresh sample into files with the suffix _sS, the first stays as it is"""
     import fitz
     nn = a.arg
     rows = load_jsonl(LOC / f"{nn}_examples.jsonl")
-    rnd = random.Random(2026)
+    rnd = random.Random(a.seed)
     by_page = defaultdict(list)
     for r in rows:
         by_page[r["pdf"]].append(r)
@@ -2549,7 +2561,7 @@ def exsample(a):
     rnd.shuffle(pp)
     pick = sorted((rnd.choice(by_page[p]) for p in pp[:int(a.arg2 or 40)]), key=lambda r: r["n"])
     doc = fitz.open(SRC[nn])
-    d = LOC / "check" / f"{nn}_ex"
+    d, fs, _ = ex_files(nn, a.seed)
     d.mkdir(parents=True, exist_ok=True)
     for r in pick:
         pg = doc[r["pdf"] - 1]
@@ -2573,19 +2585,27 @@ def exsample(a):
             x1 = W if nn == "17" or hit.x0 >= half else W * 0.53
             clip, zoom = fitz.Rect(x0, max(0, hit.y0 - 60), x1, min(H, hit.y0 + 110)), 2.6
         pg.get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip).save(d / f"e{r['n']:05d}.png")
-    json.dump(pick, open(LOC / "check" / f"{nn}_ex_sample.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{len(pick)} pairs -> check/{nn}_ex_sample.json, crops check/{nn}_ex/")
+    json.dump(pick, open(fs, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(pick)} pairs -> check/{fs.name}, crops check/{d.name}/")
 
 
 EX_V = ("ok", "cut", "text", "not_example")
 
 
+def ex_files(nn, seed=2026):
+    """the crops folder, the sample and the verdicts of one check of NN; seed 2026 is the first check"""
+    c, sfx = LOC / "check", ("" if seed == 2026 else f"_s{seed}")
+    return c / f"{nn}_ex{sfx}", c / f"{nn}_ex_sample{sfx}.json", c / f"{nn}_ex_verdicts{sfx}.json"
+
+
 def excheck(a):
-    """excheck NN: the checker's file check/NN_ex_verdicts.json gives each pair of the sample one verdict"""
+    """excheck NN [--seed S]: the checker's file check/NN_ex_verdicts[_sS].json gives each pair of the sample one
+    verdict"""
     nn = a.arg
-    want = {r["n"] for r in json.load(open(LOC / "check" / f"{nn}_ex_sample.json", encoding="utf-8"))}
+    _, fs, fv = ex_files(nn, a.seed)
+    want = {r["n"] for r in json.load(open(fs, encoding="utf-8"))}
     try:
-        v = json.load(open(LOC / "check" / f"{nn}_ex_verdicts.json", encoding="utf-8"))["items"]
+        v = json.load(open(fv, encoding="utf-8"))["items"]
     except (OSError, ValueError, KeyError, TypeError) as e:
         print(f"ERROR: {e}")
         return
@@ -2602,22 +2622,183 @@ def excheck(a):
 def exstats(a):
     out = {}
     for nn in ("54", "17", "20"):
-        p = LOC / "check" / f"{nn}_ex_verdicts.json"
-        if p.exists():
+        for p in sorted((LOC / "check").glob(f"{nn}_ex_verdicts*.json")):
             v = json.load(open(p, encoding="utf-8"))["items"]
-            out["#" + nn] = {"checked": len(v), **dict(Counter(x["v"] for x in v))}
+            seed = p.stem.rpartition("_s")[2] if "_s" in p.stem else ""
+            out["#" + nn + (f" (seed {seed})" if seed else "")] = {"checked": len(v),
+                                                                  **dict(Counter(x["v"] for x in v))}
     json.dump(out, open(LOC / "check" / "examples_check.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps(out, ensure_ascii=False, indent=1))
+
+
+# ------------------------------------------------------------------ #20: the KB | Russian cut of an example
+# The check of 2026-12-11 (40 pairs by the images): in 3 the cut is a word off — a KB word Russian also has («месле
+# кий | надеть …» read «месле | кий надеть …»), a Russian word the vocabulary does not know («атанга сор
+# носовётуйся | со своим отцом»), a loan both have («айран къайнай турады | айран бродит»).  The program keeps the
+# cuts it is sure of; the readers move the others (the linguist 2026-12-11: «нужно чинить»).  2026-12-11: 1 605 unsure
+# of 9 523 pairs, 4 readers: the cut moved in 449, 1 pair dropped (a gloss of the headword, no example).
+CUT20 = LOC / "cut20"         # in_NN.txt for the readers, out_NN.json their answers (local: the text of the book)
+PUNCT = "'’.,;:!?()«»—-"
+INF = ("ргъа", "рге", "аргъа", "ерге", "ыргъа", "ирге", "ургъа", "юрге")
+
+
+def kb_stem20(t, voc):
+    """a KB verb stem — the imperative «кий», «сор»: the stem with an infinitive ending is a corpus headword"""
+    t = fix_kb(t.strip(PUNCT)).lower()
+    return len(t) >= 2 and any(voc.is_head(t + s) for s in INF)
+
+
+def cut20_sure(toks, k, voc):
+    """the program is sure of the cut: the language classifier calls the last KB word KB and the first Russian word
+    Russian, and that word is no KB verb stem («кий», «сор»: Russian has «кий» too).  Not the raw vocabularies: the
+    Russian of def1 / def2 holds KB words («то же, что жаш») and the KB tokens of misc2 Russian ones («уже»)"""
+    if not 0 < k < len(toks):
+        return False
+    l0, r0 = toks[k - 1].strip(PUNCT), toks[k].strip(PUNCT)
+    if not l0 or not r0:
+        return False
+    return voc.score(fix_kb(l0)) >= 2 and voc.score(fix_kb(r0)) <= -2 and not kb_stem20(r0, voc)
+
+
+def voc20():
+    """the vocabulary as parse20 has it when it cuts: + the Russian of the book's translations"""
+    voc = Vocab()
+    clean = [t for u in load_jsonl(LOC / "20.jsonl") for r in u["ru"] for t in re.findall(r"[а-яё]+(?:-[а-яё]+)*", r.lower())
+             if not re.search(r"[ёйб]", t) and not d_artefact(t, voc)]
+    voc.add_ru(clean)
+    return voc
+
+
+def excut(a):
+    """excut [N]: the #20 examples whose cut the program is not sure of -> cut20/in_NN.txt (N lines each, 600), one
+    line «n<TAB>head<TAB>KB part ‖ Russian part» (the segment as printed: «~» is the head, stress marks read «ё», «й»);
+    the readers (pipeline/prompts/s33_cut20.md) answer cut20/out_NN.json for the wrong ones only"""
+    voc = voc20()
+    rows = load_jsonl(LOC / "20_examples.jsonl")
+    raws = {x["n"]: x for x in load_jsonl(LOC / "20_examples_raw.jsonl")}
+    st, unsure = Counter(), []
+    for r in rows:
+        x = raws[r["n"]]
+        toks = x["raw"].split()
+        if cut20_sure(toks, x["k"], voc):
+            st["sure"] += 1
+            continue
+        st["unsure"] += 1
+        unsure.append(f"{r['n']}\t{r['head']}\t{' '.join(toks[:x['k']])} ‖ {' '.join(toks[x['k']:])}")
+    CUT20.mkdir(exist_ok=True)
+    for f in CUT20.glob("in_*.txt"):
+        f.unlink()
+    size = int(a.arg or 600)
+    for j, i in enumerate(range(0, len(unsure), size), 1):
+        open(CUT20 / f"in_{j:02d}.txt", "w", encoding="utf-8").write("\n".join(unsure[i:i + size]) + "\n")
+    st["files"] = -(-len(unsure) // size)
+    print(json.dumps(dict(st), ensure_ascii=False))
+
+
+def _cut20_pairs():
+    """cut20/in_NN.txt + out_NN.json -> [(name, {n: segment}, answer items or an error)]"""
+    out = []
+    for f in sorted(CUT20.glob("in_*.txt")):
+        seg = {}
+        for l in open(f, encoding="utf-8"):
+            if l.strip():
+                n, _, s = l.rstrip("\n").split("\t", 2)
+                seg[int(n)] = s
+        g = f.with_name(f.name.replace("in_", "out_").replace(".txt", ".json"))
+        try:
+            items = json.load(open(g, encoding="utf-8"))["items"]
+        except (OSError, ValueError, KeyError, TypeError) as e:
+            items = e
+        out.append((f.stem, seg, items))
+    return out
+
+
+def excutcheck(a):
+    """excutcheck: every answer names a line of its file once, «ru_from» is a word of that line (as printed) or
+    «drop» gives the reason"""
+    errs, n_ans = [], 0
+    for name, seg, items in _cut20_pairs():
+        if isinstance(items, Exception):
+            errs.append(f"{name}: {items}")
+            continue
+        seen = set()
+        for x in items:
+            n = x.get("n")
+            if n not in seg or n in seen:
+                errs.append(f"{name} n={n}: not a line of the file, or twice")
+                continue
+            seen.add(n)
+            n_ans += 1
+            if x.get("drop"):
+                continue
+            w = str(x.get("ru_from", "")).strip(PUNCT)
+            toks = [t.strip(PUNCT) for t in seg[n].replace(" ‖ ", " ").split()]
+            if not w or w not in toks:
+                errs.append(f"{name} n={n}: «ru_from» «{x.get('ru_from')}» is not a word of the line")
+    print(("OK" if not errs else "ERRORS:\n" + "\n".join(errs[:40])) + f" ({n_ans} answers)")
+
+
+def cut20_load():
+    """the readers' cuts: [{n, raw, ru_from | drop}] (raw: the segment of the line they saw)"""
+    if not CUT20.exists():
+        return []
+    out = []
+    for name, seg, items in _cut20_pairs():
+        if isinstance(items, Exception):
+            continue
+        for x in items:
+            if x.get("n") in seg:
+                out.append({**x, "raw": seg[x["n"]].replace(" ‖ ", " ")})
+    return out
+
+
+def cut20_apply(rows, raws, cuts, voc):
+    """move the cut of the examples the readers corrected (the same segment only: the parse numbers its rows the
+    same way every time); «drop» takes the row out"""
+    st = Counter()
+    by = {r["n"]: (r, x) for r, x in zip(rows, raws)}
+    drop = set()
+    for c in cuts:
+        r, x = by.get(c["n"], (None, None))
+        if r is None or " ".join(x["raw"].split()) != " ".join(c["raw"].split()):
+            st["cut20: the segment changed — skipped"] += 1
+            continue
+        if c.get("drop"):
+            drop.add(c["n"])
+            st["cut20: dropped, no example"] += 1
+            continue
+        toks = x["raw"].split()
+        w = str(c["ru_from"]).strip(PUNCT)
+        at = [i for i, t in enumerate(toks) if t.strip(PUNCT) == w]
+        if not at:
+            st["cut20: ru_from not in the segment — skipped"] += 1
+            continue
+        k = min(at, key=lambda i: abs(i - x["k"]))
+        if k == x["k"]:
+            st["cut20: the same cut"] += 1
+            continue
+        word = re.sub(r"\s+(?:I{1,3}|IV|VI{0,3}|V)$", "", r["head"])
+        kb = fix_kb(expand_tilde(" ".join(toks[:k]), word, voc)).strip(" ,.:;")
+        ru = destress_text(clean_ru(" ".join(toks[k:])), voc)
+        if len(re.findall(r"[а-яё]", kb.lower())) < 2 or len(re.findall(r"[а-яё]", ru.lower())) < 2:
+            st["cut20: a side would be empty — skipped"] += 1
+            continue
+        r["kb"], r["ru"], x["k"] = kb, ru, k
+        r["cut"] = "чтец"
+        st["cut20: cut moved by a reader"] += 1
+    rows[:] = [r for r in rows if r["n"] not in drop]
+    return st
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("phase", choices=["parse", "pages", "sample", "crops", "stats", "examples", "exsample", "excheck",
-                                      "exstats"])
+                                      "exstats", "excut", "excutcheck"])
     ap.add_argument("arg", nargs="?")
     ap.add_argument("arg2", nargs="?")
     ap.add_argument("-n", default=None)
+    ap.add_argument("--seed", type=int, default=2026)
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     {"parse": parse, "pages": pages, "sample": sample, "crops": crops, "stats": stats, "examples": examples,
-     "exsample": exsample, "excheck": excheck, "exstats": exstats}[a.phase](a)
+     "exsample": exsample, "excheck": excheck, "exstats": exstats, "excut": excut, "excutcheck": excutcheck}[a.phase](a)

@@ -1,0 +1,2104 @@
+{
+ "items": [
+  {
+   "entry_id": "n0001",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0002",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0003",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0004",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0005",
+   "lextag": "daily_life_and_food",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0006",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0007",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0008",
+   "lextag": "social_relations",
+   "confidence": "low"
+  },
+  {
+   "entry_id": "n0009",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0010",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0011",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0012",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0013",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0014",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0015",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0016",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0017",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0018",
+   "lextag": "living_things",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0019",
+   "lextag": "human_body",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0020",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0021",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0022",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0023",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0024",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0025",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0026",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0027",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0028",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0029",
+   "lextag": "living_things",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0030",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0031",
+   "lextag": "universe_and_nature",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0032",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0033",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0034",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0035",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0036",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0037",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0038",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0039",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0040",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0041",
+   "lextag": "daily_life_and_food",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0042",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0043",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0044",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0045",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0046",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0047",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0048",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0049",
+   "lextag": "universe_and_nature",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0050",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0051",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0052",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0053",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0054",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0055",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0056",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0057",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0058",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0059",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0060",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0061",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0062",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0063",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0064",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0065",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0066",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0067",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0068",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0069",
+   "lextag": "daily_life_and_food",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0070",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0071",
+   "lextag": "daily_life_and_food",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0072",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0073",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0074",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0075",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0076",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0077",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0078",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0079",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0080",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0081",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0082",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0083",
+   "lextag": "daily_life_and_food",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0084",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0085",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0086",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0087",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0088",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0089",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0090",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0091",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0092",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0093",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0094",
+   "lextag": "mind_and_cognition",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0095",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0096",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0097",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0098",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0099",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0100",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0101",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0102",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0103",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0104",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0105",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0106",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0107",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0108",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0109",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0110",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0111",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0112",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0113",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0114",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0115",
+   "lextag": "logic_and_function_words",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0116",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0117",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0118",
+   "lextag": "universe_and_nature",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0119",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0120",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0121",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0122",
+   "lextag": "language_and_communication",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0123",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0124",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0125",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0126",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0127",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0128",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0129",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0130",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0131",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0132",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0133",
+   "lextag": "living_things",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0134",
+   "lextag": "space_and_time",
+   "confidence": "low"
+  },
+  {
+   "entry_id": "n0135",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0136",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0137",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0138",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0139",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0140",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0141",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0142",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0143",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0144",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0145",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0146",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0147",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0148",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0149",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0150",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0151",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0152",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0153",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0154",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0155",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0156",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0157",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0158",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0159",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0160",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0161",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0162",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0163",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0164",
+   "lextag": "human_body",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0165",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0166",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0167",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0168",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0169",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0170",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0171",
+   "lextag": "culture_and_spirituality",
+   "confidence": "low"
+  },
+  {
+   "entry_id": "n0172",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0173",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0174",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0175",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0176",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0177",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0178",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0179",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0180",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0181",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0182",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0183",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0184",
+   "lextag": "mind_and_cognition",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0185",
+   "lextag": "logic_and_function_words",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0186",
+   "lextag": "mind_and_cognition",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0187",
+   "lextag": "mind_and_cognition",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0188",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0189",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0190",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0191",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0192",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0193",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0194",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0195",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0196",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0197",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0198",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0199",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0200",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0201",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0202",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0203",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0204",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0205",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0206",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0207",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0208",
+   "lextag": "economy_and_society",
+   "confidence": "low"
+  },
+  {
+   "entry_id": "n0209",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0210",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0211",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0212",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0213",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0214",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0215",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0216",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0217",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0218",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0219",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0220",
+   "lextag": "living_things",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0221",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0222",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0223",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0224",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0225",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0226",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0227",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0228",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0229",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0230",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0231",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0232",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0233",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0234",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0235",
+   "lextag": "language_and_communication",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0236",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0237",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0238",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0239",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0240",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0241",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0242",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0243",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0244",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0245",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0246",
+   "lextag": "daily_life_and_food",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0247",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0248",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0249",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0250",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0251",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0252",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0253",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0254",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0255",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0256",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0257",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0258",
+   "lextag": "emotions_and_will",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0259",
+   "lextag": "daily_life_and_food",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0260",
+   "lextag": "daily_life_and_food",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0261",
+   "lextag": "human_body",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0262",
+   "lextag": "living_things",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0263",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0264",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0265",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0266",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0267",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0268",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0269",
+   "lextag": "mind_and_cognition",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0270",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0271",
+   "lextag": "language_and_communication",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0272",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0273",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0274",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0275",
+   "lextag": "daily_life_and_food",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0276",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0277",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0278",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0279",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0280",
+   "lextag": "culture_and_spirituality",
+   "confidence": "low"
+  },
+  {
+   "entry_id": "n0281",
+   "lextag": "daily_life_and_food",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0282",
+   "lextag": "daily_life_and_food",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0283",
+   "lextag": "mind_and_cognition",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0284",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0285",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0286",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0287",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0288",
+   "lextag": "logic_and_function_words",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0289",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0290",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0291",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0292",
+   "lextag": "universe_and_nature",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0293",
+   "lextag": "daily_life_and_food",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0294",
+   "lextag": "daily_life_and_food",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0295",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0296",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0297",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0298",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0299",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0300",
+   "lextag": "universe_and_nature",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0301",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0302",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0303",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0304",
+   "lextag": "social_relations",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0305",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0306",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0307",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0308",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0309",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0310",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0311",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0312",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0313",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0314",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0315",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0316",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0317",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0318",
+   "lextag": "mind_and_cognition",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0319",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0320",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0321",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0322",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0323",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0324",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0325",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0326",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0327",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0328",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0329",
+   "lextag": "actions_and_activities",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0330",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0331",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0332",
+   "lextag": "living_things",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0333",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0334",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0335",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0336",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0337",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0338",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0339",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0340",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0341",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0342",
+   "lextag": "daily_life_and_food",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0343",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0344",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0345",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0346",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0347",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0348",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0349",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0350",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0351",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0352",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0353",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0354",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0355",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0356",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0357",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0358",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0359",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0360",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0361",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0362",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0363",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0364",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0365",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0366",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0367",
+   "lextag": "language_and_communication",
+   "confidence": "low"
+  },
+  {
+   "entry_id": "n0368",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0369",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0370",
+   "lextag": "space_and_time",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0371",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0372",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0373",
+   "lextag": "universe_and_nature",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0374",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0375",
+   "lextag": "human_body",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0376",
+   "lextag": "space_and_time",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0377",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0378",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0379",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0380",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0381",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0382",
+   "lextag": "social_relations",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0383",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0384",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0385",
+   "lextag": "objects_and_technology",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0386",
+   "lextag": "economy_and_society",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0387",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0388",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0389",
+   "lextag": "culture_and_spirituality",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0390",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0391",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0392",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0393",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0394",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0395",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0396",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0397",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0398",
+   "lextag": "language_and_communication",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0399",
+   "lextag": "language_and_communication",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0400",
+   "lextag": "daily_life_and_food",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0401",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0402",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0403",
+   "lextag": "objects_and_technology",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0404",
+   "lextag": "social_relations",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0405",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0406",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0407",
+   "lextag": "logic_and_function_words",
+   "confidence": "low"
+  },
+  {
+   "entry_id": "n0408",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0409",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0410",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0411",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0412",
+   "lextag": "culture_and_spirituality",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0413",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0414",
+   "lextag": "social_relations",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0415",
+   "lextag": "economy_and_society",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0416",
+   "lextag": "language_and_communication",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0417",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0418",
+   "lextag": "social_relations",
+   "confidence": "medium"
+  },
+  {
+   "entry_id": "n0419",
+   "lextag": "living_things",
+   "confidence": "high"
+  },
+  {
+   "entry_id": "n0420",
+   "lextag": "living_things",
+   "confidence": "high"
+  }
+ ]
+}

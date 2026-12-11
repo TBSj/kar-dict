@@ -581,6 +581,7 @@ def gapcheck(name):
 # ------------------------------------------------------------------ the «sources» field
 # code, full record, what the corpus takes, how it was obtained, rights (as printed) — the legend of the
 # sheet «источники» in final.xlsx; docs/SOURCES.md says the same in more words
+BOOKS_K = "книги шагов 5–15"        # s47: the entries of dict_id K cite their book by its own code (s7_xlsx counts them)
 LEGEND = [
     {"code": "КБРС-1989",
      "record": "Гочияева С. А., Суюнчев Х. И. Карачаево-балкарско-русский словарь: около 30 000 слов / "
@@ -628,6 +629,17 @@ LEGEND = [
                "linguist_added); у всех — флаг linguist_fix",
      "how": "ответы с датой (в коде и в decisions.json)",
      "rights": "—"},
+    {"code": BOOKS_K,
+     "record": "книги библиотеки, разобранные на шагах 5–15 обзора (список и выходные данные — вторая таблица этого "
+               "листа); в столбце sources — книга и её страница (у Толгуровых — раздел книги)",
+     "fields": "новые слова и значения классов A и B (В1): новые статьи (dict_id K, флаги book_added и class_A / class_B) — "
+               "заглавное слово в написании корпуса (дж, ж -> j) и def1 — наше краткое толкование по книге; слово, "
+               "которое есть в корпусе с другим значением, — новый омоним; новые значения известных слов — столбец "
+               "sense_other (книга — sense_other_src), флаг book_sense_added. Класс C (авторские неологизмы, кальки, "
+               "реконструкции, непрочитанные названия указателя #08) не внесён — лист «кандидаты»",
+     "how": "чтение книг моделями и проверка скептиками (шаги 5–15, pipeline/s28, s41, s45, s46); в словарь — по ответу "
+            "лингвиста 11 декабря 2026 («делай всё»), pipeline/s47_cands.py; семантический класс lextag — чтец-модель",
+     "rights": "у каждой книги — во второй таблице"},
 ]
 
 
@@ -825,6 +837,13 @@ class SourceRefs:
         if e.get("dict_id") == "5" or e.get("src5_pages"):
             ps = e.get("src5_pages") or []
             out.append("РКБС-1965" + (f" с. {page_runs(ps)}" if ps else ""))
+        books = defaultdict(list)                       # s47: a new entry of the books of steps 5–15 (dict_id K)
+        for b in e.get("src_books") or []:
+            books[b["book"]].append(b["where"])
+        for book, ws in books.items():
+            pages = sorted({int(x) for w in ws if w.startswith("с. ") for x in re.findall(r"\d+", w)})
+            out += ([f"{book} с. {page_runs(pages)}"] if pages else []) + \
+                   [f"{book} ({w})" for w in dict.fromkeys(ws) if not w.startswith("с. ")]
         if "linguist_fix" in (e.get("flags") or []):
             out.append("правка лингвиста")
         return ", ".join(out)

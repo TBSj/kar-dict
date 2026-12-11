@@ -75,6 +75,8 @@ def main():
             want = "5"          # only the Russian-KB dictionary of 1965 (s20, manual_review_2 answers)
         if not e.get("src1") and not e.get("src2") and "linguist_added" in fl:
             want = "L"          # a word the project's linguist gave, in no book of the corpus (s20, chat 2026-11-14)
+        if not e.get("src1") and not e.get("src2") and "book_added" in fl:
+            want = "K"          # a candidate of class A / B from the books of survey steps 5–15 (s47, 2026-12-11)
         if di != want:
             problems["dict_id_mismatch"].append(f"{eid}:{di}!={want}")
         d2 = e.get("def2","")

@@ -168,7 +168,7 @@ def latin_items(places):
 
 
 RU_OTHER, CANDS = CK / "ru_other.jsonl", CK / "candidates.jsonl"
-CAND_COLS = ["id", "kind", "word", "ru", "class", "entry", "sources", "near", "checked", "note"]
+CAND_COLS = ["id", "kind", "word", "ru", "class", "entry", "sources", "near", "checked", "note", "in_dict"]
 
 
 def place(s):
@@ -251,10 +251,12 @@ def labels_other():
             for r in map(json.loads, open(LABELS, encoding="utf-8"))}
 
 
-def tables():
+def tables(wd=None):
     """the tables of their own (survey steps 11, 14, 15; s43): checkpoints/spelling_pairs.jsonl ->
     final_spelling.csv, names.jsonl -> final_names.csv, toponyms.jsonl -> final_toponyms.csv (sheets «написания»,
-    «имена», «топонимы» of final.xlsx)"""
+    «имена», «топонимы» of final.xlsx); wd {entry_id: word}: the corpus words of a pair as they stand now (s47 numbers
+    a homonym)"""
+    wd = wd or {}
     def src_text(ss):
         by = {}
         for s in ss:
@@ -268,6 +270,13 @@ def tables():
         # columns, « | » between the items, the k-th gloss for the k-th part (В36: no data glued to data)
         return SEP.join(x[k] for x in xs) if any(x[k] for x in xs) else ""
 
+    def norm_cells(r, sd):  # s43 norm (2026-12-11): the spelling the readers find right, why, who decided
+        if not r.get("norm"):
+            return {"norm": "", "norm_why": ""}
+        ours = sd["ours"] or re.sub(r"\d+$", "", r["corpus"][0]["word"])     # a #22-only pair: ours is the corpus
+        pick = {"ours": ours, "other": sd["other"], "both": "оба"}[r["norm"]]
+        return {"norm": pick, "norm_why": f"{r['norm_why']} ({r['norm_how']})"}
+
     def sides(r):           # the spellings of the pair, the books in a column of their own (В36)
         out = {}
         for side in ("ours", "other"):
@@ -276,9 +285,10 @@ def tables():
         return out
     specs = [
         ("spelling_pairs.jsonl", "final_spelling.csv",
-         ["pid", "corpus", "ours", "ours_src", "other", "other_src", "checked", "note"],
-         lambda r: {"pid": r["pid"], "corpus": "; ".join(f"{c['word']} [{c['entry_id']}]" for c in r["corpus"]),
-                    **sides(r), "checked": r["checked"], "note": r.get("note", "")}),
+         ["pid", "corpus", "ours", "ours_src", "other", "other_src", "checked", "note", "norm", "norm_why"],
+         lambda r: {"pid": r["pid"], "corpus": "; ".join(f"{wd.get(c['entry_id'], c['word'])} [{c['entry_id']}]"
+                                                         for c in r["corpus"]),
+                    **sides(r), "checked": r["checked"], "note": r.get("note", ""), **norm_cells(r, sides(r))}),
         ("names.jsonl", "final_names.csv",
          ["id", "name", "kind", "ru", "variants", "origin", "books", "sources", "scan"],
          lambda r: {"id": r["id"], "name": r["name"], "kind": r["kind"], "ru": "; ".join(r["ru"]),
@@ -398,11 +408,38 @@ def school_examples(entries):
     return n
 
 
-def cand_row(r, wd):
-    return {"id": r["id"], "kind": r["kind"], "word": r["word"], "ru": r["ru"], "class": r["class"],
+CAND_PREFIX = "kmru"     # the sheet's id: the file's letter + its number — s41, s45 and s46 all count m00001…
+                         # (k: s28, step 5; m: s41, steps 7–10; r: s45, the phrasebooks; u: s46, the index of #08)
+
+
+def cand_list():
+    """the candidates of the sheet «кандидаты» in the order of their files, each with its sheet id «sid»: a word of
+    step 5 the program put in unread (#08's index, class C) gives way to the same word of the same book that the
+    readers of steps 7–10 checked (#08's body, with its source) — s47 takes the classes A and B of this same list"""
+    read2 = {(r["word"].lower(), s.get("code")) for p in CANDSS[1:] if p.exists()
+             for r in map(json.loads, open(p, encoding="utf-8")) for s in r["sources"]}
+    for sup in (CK / "shards" / "s41" / "step5_superseded.json", CK / "shards" / "s46" / "step5_superseded.json"):
+        if sup.exists():           # s41: #08's body read; s46: the rest of #08's index read (or found known)
+            read2 |= {tuple(x) for x in json.load(open(sup, encoding="utf-8"))["items"]}
+    out = []
+    for i, p in enumerate(CANDSS):
+        if not p.exists():
+            continue
+        for r in (json.loads(l) for l in open(p, encoding="utf-8") if l.strip()):
+            if r["checked"].startswith("программа") and \
+                    any((r["word"].lower(), s.get("code")) in read2 for s in r["sources"]):
+                continue
+            r["sid"] = CAND_PREFIX[i] + r["id"][1:]
+            out.append(r)
+    return out
+
+
+def cand_row(r, wd, in_dict):
+    return {"id": r["sid"], "kind": r["kind"], "word": r["word"], "ru": r["ru"], "class": r["class"],
             "entry": wd.get(r.get("entry_id"), r.get("entry_word", "")) if r.get("entry_id") else "",
             "sources": "; ".join(dict.fromkeys(where_text(s) for s in r["sources"])),
-            "near": ", ".join(r.get("near", [])), "checked": r["checked"], "note": r.get("note", "")}
+            "near": ", ".join(r.get("near", [])), "checked": r["checked"], "note": r.get("note", ""),
+            "in_dict": in_dict.get(r["sid"], "")}
 
 
 def main():
@@ -413,12 +450,16 @@ def main():
     lat, rus = latin_names(), ru_other()
     # the columns of the other books: {column: {entry_id: [(text, book, place)]}}; the text and its source go to two
     # columns, «<column>» and «<column>_src» (В36)
-    cols = {"latin": {}, "ru_other": {}, "orth1982": orth1982(), "labels_other": labels_other(),
+    cols = {"latin": {}, "ru_other": {}, "sense_other": {}, "orth1982": orth1982(), "labels_other": labels_other(),
             "orth_other": orth_other(), "etym": etym(), "turkish_01": turkish()}
     for eid, ps in lat.items():
         cols["latin"][eid] = latin_items(ps)
     for eid, xs in rus.items():
         cols["ru_other"][eid] = [(x["ru"], *place(x)) for x in xs]
+    for e in entries:                       # s47: the new meanings of class A / B from the books of steps 5–15
+        if e.get("senses_other"):
+            cols["sense_other"][e["entry_id"]] = [(s["ru"], x["book"], x["where"]) for s in e["senses_other"]
+                                                  for x in s["src"]]
     tur = bool(cols["turkish_01"])          # #01 is local only (В3, В30): no column without the file
     SRC_COLS = [k for k in cols if k != "turkish_01" or tur]
     for e in entries:
@@ -457,7 +498,7 @@ def main():
                        [e.get("derived_from", ""), e.get("variant_of", ""),
                         ";".join(e.get("flags", [])), e.get("word1_orig", ""), e.get("word2_orig", ""), pu(e), pw(e)] +
                        [e.get(x, "") for k in SRC_COLS for x in (k, k + "_src")])
-    tables()
+    tables({e.get("entry_id"): e.get("word", "") for e in entries})
     npb = phrasebooks(entries)
     if npb:
         print(f"local/phrasebooks/final_phrasebooks.csv: {npb} rows (local only)")
@@ -474,21 +515,22 @@ def main():
     ncand = 0
     if any(p.exists() for p in CANDSS):
         wd = {e.get("entry_id"): e.get("word", "") for e in entries}
+        # where s47 put a candidate of class A / B: a new entry, or a new meaning of an entry (column sense_other)
+        in_dict = {}
+        for e in entries:
+            for b in e.get("src_books") or []:
+                in_dict[b["cand"]] = e["word"]
+            for s in e.get("senses_other") or []:
+                in_dict[s["cand"]] = f"{e['word']} (новое значение)"
+        s47 = CK / "shards" / "s47" / "plan.json"     # A / B words s47 held back: the spelling looks misread
+        if s47.exists():
+            for h in json.load(open(s47, encoding="utf-8")).get("held", []):
+                in_dict.setdefault(h["cand"], f"нет: написание под вопросом — {h['why']}")
         with open(CK / "final_candidates.csv", "w", encoding="utf-8-sig", newline="") as f:
             w = csv.DictWriter(f, fieldnames=CAND_COLS)
             w.writeheader()
-            # a word of step 5 the program put in unread (#08's index, class C) gives way to the same word of the same
-            # book that the readers of steps 7–10 checked (#08's body, with its source)
-            read2 = {(r["word"].lower(), s.get("code")) for p in CANDSS[1:] if p.exists()
-                     for r in map(json.loads, open(p, encoding="utf-8")) for s in r["sources"]}
-            for sup in (CK / "shards" / "s41" / "step5_superseded.json", CK / "shards" / "s46" / "step5_superseded.json"):
-                if sup.exists():           # s41: #08's body read; s46: the rest of #08's index read (or found known)
-                    read2 |= {tuple(x) for x in json.load(open(sup, encoding="utf-8"))["items"]}
-            for r in (json.loads(l) for p in CANDSS if p.exists() for l in open(p, encoding="utf-8") if l.strip()):
-                if r["checked"].startswith("программа") and \
-                        any((r["word"].lower(), s.get("code")) in read2 for s in r["sources"]):
-                    continue
-                w.writerow(cand_row(r, wd))
+            for r in cand_list():
+                w.writerow(cand_row(r, wd, in_dict))
                 ncand += 1
     print(f"candidates: {ncand}, entries given a translation from another book: {len(rus)}")
     print(f"exported {len(entries)} entries -> 07_final.jsonl, final.csv; phrase layer: {len(recs)} records, "

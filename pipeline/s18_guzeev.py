@@ -39,8 +39,10 @@ s21 apply (the qmos repair: glued / misread КБРС articles) -> s22 apply (qmo
 misread labels and references) -> s23 markapply (ТСКБЯ sub-entries behind a citation sign get the sign of their
 zone, checked on the page images) -> s20 plan + apply (the 1965 Russian-KB dictionary,
 linguist's answers; plan again: it looks the words up in the corpus) -> s43 typofix (the corpus errors the #22 pairs
-found, checked on the scans; 2026-12-11) -> the export chain (s6_apply, s8_facets,
-s13 flags, s7_export, s7_invariants, s7_xlsx, s14, s19 stats).
+found, checked on the scans; 2026-12-11) -> s47 apply (the candidates of classes A and B from the books of steps
+5–15 as entries and meanings, dict_id K, by checkpoints/shards/s47/plan.json; if the corpus before s47 changed, run
+plan again and check that the keys of lextag_out_N.json still name the same words) -> the export chain
+(s6_apply, s8_facets, s13 flags, s7_export, s7_invariants, s7_xlsx, s14, s19 stats).
 
 Book errata (numbering slips, header misprints, wrong labels) are fixed by the explicit ERRATA table
 and recorded in each nest's "errata" list — never silently.

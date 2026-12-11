@@ -13,7 +13,7 @@ of «разговорник» and «примеры»; the first rows of «ист
 Excel limits a cell to 32 767 characters; three cells are longer (misc2 of баш1 and кёз1, phras_words of
 бол) and are cut there, ending with «…[обрезано, см. final.csv]».  final.csv / 07_final.jsonl stay complete.
 """
-import csv, sys, io
+import csv, re, sys, io
 from collections import Counter
 from pathlib import Path
 from openpyxl import Workbook
@@ -43,17 +43,43 @@ def paint(ws, header, title):
                 painted[title] += 1
 
 
+GREEN = PatternFill("solid", fgColor="C6EFCE")
+
+
+def paint_norm(ws, header):
+    """sheet «написания»: the spelling the readers find right (s43 norm, 2026-12-11) — its cell green, both cells when
+    both are right.  A pair only #22 gives has no «ours» cell (our spelling is only the corpus word): then the corpus
+    cell is green when the corpus spelling is the right one"""
+    if "norm" not in header:
+        return
+    j = {h: header.index(h) + 1 for h in ("corpus", "ours", "other", "norm")}
+    for row in ws.iter_rows(min_row=2):
+        pick = row[j["norm"] - 1].value
+        if not pick:
+            continue
+        cells = [row[j[side] - 1] for side in ("ours", "other") if pick == "оба" or pick == row[j[side] - 1].value]
+        if not cells and not row[j["ours"] - 1].value:
+            words = {re.sub(r"\d+$", "", w.split(" [")[0]) for w in str(row[j["corpus"] - 1].value or "").split("; ")}
+            cells = [row[j["corpus"] - 1]] if pick in words else []
+        for c in cells:
+            c.fill = GREEN
+            painted["написания (зелёные)"] += 1
+
+
 def legend(wb, rows):
     """sheet «источники»: what the codes of the column «sources» stand for (s19_sources.LEGEND)"""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
-    from s19_sources import LEGEND
-    col = rows[0].index("sources")
+    from s19_sources import LEGEND, BOOKS_K
+    col, dcol = rows[0].index("sources"), rows[0].index("dict_id")
     n, paged = Counter(), Counter()
     for r in rows[1:]:
         for part in filter(None, r[col].split(", ")):
             code = part.split(" с. ")[0].split(" т. ")[0]
             n[code] += 1
             paged[code] += " с. " in part
+        if r[dcol] == "K":                      # s47: each cites its own book; one line of the legend for them all
+            n[BOOKS_K] += 1
+            paged[BOOKS_K] += " с. " in r[col]
     ws = wb.create_sheet("источники")
     ws.append(["Столбец sources листа «словарь»: откуда взята статья — источники через запятую, у каждого страница "
                "(у ТСКБЯ ещё том). Подробнее — docs/SOURCES.md."])
@@ -126,7 +152,7 @@ PHRAS_RU = {"id": "№", "phrase": "фраза", "phrase_book": "как в кн�
 
 CAND_RU = {"id": "№", "kind": "что", "word": "слово (как в книге)", "ru": "толкование (наше)", "class": "класс",
            "entry": "статья корпуса", "sources": "источник", "near": "близкие слова корпуса", "checked": "кто решил",
-           "note": "заметка"}
+           "note": "заметка", "in_dict": "в словаре (классы A, B; s47)"}
 
 
 def cands_sheet(wb):
@@ -143,7 +169,8 @@ def cands_sheet(wb):
     for c in ws[1]:
         c.font = Font(bold=True)
     ws.freeze_panes = "D2"
-    for col, w in {"A": 8, "B": 10, "C": 22, "D": 40, "E": 7, "F": 16, "G": 44, "H": 26, "I": 12, "J": 40}.items():
+    for col, w in {"A": 8, "B": 10, "C": 22, "D": 40, "E": 7, "F": 16, "G": 44, "H": 26, "I": 12, "J": 40,
+                   "K": 22}.items():
         ws.column_dimensions[col].width = w
     return len(rows) - 1
 
@@ -175,8 +202,10 @@ def phras_sheet(wb):
 TABLES = [  # the tables of survey steps 11, 14, 15 (s43 -> s7_export): file, sheet, headers, widths
     ("final_spelling.csv", "написания",
      {"pid": "№", "corpus": "слово корпуса", "ours": "наше написание", "ours_src": "где напечатано наше",
-      "other": "другое написание", "other_src": "где напечатано другое", "checked": "кто решил", "note": "заметка"},
-     {"pid": 8, "corpus": 26, "ours": 24, "ours_src": 40, "other": 24, "other_src": 40, "checked": 12, "note": 40}),
+      "other": "другое написание", "other_src": "где напечатано другое", "checked": "кто решил", "note": "заметка",
+      "norm": "вероятно верное написание (зелёное)", "norm_why": "почему (кто выбрал)"},
+     {"pid": 8, "corpus": 26, "ours": 24, "ours_src": 40, "other": 24, "other_src": 40, "checked": 12, "note": 40,
+      "norm": 22, "norm_why": 60}),
     ("final_names.csv", "имена",
      {"id": "№", "name": "имя", "kind": "что", "ru": "русская форма", "variants": "варианты", "origin": "происхождение (книга)",
       "books": "книг", "sources": "источник", "scan": "на скане КБРС-1989 (и/н)"},
@@ -222,6 +251,8 @@ def table_sheet(wb, fn, title, ru, widths):
     for c in ws[1]:
         c.font = Font(bold=True)
     paint(ws, rows[0], title)
+    if title == "написания":
+        paint_norm(ws, rows[0])
     ws.freeze_panes = "C2"
     from openpyxl.utils import get_column_letter
     for i, h in enumerate(rows[0], 1):
@@ -258,7 +289,8 @@ def main():
     print(f"final.xlsx: {len(rows) - 1} entries, {cut} cells cut at {LIMIT} chars; sheet «фразеология»: {nph} records; "
           f"sheet «кандидаты»: {nca}; " + "; ".join(f"sheet «{k}»: {v}" for k, v in ntab.items()))
     print("yellow cells (book text under the rights question, В3): " +
-          ("; ".join(f"«{k}» {v}" for k, v in painted.items()) or "none (no local-only text)"))
+          ("; ".join(f"«{k}» {v}" for k, v in painted.items() if "зелён" not in k) or "none (no local-only text)") +
+          f"; green (the likely right spelling): {painted['написания (зелёные)']}")
 
 
 if __name__ == "__main__":

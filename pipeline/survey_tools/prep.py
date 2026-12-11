@@ -8,7 +8,7 @@ from pathlib import Path
 import fitz
 
 SV = Path(sys.argv[1])
-REPO = Path(r"D:/Projects/My_projects/Python/Py_projects/kar-dict")
+REPO = Path(__file__).resolve().parents[2]
 probe = json.loads((SV / "probe" / "probe.json").read_text(encoding="utf-8"))
 (SV / "text").mkdir(exist_ok=True)
 (SV / "reports").mkdir(exist_ok=True)

@@ -24,7 +24,7 @@ import re
 import sys
 from pathlib import Path
 
-CORPUS = Path(r"D:/Projects/My_projects/Python/Py_projects/kar-dict/checkpoints/07_final.jsonl")
+CORPUS = Path(__file__).resolve().parents[2] / "checkpoints" / "07_final.jsonl"
 CACHE = Path(__file__).with_name("corpus_index.pkl")
 
 HOMO = str.maketrans({"a": "а", "e": "е", "o": "о", "p": "р", "c": "с", "x": "х", "y": "у",

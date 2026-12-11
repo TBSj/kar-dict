@@ -8,9 +8,11 @@ prefixes if needed); the crop spans the snippet line plus one line above/below a
 `left_pad_pt` points to the left (default 40) so the marker before the snippet is visible.
 """
 import sys
+from pathlib import Path
+
 import fitz
 
-ROOT = r"D:/Projects/My_projects/Python/Py_projects/kar-dict/sources/2"
+ROOT = (Path(__file__).resolve().parents[2] / "sources" / "2").as_posix()   # the repo's ТСКБЯ PDFs
 
 
 def main():

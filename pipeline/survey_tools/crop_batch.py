@@ -18,7 +18,7 @@ from pathlib import Path
 
 import fitz
 
-SRC = r"D:/Projects/My_projects/Python/Py_projects/kar-dict/sources/2"
+SRC = (Path(__file__).resolve().parents[2] / "sources" / "2").as_posix()   # the repo's ТСКБЯ PDFs
 HOMO = str.maketrans("ABEKMHOPCTXYaeopcxykmt", "АВЕКМНОРСТХУаеорсхукмт")
 
 

@@ -1,0 +1,5 @@
+# Python 3.11; the versions the pipeline ran with (2026-12-11)
+openpyxl==3.1.5        # final.xlsx and the linguist's workbooks
+pymupdf==1.28.0        # import fitz: page images and text layers of the book PDFs
+python-docx==1.2.0     # import docx: the phrasebook #32 (s45_phrasebooks.py)
+anthropic==0.117.0     # only pipeline/batch_runner.py (runs through the Batch API)

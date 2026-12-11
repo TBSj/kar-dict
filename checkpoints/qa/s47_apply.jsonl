@@ -1,0 +1,1409 @@
+{"op": "renumber", "entry_id": "e_11498", "from": "jаракъ", "to": "jаракъ1"}
+{"op": "renumber", "entry_id": "e_00498", "from": "jаулу", "to": "jаулу1"}
+{"op": "renumber", "entry_id": "e_10023", "from": "jаууз", "to": "jаууз1"}
+{"op": "renumber", "entry_id": "e_00507", "from": "jауур", "to": "jауур1"}
+{"op": "renumber", "entry_id": "e_00669", "from": "jерли", "to": "jерли1"}
+{"op": "renumber", "entry_id": "e_02127", "from": "айланыш", "to": "айланыш1"}
+{"op": "renumber", "entry_id": "e_07667", "from": "бюк", "to": "бюк1"}
+{"op": "renumber", "entry_id": "e_08314", "from": "гамма", "to": "гамма1"}
+{"op": "renumber", "entry_id": "e_08416", "from": "гебох", "to": "гебох1"}
+{"op": "renumber", "entry_id": "e_09171", "from": "гына", "to": "гына1"}
+{"op": "renumber", "entry_id": "e_09455", "from": "дауле", "to": "дауле1"}
+{"op": "renumber", "entry_id": "e_11210", "from": "дыф", "to": "дыф1"}
+{"op": "renumber", "entry_id": "e_12660", "from": "зытчыу", "to": "зытчыу1"}
+{"op": "renumber", "entry_id": "e_13403", "from": "истем", "to": "истем1"}
+{"op": "renumber", "entry_id": "e_14817", "from": "кокайчыкъ", "to": "кокайчыкъ1"}
+{"op": "renumber", "entry_id": "e_16014", "from": "къалкъан", "to": "къалкъан1"}
+{"op": "renumber", "entry_id": "e_16338", "from": "къапхакъ", "to": "къапхакъ1"}
+{"op": "renumber", "entry_id": "e_16612", "from": "къарыкъ", "to": "къарыкъ1"}
+{"op": "renumber", "entry_id": "e_16838", "from": "къауал", "to": "къауал1"}
+{"op": "renumber", "entry_id": "e_17042", "from": "къодан", "to": "къодан1"}
+{"op": "renumber", "entry_id": "e_25094", "from": "салымчы", "to": "салымчы1"}
+{"op": "renumber", "entry_id": "e_26064", "from": "сес", "to": "сес1"}
+{"op": "renumber", "entry_id": "e_28891", "from": "тангла", "to": "тангла1"}
+{"op": "renumber", "entry_id": "e_29200", "from": "тат", "to": "тат1"}
+{"op": "renumber", "entry_id": "e_30705", "from": "тойгъун", "to": "тойгъун1"}
+{"op": "renumber", "entry_id": "e_30830", "from": "толум", "to": "толум1"}
+{"op": "renumber", "entry_id": "e_31017", "from": "тор", "to": "тор1"}
+{"op": "renumber", "entry_id": "e_31024", "from": "торий", "to": "торий1"}
+{"op": "renumber", "entry_id": "e_32270", "from": "тюк", "to": "тюк1"}
+{"op": "renumber", "entry_id": "e_33073", "from": "уран", "to": "уран1"}
+{"op": "renumber", "entry_id": "e_35427", "from": "чарлакъ", "to": "чарлакъ1"}
+{"op": "renumber", "entry_id": "e_38465", "from": "эрлен", "to": "эрлен1"}
+{"op": "new", "entry_id": "e_40618", "word": "jабалакъкёз", "def1": "анютины глазки; фиалка трёхцветная", "class": "A", "cands": ["m00734", "u00228"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40619", "word": "jазгъы дууjана", "def1": "адонис весенний; горицвет весенний", "class": "A", "cands": ["m00740"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40620", "word": "jайма шкилди", "def1": "вереск", "class": "B", "cands": ["m00743"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40621", "word": "jакълагъанлыкъ", "def1": "смазка, смазывающее вещество", "class": "B", "cands": ["k00157"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40622", "word": "jал jау", "def1": "нутряной жир", "class": "A", "cands": ["m00930"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40623", "word": "jалгъан дугъума", "def1": "кипрей болотный", "class": "A", "cands": ["m00931"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40624", "word": "jалкъалы тритон", "def1": "гребенчатый тритон", "class": "B", "cands": ["m00932"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40625", "word": "jалкъат", "def1": "обособлять, отводить в сторону", "class": "B", "cands": ["m00751"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40626", "word": "jалман", "def1": "тушканчик", "class": "A", "cands": ["m00752"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40627", "word": "jанбашлан", "def1": "крениться, валиться набок", "class": "B", "cands": ["m00934"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40628", "word": "jандарукъ", "def1": "астрагал", "class": "A", "cands": ["m00763"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40629", "word": "jандыз", "def1": "первоцвет; первоцвет лекарственный", "class": "A", "cands": ["m00765", "u00239"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40630", "word": "jаннет тауукъ", "def1": "павлин", "class": "A", "cands": ["m00936"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40631", "word": "jаныуарлы", "def1": "зверобой", "class": "A", "cands": ["m00770"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40632", "word": "jапма къанатлы", "def1": "шалашник (птица)", "class": "B", "cands": ["m00937"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40633", "word": "jара чапракъ", "def1": "очиток", "class": "A", "cands": ["m00938"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40634", "word": "jаракъ2", "def1": "панцирь, кольчуга", "class": "A", "cands": ["m00771"], "homonym_of": ["jаракъ"]}
+{"op": "new", "entry_id": "e_40635", "word": "jаракълы", "def1": "покрытый нежной травой", "class": "B", "cands": ["m00773"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40636", "word": "jарамагъанлыкъ", "def1": "противопоказание", "class": "B", "cands": ["m00774"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40637", "word": "jарым чалгъычы", "def1": "подросток-косарь", "class": "A", "cands": ["m00939"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40638", "word": "jарытхыч", "def1": "светильник, светило", "class": "B", "cands": ["m00940"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40639", "word": "jассыкъуйрукъ кёгюрчюн", "def1": "веероносный голубь", "class": "B", "cands": ["m00941"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40640", "word": "jатхан къылыч", "def1": "ятаган", "class": "B", "cands": ["m00780"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40641", "word": "jау jите ёрлеу", "def1": "лазание по промасленному ремню", "class": "A", "cands": ["m00942"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40642", "word": "jаулатханлыкъ", "def1": "смазка, смазывающее вещество", "class": "B", "cands": ["k00170"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40643", "word": "jаулу2", "def1": "вражеский", "class": "B", "cands": ["r00016"], "homonym_of": ["jаулу"]}
+{"op": "new", "entry_id": "e_40644", "word": "jаулу къачхач", "def1": "мак снотворный", "class": "A", "cands": ["m00797"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40645", "word": "jаулу ханс", "def1": "алоэ", "class": "A", "cands": ["m00798"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40646", "word": "jаууз2", "def1": "мускатный орех; гипс", "class": "B", "cands": ["m00782"], "homonym_of": ["jаууз"]}
+{"op": "new", "entry_id": "e_40647", "word": "jауун къурт", "def1": "дождевой червь", "class": "B", "cands": ["m00943"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40648", "word": "jауур2", "def1": "гипс", "class": "B", "cands": ["m00784"], "homonym_of": ["jауур"]}
+{"op": "new", "entry_id": "e_40649", "word": "jая къыл", "def1": "тетива", "class": "B", "cands": ["m00795"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40650", "word": "jаяу аскер", "def1": "пехота", "class": "B", "cands": ["m00796"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40651", "word": "jаяу аскерчи", "def1": "пехотинец", "class": "A", "cands": ["m00944"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40652", "word": "jезак", "def1": "застава, дозор", "class": "B", "cands": ["m00800"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40653", "word": "jекмишин", "def1": "мартышка", "class": "A", "cands": ["m00802"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40654", "word": "jел кёрюк", "def1": "волшебные ветряные меха (эпос)", "class": "B", "cands": ["m00804"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40655", "word": "jелим тоб", "def1": "вид пушки", "class": "B", "cands": ["m00808"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40656", "word": "jелма", "def1": "отряд для набега", "class": "B", "cands": ["m00810"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40657", "word": "jелчи", "def1": "прострел", "class": "A", "cands": ["m00811"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40658", "word": "jенгсиз кёлек", "def1": "безрукавка", "class": "B", "cands": ["m00813"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40659", "word": "jеписиз", "def1": "без щелей, плотный", "class": "B", "cands": ["m00948"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40660", "word": "jер бюрче", "def1": "земляная блошка", "class": "B", "cands": ["m00949"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40661", "word": "jер губу", "def1": "тарантул", "class": "B", "cands": ["m00950"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40662", "word": "jер эрлен", "def1": "земляная белка", "class": "B", "cands": ["m00951"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40663", "word": "jеркъакъгъыч", "def1": "пустельга", "class": "A", "cands": ["m00952"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40664", "word": "jерли2", "def1": "местный", "class": "B", "cands": ["m00953"], "homonym_of": ["jерли"]}
+{"op": "new", "entry_id": "e_40665", "word": "jетишмегенлик", "def1": "недостаточность, нехватка; недостаток, нехватка", "class": "A", "cands": ["k00179", "m00955"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40666", "word": "jиби", "def1": "мокнуть, промокать", "class": "A", "cands": ["m00956"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40667", "word": "jизги jыгыра", "def1": "анис; анис обыкновенный", "class": "B", "cands": ["m00835", "u00261"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40668", "word": "jизги ханс", "def1": "тысячелистник", "class": "A", "cands": ["m00836"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40669", "word": "jийиргениулюк", "def1": "брезгливость", "class": "B", "cands": ["m00957"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40670", "word": "jик дууа", "def1": "поминки на 52-й день", "class": "A", "cands": ["m00958"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40671", "word": "jики", "def1": "свинорой", "class": "A", "cands": ["m00959"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40672", "word": "jикли ханс", "def1": "хвощ полевой", "class": "B", "cands": ["m00837"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40673", "word": "jилпи", "def1": "бересклет бородавчатый", "class": "A", "cands": ["m00838"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40674", "word": "jилян сют", "def1": "молочай", "class": "A", "cands": ["m00960"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40675", "word": "jипи таш макъа", "def1": "болотная черепаха", "class": "B", "cands": ["m00961"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40676", "word": "jол ханс", "def1": "спорыш; спорыш, горец птичий", "class": "A", "cands": ["m00840"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40677", "word": "jоннган бычакъ", "def1": "строгальный нож", "class": "B", "cands": ["m00842"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40678", "word": "jораркъа губу", "def1": "паук-крестовик", "class": "A", "cands": ["m00963"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40679", "word": "jохар тутуй", "def1": "волнистый попугайчик", "class": "B", "cands": ["m00964"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40680", "word": "jукълаучулукъ", "def1": "сонливость", "class": "B", "cands": ["m00846"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40681", "word": "jулдузлу чыгъанакъ", "def1": "якорцы стелющиеся", "class": "B", "cands": ["m00849"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40682", "word": "jумуртхачы jилян", "def1": "яичная змея", "class": "B", "cands": ["m00965"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40683", "word": "jуталмагъанлыкъ", "def1": "затруднённое глотание, дисфагия", "class": "B", "cands": ["k00189"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40684", "word": "jуугъан къанга", "def1": "стол для омовения покойника", "class": "A", "cands": ["m00966"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40685", "word": "jууулдар", "def1": "сверчок", "class": "A", "cands": ["m00854"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40686", "word": "jууушку", "def1": "купальня, место купания", "class": "B", "cands": ["k00214"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40687", "word": "jууяк", "def1": "копыто", "class": "A", "cands": ["m00967"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40688", "word": "jыгъырык", "def1": "очищенные ядра грецкого ореха", "class": "A", "cands": ["m00968"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40689", "word": "jыда", "def1": "копьё", "class": "B", "cands": ["m00857"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40690", "word": "jыл тергеу", "def1": "летосчисление", "class": "A", "cands": ["m00969"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40691", "word": "jылан сют ханс", "def1": "очиток кавказский", "class": "A", "cands": ["m00862"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40692", "word": "jылан тамыр", "def1": "ластовень; ластовень лекарственный", "class": "A", "cands": ["m00863"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40693", "word": "jылан-от", "def1": "очиток кавказский", "class": "A", "cands": ["m00866"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40694", "word": "jыланкъаб", "def1": "ритуальный нож-змеевик", "class": "B", "cands": ["m00868"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40695", "word": "jылкъычы къуш", "def1": "орёл-ягнятник", "class": "A", "cands": ["m00970"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40696", "word": "jыллыкъ аш", "def1": "поминки в годовщину смерти", "class": "A", "cands": ["m00971"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40697", "word": "jылмыгъый", "def1": "мальки", "class": "A", "cands": ["m00973"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40698", "word": "jылтырауукъ къамыjакъ", "def1": "светлячок", "class": "A", "cands": ["m00974"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40699", "word": "jырмы къамчи", "def1": "плеть", "class": "B", "cands": ["m00873"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40700", "word": "jырна чепкен", "def1": "холщовая черкеска", "class": "B", "cands": ["m00874"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40701", "word": "jырчы дорбункъул", "def1": "певчий дрозд", "class": "B", "cands": ["m00976"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40702", "word": "jюз башы", "def1": "сотник", "class": "B", "cands": ["m00876"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40703", "word": "jюзюк букъдуруу", "def1": "игра в прятание кольца", "class": "A", "cands": ["m00977"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40704", "word": "jюк кеме", "def1": "баржа", "class": "B", "cands": ["m00878"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40705", "word": "jюлюучю", "def1": "парикмахер", "class": "B", "cands": ["r00017"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40706", "word": "jюмел ханс", "def1": "безвременник", "class": "A", "cands": ["m00879"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40707", "word": "jюрек дарман", "def1": "валериана; валериана лекарственная", "class": "A", "cands": ["m00880"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40708", "word": "jютюjух макъа", "def1": "остромордая лягушка", "class": "B", "cands": ["m00978"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40709", "word": "jютюкъуйрукъ чабакъ", "def1": "мечехвост", "class": "B", "cands": ["m00979"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40710", "word": "jёгели", "def1": "липовый", "class": "B", "cands": ["m00981"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40711", "word": "jётмегенлик", "def1": "умственная недоразвитость", "class": "B", "cands": ["k00204"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40712", "word": "а jаш", "def1": "обращение невестки к деверю", "class": "A", "cands": ["m00001"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40713", "word": "абагъай", "def1": "папоротник; многоножка обыкновенная", "class": "B", "cands": ["m00002", "u00001"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40714", "word": "австралийли", "def1": "австралийцы", "class": "B", "cands": ["r00001"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40715", "word": "австралия тюе къуш", "def1": "австралийский страус", "class": "B", "cands": ["m00007"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40716", "word": "автогонка", "def1": "автогонки", "class": "B", "cands": ["r00002"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40717", "word": "агуна", "def1": "волшебная чаша нартов", "class": "B", "cands": ["m00011"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40718", "word": "агъаз от", "def1": "лотос", "class": "B", "cands": ["m00012"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40719", "word": "агъалыкъ", "def1": "братство", "class": "B", "cands": ["k00006"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40720", "word": "агъач ат jер", "def1": "деревянное седло", "class": "B", "cands": ["m00013"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40721", "word": "агъач кегюрчюн", "def1": "вяхирь, лесной голубь; клинтух; горлица обыкновенная", "class": "A", "cands": ["m00018"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40722", "word": "агъач суусар", "def1": "лесная куница", "class": "A", "cands": ["m00022"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40723", "word": "агъач тартар", "def1": "вальдшнеп", "class": "A", "cands": ["m00023"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40724", "word": "агъач чычхан", "def1": "лесная мышь; соня (грызун)", "class": "A", "cands": ["m00026"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40725", "word": "агъач чычханчыкъ", "def1": "лесная мышовка", "class": "B", "cands": ["m00027"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40726", "word": "агъач шхельди", "def1": "черника кавказская", "class": "A", "cands": ["m00028"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40727", "word": "агъёшюн суусар", "def1": "каменная куница", "class": "B", "cands": ["m00031"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40728", "word": "адам jилек", "def1": "земляника лесная; земляника; земляника лесная", "class": "A", "cands": ["m00033", "u00002"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40729", "word": "адам тамыр", "def1": "тамус обыкновенный; тамус, адамов корень; тамус", "class": "A", "cands": ["m00034"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40730", "word": "адам-иеги", "def1": "буквица лекарственная", "class": "B", "cands": ["m00035"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40731", "word": "азгек ханс", "def1": "цикорий", "class": "A", "cands": ["m00050"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40732", "word": "азда ахырда", "def1": "вовсе, совсем", "class": "A", "cands": ["m00051"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40733", "word": "азия бурундукъ", "def1": "азиатский бурундук", "class": "B", "cands": ["m00052"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40734", "word": "айланыш2", "def1": "извилистая дорога, серпантин", "class": "B", "cands": ["k00012"], "homonym_of": ["айланыш"]}
+{"op": "new", "entry_id": "e_40735", "word": "айлы", "def1": "лунный", "class": "B", "cands": ["m00057"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40736", "word": "айры агъач", "def1": "рогатина", "class": "B", "cands": ["m00060"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40737", "word": "айры баш ханс", "def1": "пырей ползучий", "class": "B", "cands": ["m00061"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40738", "word": "айрыбут", "def1": "речной рак", "class": "A", "cands": ["m00064"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40739", "word": "айтнакъла", "def1": "глашатай", "class": "B", "cands": ["m00065"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40740", "word": "айю jемиш", "def1": "толокнянка", "class": "A", "cands": ["m00069"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40741", "word": "айю jилек", "def1": "медвежья ягода; воронец колосистый", "class": "B", "cands": ["m00070", "u00010"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40742", "word": "айю jюзюм", "def1": "дикий виноград; толокнянка обыкновенная", "class": "B", "cands": ["m00071", "u00011"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40743", "word": "айю бал", "def1": "купена многоцветковая", "class": "B", "cands": ["m00068"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40744", "word": "айю къулакъ", "def1": "коровяк обыкновенный; кортуза Маттиоли; примула ушковая", "class": "A", "cands": ["m00073", "u00014"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40745", "word": "айю сохан", "def1": "черемша; лук медвежий", "class": "A", "cands": ["m00074", "u00015"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40746", "word": "айю чёртлеуюк", "def1": "медвежий орех; лещина медвежья", "class": "B", "cands": ["m00077", "u00017"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40747", "word": "айюбал", "def1": "купена; ландыш", "class": "A", "cands": ["m00078"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40748", "word": "айюкъулакъ", "def1": "коровяк", "class": "A", "cands": ["m00079"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40749", "word": "айютиш", "def1": "акант", "class": "A", "cands": ["m00081"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40750", "word": "акклиматизация", "def1": "акклиматизация", "class": "B", "cands": ["m00083"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40751", "word": "актуальный", "def1": "актуальный", "class": "B", "cands": ["r00003"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40752", "word": "акъ jаз тауукъ", "def1": "белая куропатка", "class": "B", "cands": ["m00099"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40753", "word": "акъ jыгыра", "def1": "кумин, тмин; анис полевой; тмин", "class": "B", "cands": ["m00097", "u00026"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40754", "word": "акъ амур", "def1": "белый амур (рыба); белый амур", "class": "A", "cands": ["m00086"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40755", "word": "акъ барс", "def1": "снежный барс, ирбис; ирбис, снежный барс", "class": "A", "cands": ["m00088"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40756", "word": "акъ бешбармакъ", "def1": "лапчатка серебристая", "class": "B", "cands": ["m00089"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40757", "word": "акъ бусакъ", "def1": "раина (пирамидальный тополь); тополь серебристый", "class": "B", "cands": ["m00090", "u00022"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40758", "word": "акъ дугъум", "def1": "смородина; белая смородина", "class": "A", "cands": ["m00098"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40759", "word": "акъ инjи", "def1": "ландыш; ландыш майский", "class": "B", "cands": ["m00102", "u00028"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40760", "word": "акъ къаз", "def1": "белый гусь", "class": "B", "cands": ["m00105"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40761", "word": "акъ къайын гуммос", "def1": "чага (берёзовый гриб)", "class": "B", "cands": ["m00106"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40762", "word": "акъ къоян", "def1": "заяц-беляк", "class": "B", "cands": ["m00109"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40763", "word": "акъ от", "def1": "икотник; лекарственная трава", "class": "A", "cands": ["m00117"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40764", "word": "акъ суусан", "def1": "белая лилия; лилия белоснежная", "class": "B", "cands": ["m00119", "u00036"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40765", "word": "акъ тал", "def1": "белая ива, верба; ива белая; ива лопарская; ива прутовидная", "class": "B", "cands": ["m00120", "u00037"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40766", "word": "акъ тамыр", "def1": "пырей ползучий; пырей остистый", "class": "A", "cands": ["m00121"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40767", "word": "акъ чечек", "def1": "омела белая", "class": "B", "cands": ["m00125"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40768", "word": "акъ эчки ханс", "def1": "донник белый", "class": "B", "cands": ["m00128"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40769", "word": "акъ эчки-ханс", "def1": "донник белый", "class": "A", "cands": ["m00129"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40770", "word": "акъjух буу", "def1": "беломордый олень", "class": "B", "cands": ["m00142"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40771", "word": "акъбаш къуш", "def1": "белоголовый сип", "class": "B", "cands": ["m00131"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40772", "word": "акъбаш орлан къуш", "def1": "белоголовый орлан", "class": "B", "cands": ["m00132"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40773", "word": "акъбаш ханс", "def1": "ромашка аптечная; тысячелистник", "class": "B", "cands": ["m00133"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40774", "word": "акъбоюн мыллыкчы", "def1": "белоголовый сип", "class": "A", "cands": ["m00137"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40775", "word": "акъбурун чабакъ", "def1": "белорыбица", "class": "B", "cands": ["m00139"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40776", "word": "акъкъабыргъа деубалыкъ", "def1": "белобочка (дельфин)", "class": "B", "cands": ["m00143"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40777", "word": "акъкъарын акътиш", "def1": "белобрюхая белозубка", "class": "B", "cands": ["m00144"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40778", "word": "акъсыргъа", "def1": "чемерица белая", "class": "B", "cands": ["m00151", "u00045"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40779", "word": "акътамыр", "def1": "пырей ползучий", "class": "A", "cands": ["m00152"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40780", "word": "акътуякъ ханс", "def1": "белокопытник", "class": "B", "cands": ["m00157"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40781", "word": "акътюрсюнлюк", "def1": "альбинизм", "class": "B", "cands": ["k00022"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40782", "word": "алjирли", "def1": "алжирцы", "class": "B", "cands": ["r00004"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40783", "word": "ала барс", "def1": "гепард", "class": "A", "cands": ["m00163"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40784", "word": "албёксюн", "def1": "широкогрудый (о животных)", "class": "B", "cands": ["m00174"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40785", "word": "алма гебелек", "def1": "яблонная плодожорка", "class": "A", "cands": ["m00178"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40786", "word": "алма къурт", "def1": "гусеница яблонной плодожорки", "class": "A", "cands": ["m00179"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40787", "word": "алмайыр дугъума", "def1": "мелисса; мелисса лекарственная", "class": "A", "cands": ["m00180"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40788", "word": "алпагъыр", "def1": "богатырь-поединщик", "class": "B", "cands": ["m00185"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40789", "word": "алтын къамаjакъ", "def1": "жук-бронзовка", "class": "A", "cands": ["m00189"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40790", "word": "алтын къамыjакъ", "def1": "бронзовка (жук)", "class": "B", "cands": ["m00190"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40791", "word": "алтын чыгъанакъ", "def1": "дурнишник колючий", "class": "B", "cands": ["m00195"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40792", "word": "алтынтырнакъ", "def1": "календула, ноготки; календула лекарственная", "class": "B", "cands": ["k00030", "u00059"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40793", "word": "алтынчыгъанакъ", "def1": "дурнишник", "class": "A", "cands": ["m00199"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40794", "word": "альянс", "def1": "альянс", "class": "B", "cands": ["m00208"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40795", "word": "амай", "def1": "меткий стрелок", "class": "B", "cands": ["m00209"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40796", "word": "анаконда", "def1": "анаконда", "class": "B", "cands": ["m00217"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40797", "word": "анар", "def1": "гранат (плод); гранат", "class": "B", "cands": ["m00218", "u00064"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40798", "word": "аначылыкъ хакъ", "def1": "доля мяса повитухе", "class": "A", "cands": ["m00220"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40799", "word": "англичанлы", "def1": "англичане", "class": "B", "cands": ["r00005"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40800", "word": "анголлу", "def1": "анголец", "class": "B", "cands": ["r00006"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40801", "word": "ангыларчалыкъ", "def1": "ощутимость, чувствительность", "class": "B", "cands": ["m00223"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40802", "word": "ангылаумашлыкъ", "def1": "взаимосвязь, корреляция", "class": "B", "cands": ["k00033"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40803", "word": "ангылашымлы", "def1": "понятный, ясный", "class": "B", "cands": ["m00224"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40804", "word": "ангылашымсыз", "def1": "непонятный, странный", "class": "B", "cands": ["m00225"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40805", "word": "андырхоjай", "def1": "белокопытник", "class": "B", "cands": ["m00229"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40806", "word": "аперим арба", "def1": "арба без гвоздей", "class": "B", "cands": ["m00243"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40807", "word": "аполитизм", "def1": "аполитизм", "class": "B", "cands": ["m00244"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40808", "word": "апон jюзюм", "def1": "говения; говения сладкая", "class": "B", "cands": ["m00248", "u00065"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40809", "word": "аппа-алаилай", "def1": "даром, бесплатно", "class": "A", "cands": ["m00254"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40810", "word": "аралы", "def1": "центральный", "class": "B", "cands": ["m00255"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40811", "word": "аргентиналы", "def1": "аргентинцы", "class": "B", "cands": ["r00007"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40812", "word": "ариулаучу ханс", "def1": "чистотел", "class": "A", "cands": ["m00261"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40813", "word": "аркъа jиб", "def1": "лямка", "class": "B", "cands": ["m00262"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40814", "word": "арпачы", "def1": "сеятель ячменя", "class": "B", "cands": ["k00041"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40815", "word": "артдан-артха заман", "def1": "всё дальше и дальше; постепенно", "class": "A", "cands": ["m00266"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40816", "word": "арча", "def1": "можжевельник; можжевельник; древовидный можжевельник", "class": "A", "cands": ["k00043", "m00267"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40817", "word": "арчан", "def1": "вереск", "class": "A", "cands": ["k00044", "m00268"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40818", "word": "аслан къудору", "def1": "заразиха; заразиха ветвистая", "class": "B", "cands": ["m00269", "u00070"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40819", "word": "асланкъуйрукъ", "def1": "пустырник; пустырник сердечный", "class": "B", "cands": ["u00076"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40820", "word": "асми шиш", "def1": "камень-оберег", "class": "A", "cands": ["m00273"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40821", "word": "асыл буу", "def1": "благородный олень", "class": "B", "cands": ["m00281"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40822", "word": "ат jашырыу", "def1": "обычай избегания имён", "class": "A", "cands": ["m00282"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40823", "word": "ат кюбе", "def1": "конская броня, попона", "class": "B", "cands": ["m00283"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40824", "word": "ат маталлы антилопа", "def1": "лошадиная антилопа", "class": "B", "cands": ["m00284"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40825", "word": "атачгъан мал", "def1": "скот, предназначенный кому-л.", "class": "A", "cands": ["m00285"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40826", "word": "аукъанат", "def1": "летучая мышь", "class": "A", "cands": ["m00289"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40827", "word": "аулакъ эмизик", "def1": "луговой клевер; клевер луговой", "class": "B", "cands": ["m00293", "u00117"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40828", "word": "ауруусуннган", "def1": "болезненность, ощущение боли", "class": "B", "cands": ["k00047"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40829", "word": "африка гаммеш", "def1": "африканский буйвол", "class": "B", "cands": ["m00298"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40830", "word": "африка пил", "def1": "африканский слон", "class": "B", "cands": ["m00299"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40831", "word": "африка тюе къуш", "def1": "африканский страус", "class": "B", "cands": ["m00300"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40832", "word": "ачы гокка", "def1": "ромашка аптечная", "class": "B", "cands": ["m00304"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40833", "word": "ачы къудору", "def1": "чернушка (растение); люпин белый", "class": "B", "cands": ["m00305", "u00092"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40834", "word": "ачы ханс", "def1": "полынь горькая", "class": "A", "cands": ["m00308"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40835", "word": "ачыкъулакъ", "def1": "горечавка", "class": "A", "cands": ["m00312"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40836", "word": "ачымазлыкъ", "def1": "безболезненность", "class": "B", "cands": ["m00313"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40837", "word": "ачыныумеклик", "def1": "анабиоз", "class": "B", "cands": ["m00314"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40838", "word": "ачытмазлыкъ", "def1": "безболезненность, анальгезия", "class": "B", "cands": ["k00051"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40839", "word": "ашхын-ичегиле", "def1": "органы пищеварения", "class": "B", "cands": ["k00055"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40840", "word": "аякъ кёпюр", "def1": "пешеходный мостик, кладка", "class": "B", "cands": ["m00319"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40841", "word": "аякътамыр", "def1": "витекс священный", "class": "B", "cands": ["m00320", "u00104"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40842", "word": "баjыра", "def1": "сорго", "class": "A", "cands": ["m00344"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40843", "word": "бабулач", "def1": "ромашка аптечная", "class": "B", "cands": ["m00322"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40844", "word": "бабунач", "def1": "ромашка", "class": "B", "cands": ["m00323", "u00119"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40845", "word": "бабылаш", "def1": "ромашка", "class": "B", "cands": ["m00325", "u00120"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40846", "word": "багъырбаш jилян", "def1": "медянка (змея)", "class": "B", "cands": ["m00333"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40847", "word": "бадрач", "def1": "камнемёт, баллиста", "class": "B", "cands": ["m00345"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40848", "word": "баздык", "def1": "сычик (сова)", "class": "B", "cands": ["m00346"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40849", "word": "базук тартыргъа", "def1": "состязание в разламывании бараньей кости", "class": "A", "cands": ["m00347"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40850", "word": "байбулат", "def1": "ятрышник", "class": "A", "cands": ["m00351"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40851", "word": "байланышдыр", "def1": "соединять", "class": "B", "cands": ["m00353"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40852", "word": "байлаусуз", "def1": "бессоюзный (грам.)", "class": "B", "cands": ["m00354"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40853", "word": "байракъ этиу", "def1": "выдвигать в лидеры", "class": "B", "cands": ["m00355"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40854", "word": "байрым оту", "def1": "шалфей мускатный; шалфей", "class": "A", "cands": ["m00360"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40855", "word": "баклан", "def1": "баклан", "class": "B", "cands": ["m00367"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40856", "word": "бал къамиш", "def1": "тростник обыкновенный; сахарный тростник", "class": "A", "cands": ["m00375"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40857", "word": "бал ханс", "def1": "клевер луговой; эльсгольция реснитчатая", "class": "A", "cands": ["m00376", "u00123"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40858", "word": "бала табыучу макъа", "def1": "живородящая лягушка", "class": "B", "cands": ["m00378"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40859", "word": "балачыкъ", "def1": "дитятко, деточка", "class": "B", "cands": ["r00008"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40860", "word": "балобан", "def1": "балобан (сокол)", "class": "B", "cands": ["m00389"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40861", "word": "бангладешли", "def1": "бангладешцы", "class": "B", "cands": ["r00009"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40862", "word": "банкнот", "def1": "банкнота", "class": "B", "cands": ["m00394"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40863", "word": "бармакълы къоллукъ", "def1": "перчатки лучника", "class": "B", "cands": ["m00399"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40864", "word": "басклы", "def1": "баск", "class": "B", "cands": ["r00011"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40865", "word": "басхан", "def1": "порода собак", "class": "B", "cands": ["m00402"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40866", "word": "батыран", "def1": "дурман", "class": "B", "cands": ["m00405"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40867", "word": "бау орун", "def1": "место загона для скота", "class": "B", "cands": ["k00079"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40868", "word": "бауур агъач", "def1": "передний вал ткацкого станка", "class": "A", "cands": ["m00406"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40869", "word": "бауур ханс", "def1": "дымянка", "class": "B", "cands": ["m00408"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40870", "word": "баучукъ", "def1": "шнурок", "class": "B", "cands": ["m00409"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40871", "word": "баш агъач", "def1": "надгробный столбик", "class": "A", "cands": ["m00411"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40872", "word": "баш ау алыу", "def1": "обряд показа невесты родне мужа", "class": "A", "cands": ["m00412"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40873", "word": "баш юй", "def1": "верхний этаж", "class": "A", "cands": ["m00413"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40874", "word": "башакъ", "def1": "наконечник стрелы, копья", "class": "B", "cands": ["m00414"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40875", "word": "башламчылыкъсыз", "def1": "безынициативный", "class": "B", "cands": ["m00416"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40876", "word": "башлы къоллукъ", "def1": "рукавицы с крагами", "class": "B", "cands": ["m00417"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40877", "word": "башлы чындай", "def1": "чулки, высокие носки", "class": "B", "cands": ["m00418"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40878", "word": "башчыкъ", "def1": "головка", "class": "B", "cands": ["m00419"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40879", "word": "бегкеме", "def1": "дерево, склонённое над рекой", "class": "A", "cands": ["m00420"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40880", "word": "безгек ханс", "def1": "эрва шерстистая; амброзия полыннолистная; эрва шерстистая", "class": "B", "cands": ["m00421", "u00143"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40881", "word": "безоар теке", "def1": "безоаровый козёл", "class": "B", "cands": ["m00424"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40882", "word": "белеуют-хората", "def1": "небрежно, топорно", "class": "B", "cands": ["m00426"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40883", "word": "беллеуле", "def1": "баюкать", "class": "B", "cands": ["m00427"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40884", "word": "бергей къамчи", "def1": "хлыст", "class": "B", "cands": ["m00428"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40885", "word": "бергейкъамчи", "def1": "хлыст", "class": "B", "cands": ["m00429"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40886", "word": "берли", "def1": "глупый", "class": "B", "cands": ["r00012"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40887", "word": "бесмаш", "def1": "пингвин", "class": "B", "cands": ["m00433"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40888", "word": "бет jалгъау", "def1": "аффикс лица", "class": "A", "cands": ["m00435"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40889", "word": "бет ач", "def1": "снять обычай избегания (о невестке)", "class": "A", "cands": ["m00434"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40890", "word": "бетjан тутуу", "def1": "оборона по всему фронту", "class": "B", "cands": ["m00436"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40891", "word": "бечкем", "def1": "бунчук", "class": "B", "cands": ["m00438"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40892", "word": "бешик быстыр", "def1": "пелёнка", "class": "A", "cands": ["m00441"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40893", "word": "бешикге салыу", "def1": "обряд первого пеленания", "class": "A", "cands": ["m00442"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40894", "word": "бештырнакъ", "def1": "хрен", "class": "A", "cands": ["m00443"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40895", "word": "бешчапыракъ", "def1": "сабельник болотный", "class": "B", "cands": ["m00444"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40896", "word": "бзанк", "def1": "недозрелая стельная тёлка", "class": "A", "cands": ["m00445"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40897", "word": "бийче къол", "def1": "солёное гадальное кушанье", "class": "A", "cands": ["m00446"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40898", "word": "билек агъач", "def1": "деталь очага; деталь станка", "class": "A", "cands": ["m00449"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40899", "word": "билек агъачла", "def1": "боковины очага", "class": "A", "cands": ["m00450"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40900", "word": "билинирчалыкъ", "def1": "ощутимость, заметность", "class": "B", "cands": ["k00093"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40901", "word": "билирубин", "def1": "билирубин", "class": "B", "cands": ["m00452"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40902", "word": "билитли", "def1": "управленцы (название сословия)", "class": "B", "cands": ["k00094"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40903", "word": "бир чалгъычы мал", "def1": "скот на одного косаря", "class": "A", "cands": ["m00454"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40904", "word": "биртёшлю тюе", "def1": "одногорбый верблюд", "class": "A", "cands": ["m00460"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40905", "word": "бирчалы", "def1": "однородный", "class": "B", "cands": ["m00461"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40906", "word": "бистури", "def1": "бистури", "class": "B", "cands": ["m00462"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40907", "word": "бичакъ уруш", "def1": "поножовщина", "class": "A", "cands": ["m00464"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40908", "word": "биченлик гургун", "def1": "луговая ящерица", "class": "B", "cands": ["m00466"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40909", "word": "бичик", "def1": "расписной, с узором (о камне)", "class": "B", "cands": ["k00097"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40910", "word": "биширген", "def1": "блюдо из сыра и муки", "class": "A", "cands": ["m00469"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40911", "word": "блин", "def1": "блины", "class": "B", "cands": ["m00472"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40912", "word": "боз зурнук", "def1": "серый журавль", "class": "B", "cands": ["m00473"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40913", "word": "боз къыллеаякъ", "def1": "серая цапля", "class": "B", "cands": ["m00474"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40914", "word": "боз ургъуюкъ", "def1": "серая мухоловка", "class": "B", "cands": ["m00475"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40915", "word": "боз чычхан", "def1": "серый хомячок", "class": "B", "cands": ["m00476"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40916", "word": "бойкотла", "def1": "бойкотировать", "class": "B", "cands": ["m00482"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40917", "word": "боркъун", "def1": "водород", "class": "B", "cands": ["m00486"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40918", "word": "бракла", "def1": "браковать", "class": "B", "cands": ["m00493"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40919", "word": "будай чыпчыкъ", "def1": "овсянка (птица)", "class": "A", "cands": ["m00499"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40920", "word": "булакъ от", "def1": "жеруха, водяной кресс; жеруха обыкновенная", "class": "B", "cands": ["m00507", "u00174"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40921", "word": "булун", "def1": "пленный", "class": "B", "cands": ["m00509"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40922", "word": "бурjуазный", "def1": "буржуазный", "class": "B", "cands": ["r00014"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40923", "word": "бурдух къамчи", "def1": "кистень", "class": "B", "cands": ["m00511"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40924", "word": "бурма дугъума", "def1": "мята", "class": "B", "cands": ["m00513"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40925", "word": "бурмабут", "def1": "жимолость", "class": "A", "cands": ["m00514"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40926", "word": "бурун къанатыучу", "def1": "лютик ядовитый; лютик едкий; лютик едкий; лютик водяной; лютик жгучий; лютик ядовитый", "class": "A", "cands": ["m00516", "u00178"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40927", "word": "бурунгу", "def1": "древний", "class": "B", "cands": ["m00517"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40928", "word": "буруумюйюз теке", "def1": "мархур, винторогий козёл", "class": "B", "cands": ["m00520"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40929", "word": "бурхучукъ", "def1": "частица, крошечка; частица", "class": "A", "cands": ["m00521"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40930", "word": "буу тана", "def1": "лосёнок", "class": "A", "cands": ["m00525"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40931", "word": "буугъалакъ", "def1": "боевая сеть", "class": "B", "cands": ["m00527"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40932", "word": "быргъычыкъ", "def1": "трубочка; трубка", "class": "A", "cands": ["m00538"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40933", "word": "бычакъ уруш", "def1": "сабельная рубка", "class": "B", "cands": ["m00541"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40934", "word": "бюгюлме", "def1": "изгиб", "class": "B", "cands": ["m00542"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40935", "word": "бюк2", "def1": "тайна, секрет", "class": "B", "cands": ["m00543"], "homonym_of": ["бюк"]}
+{"op": "new", "entry_id": "e_40936", "word": "бюртюксюзлюк", "def1": "анорхизм", "class": "B", "cands": ["m00544"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40937", "word": "бёгде", "def1": "кинжал", "class": "B", "cands": ["m00548"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40938", "word": "бёкте", "def1": "кинжал", "class": "B", "cands": ["m00550"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40939", "word": "бёкюрлю", "def1": "богатырь", "class": "B", "cands": ["k00125"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40940", "word": "бёрю аууз байла", "def1": "заговаривать волка", "class": "A", "cands": ["m00556"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40941", "word": "бёрю аууз байлау", "def1": "заговор от волка (обряд)", "class": "A", "cands": ["m00557"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40942", "word": "бёрю тырнакъ", "def1": "горец мясокрасный; змеевик (растение)", "class": "A", "cands": ["m00559"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40943", "word": "бёрю шибиjи", "def1": "волчеягодник", "class": "B", "cands": ["m00560"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40944", "word": "бёрюаякъ", "def1": "горечавка; плаун булавовидный", "class": "B", "cands": ["m00561", "u00191"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40945", "word": "бёрюбауур", "def1": "бирючина", "class": "A", "cands": ["m00562"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40946", "word": "вариантландыр", "def1": "варьировать", "class": "B", "cands": ["m00567"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40947", "word": "велоспорт", "def1": "велоспорт", "class": "B", "cands": ["r00015"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40948", "word": "волюнтаризм", "def1": "волюнтаризм", "class": "B", "cands": ["m00571"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40949", "word": "гаганай", "def1": "шишка", "class": "B", "cands": ["m00576"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40950", "word": "галапагос баклан", "def1": "галапагосский баклан", "class": "B", "cands": ["m00580"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40951", "word": "гамма2", "def1": "удав", "class": "A", "cands": ["m00583"], "homonym_of": ["гамма"]}
+{"op": "new", "entry_id": "e_40952", "word": "ганг гавиал", "def1": "гангский гавиал", "class": "B", "cands": ["m00585"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40953", "word": "гарасыкъ", "def1": "пенька (для верёвок)", "class": "B", "cands": ["k00127"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40954", "word": "гаяууз", "def1": "кашалот", "class": "B", "cands": ["m00589"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40955", "word": "гебох2", "def1": "тяжёлое копьё", "class": "A", "cands": ["m00591"], "homonym_of": ["гебох"]}
+{"op": "new", "entry_id": "e_40956", "word": "гезе", "def1": "кабанёнок", "class": "A", "cands": ["m00595"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40957", "word": "генезир от", "def1": "амброзия", "class": "A", "cands": ["m00597"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40958", "word": "герге от", "def1": "безвременник", "class": "A", "cands": ["m00602"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40959", "word": "гетен бёрк", "def1": "соломенная шляпа", "class": "A", "cands": ["m00605"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40960", "word": "гиздох таякъ", "def1": "княжеский жезл", "class": "B", "cands": ["m00609"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40961", "word": "гиляс", "def1": "черешня", "class": "B", "cands": ["m00610"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40962", "word": "гинза", "def1": "кинза; кориандр посевной", "class": "B", "cands": ["m00613", "u00199"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40963", "word": "гитче jубуран", "def1": "малый суслик", "class": "B", "cands": ["m00617"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40964", "word": "гитче акътиш сабан чычхан", "def1": "малая белозубка", "class": "B", "cands": ["m00615"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40965", "word": "гитче сокъур чычхан", "def1": "малый крот", "class": "B", "cands": ["m00618"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40966", "word": "гитче чычханчыкъ", "def1": "мышь-малютка", "class": "B", "cands": ["m00620"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40967", "word": "гокка баш ханс", "def1": "календула, ноготки", "class": "B", "cands": ["m00624"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40968", "word": "гокка кёкен", "def1": "сирень", "class": "A", "cands": ["m00625"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40969", "word": "гокка оймакъ", "def1": "колокольчик", "class": "B", "cands": ["m00626"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40970", "word": "гокка-баш ханс", "def1": "календула", "class": "A", "cands": ["m00628"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40971", "word": "гоккалы бёрю чечек", "def1": "лютик ядовитый", "class": "B", "cands": ["m00629"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40972", "word": "гоккалы бёрючичек", "def1": "лютик ядовитый", "class": "A", "cands": ["m00630"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40973", "word": "гондарай", "def1": "крушина; крушина слабительная", "class": "A", "cands": ["m00632"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40974", "word": "горда бычакъ", "def1": "гурда, сабля", "class": "B", "cands": ["m00634"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40975", "word": "госта гаммеш", "def1": "аноа, карликовый буйвол", "class": "B", "cands": ["m00635"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40976", "word": "госта мамулес", "def1": "карликовый бегемот", "class": "B", "cands": ["m00636"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40977", "word": "госта питон", "def1": "карликовый питон", "class": "B", "cands": ["m00637"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40978", "word": "госта тонгуз", "def1": "карликовая свинья", "class": "B", "cands": ["m00638"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40979", "word": "гоша чапыракъ", "def1": "авран лекарственный", "class": "A", "cands": ["m00640"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40980", "word": "губус къаура", "def1": "чистотел", "class": "A", "cands": ["m00642"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40981", "word": "гумулjук уя", "def1": "муравейник", "class": "A", "cands": ["m00644"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40982", "word": "гургун jилян", "def1": "ящеричная змея", "class": "B", "cands": ["m00648"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40983", "word": "гурхар", "def1": "зебра", "class": "A", "cands": ["m00653"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40984", "word": "гыj байра", "def1": "дразнилка", "class": "B", "cands": ["m00657"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40985", "word": "гылын уку", "def1": "неясыть (сова)", "class": "A", "cands": ["m00658"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40986", "word": "гымма", "def1": "удав; кобра", "class": "A", "cands": ["m00661"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40987", "word": "гына2", "def1": "маленький, младший", "class": "B", "cands": ["k00141"], "homonym_of": ["гына"]}
+{"op": "new", "entry_id": "e_40988", "word": "гыпы урлау", "def1": "обычай похищения закваски", "class": "A", "cands": ["m00663"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40989", "word": "гырхы ханс", "def1": "пустырник; хохлатка (растение); пустырник пятилопастный", "class": "A", "cands": ["m00665", "u00214"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40990", "word": "гюрбаш", "def1": "асбест", "class": "B", "cands": ["m00683"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40991", "word": "гютдю ханс", "def1": "просвирник (мальва)", "class": "B", "cands": ["m00687"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40992", "word": "гёрпес", "def1": "герпес", "class": "B", "cands": ["m00697"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40993", "word": "дайымлыкъ", "def1": "вечный, вечность", "class": "B", "cands": ["m00699"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40994", "word": "дарийгъын", "def1": "святилище (языческое)", "class": "B", "cands": ["k00144"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40995", "word": "дарман къурт", "def1": "медицинская пиявка", "class": "B", "cands": ["m00706"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40996", "word": "дарманхана", "def1": "аптека", "class": "B", "cands": ["m00707"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40997", "word": "дары бабылаш", "def1": "ромашка аптечная", "class": "B", "cands": ["m00708", "u00222"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40998", "word": "дары гин", "def1": "фенхель; фенхель обыкновенный", "class": "B", "cands": ["m00709", "u00223"], "homonym_of": []}
+{"op": "new", "entry_id": "e_40999", "word": "даулашлы", "def1": "спорный", "class": "A", "cands": ["m00711"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41000", "word": "дауле2", "def1": "всеобщая мобилизация", "class": "B", "cands": ["m00712"], "homonym_of": ["дауле"]}
+{"op": "new", "entry_id": "e_41001", "word": "даууачы", "def1": "участник похорон", "class": "A", "cands": ["m00713"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41002", "word": "дауурбас", "def1": "барабан", "class": "B", "cands": ["m00714"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41003", "word": "дауурбасчы", "def1": "барабанщик", "class": "B", "cands": ["m00715"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41004", "word": "демиучю", "def1": "знахарь, лекарь", "class": "B", "cands": ["k00145"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41005", "word": "дискотека", "def1": "дискотека", "class": "B", "cands": ["r00018"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41006", "word": "доктринёр", "def1": "доктринёр", "class": "B", "cands": ["m00897"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41007", "word": "доппанбаш герге", "def1": "хохлатый жаворонок", "class": "B", "cands": ["m00903"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41008", "word": "допризывник", "def1": "допризывник", "class": "B", "cands": ["m00904"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41009", "word": "дууjана", "def1": "адонис весенний; горицвет весенний", "class": "A", "cands": ["m00916"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41010", "word": "дууула", "def1": "зернохранилище", "class": "A", "cands": ["m00910"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41011", "word": "дууулдакъ", "def1": "жук-бомбардир", "class": "B", "cands": ["m00911"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41012", "word": "дух гокка ханс", "def1": "ландыш майский", "class": "B", "cands": ["m00912"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41013", "word": "дух-гоккаханс", "def1": "ландыш", "class": "A", "cands": ["m00915"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41014", "word": "дыгъылен jоппу", "def1": "костяника", "class": "B", "cands": ["m00917"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41015", "word": "дыф2", "def1": "сигнальный костёр", "class": "B", "cands": ["m00919"], "homonym_of": ["дыф"]}
+{"op": "new", "entry_id": "e_41016", "word": "дыф от", "def1": "сигнальный костёр", "class": "B", "cands": ["m00920"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41017", "word": "дюгерчек", "def1": "сидячая ванна", "class": "B", "cands": ["m00921"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41018", "word": "европа кирпи", "def1": "европейский ёж", "class": "B", "cands": ["m00925"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41019", "word": "европа суусар", "def1": "европейская норка", "class": "B", "cands": ["m00926"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41020", "word": "ере кишен", "def1": "путы на одну сторону", "class": "B", "cands": ["m00928"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41021", "word": "залоjник", "def1": "заложник", "class": "B", "cands": ["m00986"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41022", "word": "замбыкъ", "def1": "лилия белая", "class": "A", "cands": ["m00988"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41023", "word": "занбакъ чичек", "def1": "лилия белая", "class": "A", "cands": ["m00989"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41024", "word": "затсыз", "def1": "свободный, без вещей", "class": "B", "cands": ["m00992"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41025", "word": "заяран", "def1": "базилик", "class": "B", "cands": ["m00993"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41026", "word": "зем-зем ханс", "def1": "герань лесная", "class": "A", "cands": ["m00996"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41027", "word": "зулкашар", "def1": "наперстянка пурпурная; наперстянка", "class": "A", "cands": ["k00219", "m01001"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41028", "word": "зурап", "def1": "нарцисс; нарцисс поэтический", "class": "B", "cands": ["m01003", "u00301"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41029", "word": "зыккыл теке", "def1": "ряженый, шут", "class": "A", "cands": ["m01008"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41030", "word": "зылды мусхот", "def1": "борщевик; борщевик обыкновенный; борщевик сибирский", "class": "B", "cands": ["m01009", "u00307"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41031", "word": "зырянлы", "def1": "зырянин", "class": "B", "cands": ["r00019"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41032", "word": "зытчыу2", "def1": "ополчение", "class": "B", "cands": ["m01012"], "homonym_of": ["зытчыу"]}
+{"op": "new", "entry_id": "e_41033", "word": "иеликчи болуш", "def1": "родительный падеж", "class": "A", "cands": ["m01017"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41034", "word": "иероглифли питон", "def1": "иероглифовый питон", "class": "B", "cands": ["m01018"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41035", "word": "изимсиз", "def1": "недозволенный", "class": "A", "cands": ["m01019"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41036", "word": "ийисли гин", "def1": "укроп", "class": "A", "cands": ["m01024"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41037", "word": "ийисли къамаjакъ", "def1": "древесный клоп", "class": "A", "cands": ["m01026"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41038", "word": "ийисли къамыjакъ", "def1": "жук-стафилин", "class": "B", "cands": ["m01028"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41039", "word": "ийисли телимусхот", "def1": "вех ядовитый", "class": "A", "cands": ["m01030"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41040", "word": "ийисли уллу ёзек", "def1": "бузина травянистая", "class": "B", "cands": ["m01031"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41041", "word": "ийисли уллуёзек", "def1": "бузина травянистая", "class": "A", "cands": ["m01032"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41042", "word": "ийисли ханс", "def1": "тимьян ползучий; чабрец", "class": "A", "cands": ["m01033"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41043", "word": "ийнели сары ханс", "def1": "пупавка красильная", "class": "B", "cands": ["m01036"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41044", "word": "илгизлене", "def1": "пугаться", "class": "B", "cands": ["m01037"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41045", "word": "илегек", "def1": "мята длиннолистная", "class": "A", "cands": ["m01038"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41046", "word": "илегек дугъума", "def1": "мята длиннолистная; мята", "class": "A", "cands": ["m01039"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41047", "word": "илешчек", "def1": "прилипчивый, легко пристающий", "class": "B", "cands": ["k00223"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41048", "word": "илинмек ханс", "def1": "череда; череда трёхраздельная", "class": "A", "cands": ["m01040"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41049", "word": "илинмек чыгъана", "def1": "репейник", "class": "A", "cands": ["m01041"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41050", "word": "инjилик", "def1": "маргаритка; маргаритка многолетняя", "class": "B", "cands": ["m01050", "u00332"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41051", "word": "ингил ханс", "def1": "чистотел", "class": "B", "cands": ["m01045"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41052", "word": "ингиль", "def1": "чистотел большой", "class": "A", "cands": ["m01046"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41053", "word": "ингиль ханс", "def1": "чистотел большой", "class": "A", "cands": ["m01047"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41054", "word": "ингир гебенек", "def1": "бражники (бабочки)", "class": "B", "cands": ["m01048"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41055", "word": "индия гаммеш", "def1": "индийский буйвол", "class": "B", "cands": ["m01051"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41056", "word": "индия мангуст", "def1": "индийский мангуст", "class": "B", "cands": ["m01052"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41057", "word": "индия пил", "def1": "индийский слон", "class": "B", "cands": ["m01053"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41058", "word": "иорданлы", "def1": "иорданцы", "class": "B", "cands": ["r00020"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41059", "word": "ираклы", "def1": "иракец", "class": "A", "cands": ["r00021"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41060", "word": "иринча", "def1": "гноевидный", "class": "B", "cands": ["m01070"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41061", "word": "ирландлы", "def1": "ирландцы", "class": "A", "cands": ["r00022"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41062", "word": "иррейчи", "def1": "дружинник", "class": "B", "cands": ["m01073"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41063", "word": "иссараблыкъ", "def1": "людоедство, каннибализм", "class": "B", "cands": ["k00230"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41064", "word": "истем2", "def1": "поножи из волчьей шкуры", "class": "B", "cands": ["m01077"], "homonym_of": ["истем"]}
+{"op": "new", "entry_id": "e_41065", "word": "ит дугъум", "def1": "волчье лыко", "class": "A", "cands": ["m01078"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41066", "word": "ит дугъума", "def1": "будра плющевидная", "class": "A", "cands": ["m01079"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41067", "word": "ит орун", "def1": "собачья конура", "class": "A", "cands": ["m01080"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41068", "word": "итjилек", "def1": "красавка, белладонна", "class": "A", "cands": ["m01085"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41069", "word": "итjюзюм", "def1": "паслён чёрный", "class": "B", "cands": ["m01086", "u00345"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41070", "word": "итбуугъан", "def1": "собачья смерть (растение); цинанхум", "class": "B", "cands": ["m01083", "u00343"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41071", "word": "итиниусюз", "def1": "безынициативный, без стремления", "class": "B", "cands": ["m01089"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41072", "word": "итлик кёлек", "def1": "первая рубашка младенца", "class": "A", "cands": ["m01090"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41073", "word": "итлик чач", "def1": "первые волосы младенца", "class": "A", "cands": ["m01091"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41074", "word": "итсийгек", "def1": "ежовник безлистный; анабазис (растение); анабазис безлистный", "class": "B", "cands": ["k00231", "m01092", "u00346"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41075", "word": "иттигенек", "def1": "череда трёхраздельная", "class": "B", "cands": ["k00232", "u00347"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41076", "word": "ич кийим", "def1": "нательное бельё", "class": "B", "cands": ["m01094"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41077", "word": "ич отоу", "def1": "гостиная", "class": "A", "cands": ["m01095"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41078", "word": "ич юй", "def1": "гостиная", "class": "A", "cands": ["m01096"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41079", "word": "ичгисиз", "def1": "трезвый, непьющий", "class": "B", "cands": ["m01097"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41080", "word": "ишегирик", "def1": "валух полутора-двух лет", "class": "A", "cands": ["m01099"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41081", "word": "кавказ jугъутур", "def1": "кавказский тур", "class": "B", "cands": ["m01107"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41082", "word": "кавказ агама", "def1": "кавказская агама", "class": "B", "cands": ["m01104"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41083", "word": "кавказ голавль", "def1": "кавказский голавль", "class": "B", "cands": ["m01105"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41084", "word": "кавказ гургун", "def1": "кавказская ящерица", "class": "B", "cands": ["m01106"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41085", "word": "кавказ саламандра", "def1": "кавказская саламандра", "class": "B", "cands": ["m01108"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41086", "word": "кампил", "def1": "концы платка", "class": "A", "cands": ["m01113"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41087", "word": "кампучиялы", "def1": "кампучийцы", "class": "B", "cands": ["r00023"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41088", "word": "канадалы", "def1": "канадцы", "class": "A", "cands": ["r00024"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41089", "word": "канна", "def1": "антилопа канна", "class": "B", "cands": ["m01121"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41090", "word": "кардия", "def1": "кардия (вход в желудок)", "class": "B", "cands": ["m01127"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41091", "word": "картоф къамыjакъ", "def1": "колорадский жук", "class": "B", "cands": ["m01132"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41092", "word": "картош къамаjакъ", "def1": "колорадский жук", "class": "A", "cands": ["m01133"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41093", "word": "каспий сюлемен чабакъ", "def1": "каспийский лосось", "class": "B", "cands": ["m01134"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41094", "word": "каспий таш макъа", "def1": "каспийская черепаха", "class": "B", "cands": ["m01135"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41095", "word": "каспий тюлень неда нерпа", "def1": "каспийский тюлень, нерпа", "class": "B", "cands": ["m01136"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41096", "word": "кеклик", "def1": "каменная куропатка, кеклик", "class": "A", "cands": ["m01147"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41097", "word": "кексюлдюм jерк", "def1": "ольха серая", "class": "A", "cands": ["m01148"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41098", "word": "кели баш", "def1": "пест", "class": "A", "cands": ["m01149"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41099", "word": "келин келтириу", "def1": "привоз невесты в дом жениха", "class": "A", "cands": ["m01150"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41100", "word": "келинни ачыкъ этиу", "def1": "обряд знакомства невесты с роднёй мужа", "class": "A", "cands": ["m01151"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41101", "word": "кем айтым", "def1": "неполное предложение", "class": "A", "cands": ["m01159"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41102", "word": "кенгуру чычхан", "def1": "кенгуровая мышь", "class": "B", "cands": ["m01160"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41103", "word": "кепси", "def1": "подвесная серьга", "class": "A", "cands": ["m01166"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41104", "word": "кепсиле", "def1": "листовидные подвески", "class": "A", "cands": ["m01167"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41105", "word": "керти боранбилгич", "def1": "настоящий буревестник", "class": "B", "cands": ["m01178"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41106", "word": "кертурус", "def1": "горечавка жёлтая", "class": "B", "cands": ["m01179"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41107", "word": "кетериучю", "def1": "ластик, стирательная резинка", "class": "B", "cands": ["r00025"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41108", "word": "кече гебенек", "def1": "совка (бабочка)", "class": "B", "cands": ["m01183"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41109", "word": "кеш", "def1": "колчан", "class": "A", "cands": ["m01186"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41110", "word": "кешене ханс", "def1": "барвинок малый", "class": "A", "cands": ["m01187"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41111", "word": "киеу аякъ", "def1": "чаша жениха", "class": "A", "cands": ["m01188"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41112", "word": "киеу къанга", "def1": "стол угощения для зятя", "class": "A", "cands": ["m01189"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41113", "word": "киеу кёрюне барыу", "def1": "первое посещение зятем родни жены", "class": "A", "cands": ["m01190"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41114", "word": "киеу томурау", "def1": "чурбак, раскалываемый зятем", "class": "A", "cands": ["m01191"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41115", "word": "киик къаз", "def1": "дикий гусь", "class": "A", "cands": ["m01192"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41116", "word": "кийиз чапыракъ", "def1": "алтей лекарственный", "class": "A", "cands": ["m01194"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41117", "word": "кийик jюзюм", "def1": "дикий виноград", "class": "A", "cands": ["m01197"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41118", "word": "кийик бугъа", "def1": "тур, дикий бык", "class": "A", "cands": ["m01195"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41119", "word": "кийик быхы", "def1": "дикая морковь", "class": "A", "cands": ["m01196"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41120", "word": "кийик къочхар", "def1": "горный баран", "class": "B", "cands": ["m01200"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41121", "word": "кийик кёгюрчюн", "def1": "вяхирь", "class": "B", "cands": ["m01201"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41122", "word": "кипке", "def1": "знамя", "class": "B", "cands": ["m01211"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41123", "word": "кириш5", "def1": "тетива лука; вступление, введение", "class": "B", "cands": ["m01214"], "homonym_of": ["кириш1", "кириш2", "кириш3", "кириш4"]}
+{"op": "new", "entry_id": "e_41124", "word": "кирле", "def1": "пачкать, загрязнять", "class": "B", "cands": ["m01217"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41125", "word": "кирпи от", "def1": "анабазис безлистный", "class": "A", "cands": ["m01218"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41126", "word": "китапхана", "def1": "библиотека", "class": "B", "cands": ["m01220"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41127", "word": "китапчыкъ", "def1": "книжка", "class": "B", "cands": ["m01221"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41128", "word": "киштик дугъума", "def1": "котовник кошачий", "class": "B", "cands": ["m01226"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41129", "word": "киштик ханс", "def1": "валериана; валериана лекарственная; валерьяна", "class": "A", "cands": ["m01228"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41130", "word": "киштикбаш ханс", "def1": "мордовник", "class": "A", "cands": ["m01229"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41131", "word": "киштикмыйыкъ", "def1": "ортосифон", "class": "A", "cands": ["m01230"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41132", "word": "коала", "def1": "коала", "class": "B", "cands": ["m01234"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41133", "word": "койта", "def1": "ленивая гулёна (о женщине)", "class": "A", "cands": ["m01235"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41134", "word": "кокайчыкъ2", "def1": "лапчатка", "class": "B", "cands": ["m01237"], "homonym_of": ["кокайчыкъ"]}
+{"op": "new", "entry_id": "e_41135", "word": "колибри", "def1": "колибри", "class": "B", "cands": ["m01239"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41136", "word": "корешок", "def1": "корешок (книги)", "class": "B", "cands": ["r00026"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41137", "word": "коррупция", "def1": "коррупция", "class": "B", "cands": ["m01260"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41138", "word": "коряклы", "def1": "коряки", "class": "B", "cands": ["r00027"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41139", "word": "курт юзюлген", "def1": "лавина", "class": "A", "cands": ["m01267"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41140", "word": "къаjылгъы", "def1": "покорёженный, изрытый", "class": "B", "cands": ["k00254"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41141", "word": "къагъыт тюйреуюч", "def1": "скрепка", "class": "A", "cands": ["m01271"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41142", "word": "къадама3", "def1": "железные наручники", "class": "B", "cands": ["m01272"], "homonym_of": ["къадама1", "къадама2"]}
+{"op": "new", "entry_id": "e_41143", "word": "къадау нохта", "def1": "намордник", "class": "B", "cands": ["m01273"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41144", "word": "къаз аякъ", "def1": "лапчатка прямостоячая", "class": "B", "cands": ["m01275"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41145", "word": "къаз-аякъ", "def1": "лебеда; марь белая", "class": "B", "cands": ["m01276"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41146", "word": "къазаякъ", "def1": "олений рог (растение); лапчатка", "class": "B", "cands": ["m01278", "u00396"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41147", "word": "къазгъан кюрек", "def1": "штыковая лопата", "class": "B", "cands": ["m01279"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41148", "word": "къазыкъ буруу", "def1": "частокол, тын", "class": "B", "cands": ["m01282"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41149", "word": "къаймакъ бишген", "def1": "каша из муки на сметане", "class": "A", "cands": ["m01283"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41150", "word": "къайтмазлыкъ", "def1": "необратимость; необратимый; безвозвратный", "class": "B", "cands": ["m01289"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41151", "word": "къалабаш", "def1": "башенный череп", "class": "B", "cands": ["m01291"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41152", "word": "къалагъаякъ къанатлыла", "def1": "веслоногие птицы", "class": "B", "cands": ["m01292"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41153", "word": "къалкъан2", "def1": "полынь", "class": "A", "cands": ["m01294"], "homonym_of": ["къалкъан"]}
+{"op": "new", "entry_id": "e_41154", "word": "къалынмангылай", "def1": "толстолобик", "class": "B", "cands": ["m01302"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41155", "word": "къамиш бычакъ", "def1": "ткацкий нож", "class": "B", "cands": ["m01304"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41156", "word": "къамырсау", "def1": "половое возбуждение", "class": "B", "cands": ["m01308"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41157", "word": "къанjал бычакъ", "def1": "кухонный нож", "class": "B", "cands": ["m01313"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41158", "word": "къанjыгъа баула", "def1": "торока", "class": "B", "cands": ["m01314"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41159", "word": "къанглы", "def1": "повозка, колесница", "class": "B", "cands": ["m01310"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41160", "word": "къангъа", "def1": "повозка, телега", "class": "B", "cands": ["m01311"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41161", "word": "къансиер мырды ханс", "def1": "кипрей, иван-чай", "class": "B", "cands": ["m01319"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41162", "word": "къанчау чапракъ", "def1": "кровохлёбка аптечная", "class": "A", "cands": ["m01320"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41163", "word": "къанчы губу", "def1": "клещ", "class": "A", "cands": ["m01321"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41164", "word": "къаплан питон", "def1": "тигровый питон", "class": "B", "cands": ["m01323"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41165", "word": "къапхакъ2", "def1": "крышка", "class": "B", "cands": ["m01326"], "homonym_of": ["къапхакъ"]}
+{"op": "new", "entry_id": "e_41166", "word": "къар къочхар", "def1": "снежный баран", "class": "B", "cands": ["m01328"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41167", "word": "къара jабышмакъ", "def1": "боярышник пятипестичный", "class": "A", "cands": ["m01346"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41168", "word": "къара jерк", "def1": "ольха чёрная", "class": "A", "cands": ["m01347", "u00430"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41169", "word": "къара аскер", "def1": "народное ополчение", "class": "B", "cands": ["m01331"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41170", "word": "къара баш ханс", "def1": "черноголовка", "class": "A", "cands": ["m01336"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41171", "word": "къара бусакъ", "def1": "осокорь; чёрный тополь", "class": "B", "cands": ["m01338", "u00427"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41172", "word": "къара зыка", "def1": "горчица чёрная", "class": "A", "cands": ["m01348"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41173", "word": "къара какаду", "def1": "чёрный какаду", "class": "B", "cands": ["m01349"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41174", "word": "къара къаргъа", "def1": "грач", "class": "A", "cands": ["m01351"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41175", "word": "къара къылыч", "def1": "боевой меч", "class": "B", "cands": ["m01357"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41176", "word": "къара кюе", "def1": "спорынья", "class": "A", "cands": ["m01358"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41177", "word": "къара кюндюш", "def1": "чемерица чёрная", "class": "B", "cands": ["m01359", "u00435"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41178", "word": "къара лёкъу", "def1": "чёрный шиповник", "class": "A", "cands": ["m01361"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41179", "word": "къара мыллыкчы", "def1": "чёрный гриф", "class": "A", "cands": ["m01365"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41180", "word": "къара мынгылан", "def1": "белена чёрная", "class": "B", "cands": ["m01366", "u00438"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41181", "word": "къара тал", "def1": "чернотал; ива пепельная", "class": "B", "cands": ["m01372", "u00441"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41182", "word": "къара тасман", "def1": "барвинок малый; барвинок; барвинок малый", "class": "A", "cands": ["m01375", "u00442"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41183", "word": "къара тау шай", "def1": "рододендрон кавказский", "class": "B", "cands": ["m01376"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41184", "word": "къара турма", "def1": "редька чёрная; редька; редька посевная", "class": "A", "cands": ["m01382", "u00446"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41185", "word": "къара уллу ёзек", "def1": "бузина чёрная", "class": "B", "cands": ["m01385"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41186", "word": "къара уллуёзек", "def1": "чёрная бузина; бузина чёрная", "class": "B", "cands": ["m01386", "u00447"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41187", "word": "къара ушкок", "def1": "вид ружья", "class": "B", "cands": ["m01387"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41188", "word": "къара шай ханс", "def1": "душица", "class": "B", "cands": ["m01393"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41189", "word": "къара шаптал", "def1": "вид абрикоса; абрикос волосистоплодный", "class": "B", "cands": ["m01394", "u00451"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41190", "word": "къара ёлюм", "def1": "мор, повальная болезнь", "class": "A", "cands": ["m01395"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41191", "word": "къара-баш ханс", "def1": "черноголовка", "class": "A", "cands": ["m01396"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41192", "word": "къарабалыкъ", "def1": "линь (рыба)", "class": "B", "cands": ["m01398"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41193", "word": "къарабаш къама", "def1": "кинжал с чёрной рукоятью", "class": "B", "cands": ["m01400"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41194", "word": "къараимлы", "def1": "караим", "class": "B", "cands": ["r00028"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41195", "word": "къаракъанат", "def1": "сорокопут", "class": "B", "cands": ["m01407"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41196", "word": "къаракъуйрукъ агъаз", "def1": "горностай", "class": "A", "cands": ["m01408"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41197", "word": "къаракъурт", "def1": "каракурт (паук)", "class": "A", "cands": ["m01409"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41198", "word": "къаранч къала", "def1": "сторожевая башня", "class": "B", "cands": ["m01415"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41199", "word": "къарашай ханс", "def1": "душица", "class": "A", "cands": ["m01418"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41200", "word": "къаргъа кёз", "def1": "фиалка трёхцветная; вороний глаз; анютины глазки", "class": "A", "cands": ["m01420"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41201", "word": "къаргъакёз", "def1": "анютины глазки", "class": "B", "cands": ["m01422"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41202", "word": "къаргъуй", "def1": "сигнальная сторожевая башня", "class": "B", "cands": ["m01424"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41203", "word": "къарлыгъан", "def1": "иван-чай узколистный", "class": "A", "cands": ["m01426"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41204", "word": "къартайгъанлыкъ", "def1": "старость, дряхлость", "class": "B", "cands": ["k00280"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41205", "word": "къарыкъ2", "def1": "сток, канава", "class": "B", "cands": ["m01430"], "homonym_of": ["къарыкъ"]}
+{"op": "new", "entry_id": "e_41206", "word": "къарым", "def1": "оборонительный ров", "class": "A", "cands": ["m01432"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41207", "word": "къасхартчы", "def1": "клещ", "class": "B", "cands": ["k00284"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41208", "word": "къателли къурт", "def1": "личинка овода", "class": "A", "cands": ["m01437"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41209", "word": "къателли чибин", "def1": "овод (муха)", "class": "A", "cands": ["m01438"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41210", "word": "къауал2", "def1": "свирель", "class": "B", "cands": ["r00029"], "homonym_of": ["къауал"]}
+{"op": "new", "entry_id": "e_41211", "word": "къаугъагюр", "def1": "зачинщик ссоры, драки", "class": "B", "cands": ["m01444"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41212", "word": "къаугъар", "def1": "воин, боец", "class": "B", "cands": ["m01445"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41213", "word": "къауумлукъ", "def1": "групповой, общественный", "class": "B", "cands": ["m01448"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41214", "word": "къаучы", "def1": "нападающий", "class": "B", "cands": ["m01449"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41215", "word": "къаштой", "def1": "хмурый, надутый", "class": "B", "cands": ["m01454"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41216", "word": "къашыкъ от", "def1": "ложечная трава; ложечница лекарственная", "class": "B", "cands": ["m01456", "u00471"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41217", "word": "къая гургун", "def1": "скальная ящерица", "class": "A", "cands": ["m01458"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41218", "word": "къая кегюрчюн", "def1": "сизый голубь; скалистый голубь", "class": "A", "cands": ["m01465"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41219", "word": "къая къарылгъач", "def1": "горная ласточка", "class": "A", "cands": ["m01466"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41220", "word": "къая чайыр", "def1": "мумиё", "class": "B", "cands": ["m01471"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41221", "word": "къая чыпчыкъ", "def1": "стенолаз", "class": "A", "cands": ["m01472"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41222", "word": "къая эмен", "def1": "дуб скальный", "class": "A", "cands": ["m01473"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41223", "word": "къогъуш", "def1": "станок для шлифовки стрел", "class": "A", "cands": ["m01474"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41224", "word": "къодан2", "def1": "светло-серый (масть)", "class": "A", "cands": ["m01475"], "homonym_of": ["къодан"]}
+{"op": "new", "entry_id": "e_41225", "word": "къоданатамыр", "def1": "пырей ползучий", "class": "A", "cands": ["m01476"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41226", "word": "къозучу къуш", "def1": "бородач, ягнятник", "class": "A", "cands": ["m01481"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41227", "word": "къой jилек", "def1": "земляника", "class": "B", "cands": ["m01482"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41228", "word": "къой jилян", "def1": "веретеница; обыкновенный уж", "class": "A", "cands": ["m01483"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41229", "word": "къой мысты", "def1": "водяной перец", "class": "A", "cands": ["m01485"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41230", "word": "къой чыпчыкъ", "def1": "скворец", "class": "A", "cands": ["m01487"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41231", "word": "къол балта", "def1": "плотницкий топор", "class": "B", "cands": ["m01491"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41232", "word": "къолан чычхан", "def1": "хомяк; обыкновенный хомяк", "class": "A", "cands": ["m01493"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41233", "word": "къонгур айыу", "def1": "бурый медведь", "class": "B", "cands": ["m01496"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41234", "word": "къонгур мыллыкчы къуш", "def1": "бурый стервятник", "class": "B", "cands": ["m01497"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41235", "word": "къотур къаин", "def1": "берёза бородавчатая", "class": "A", "cands": ["m01502"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41236", "word": "къочхар хычин", "def1": "обрядовый пирог при случке овец", "class": "A", "cands": ["m01503"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41237", "word": "къоян къобуста", "def1": "очиток большой; володушка; бузульник алтайский; очиток анакампсерос", "class": "A", "cands": ["m01508", "u00482"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41238", "word": "къуjураумеклик", "def1": "аморфность, бесформенность", "class": "B", "cands": ["k00303"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41239", "word": "къубрай ханс", "def1": "колокольчик; колокольчик скученный", "class": "A", "cands": ["m01511", "u00494"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41240", "word": "къузгъун аякъ", "def1": "подорожник (вид); воронья лапка", "class": "B", "cands": ["m01515", "u00497"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41241", "word": "къузгъун кёз", "def1": "вороний глаз", "class": "A", "cands": ["m01516"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41242", "word": "къузгъунаякъ", "def1": "подорожник", "class": "A", "cands": ["m01517"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41243", "word": "къулакъчыкъ", "def1": "ушко", "class": "B", "cands": ["r00030"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41244", "word": "къундыгъу", "def1": "инструмент для полировки", "class": "B", "cands": ["m01531"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41245", "word": "къургъатыу", "def1": "обезвоживание, высушивание", "class": "B", "cands": ["m01537"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41246", "word": "къурткъулакъ", "def1": "жимолость настоящая; жимолость", "class": "A", "cands": ["m01540"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41247", "word": "къуругълукъ", "def1": "налучник", "class": "B", "cands": ["m01541"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41248", "word": "къусдуруучу тамыр", "def1": "ипекакуана", "class": "A", "cands": ["m01542"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41249", "word": "къутлам", "def1": "слой, пласт", "class": "B", "cands": ["m01544"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41250", "word": "къутламланнган", "def1": "слоёный", "class": "B", "cands": ["m01545"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41251", "word": "къутламлы", "def1": "слоистый", "class": "B", "cands": ["m01546"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41252", "word": "къутуртуучу ханс", "def1": "белладонна, красавка; красавка, белладонна", "class": "A", "cands": ["m01547"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41253", "word": "къуу ушкок", "def1": "фитильное ружьё", "class": "B", "cands": ["m01548"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41254", "word": "къуугъун байракъ", "def1": "сигнальный флаг", "class": "B", "cands": ["m01549"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41255", "word": "къуутюк агъаз", "def1": "горностай", "class": "B", "cands": ["m01552"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41256", "word": "къууукъ минчакъ", "def1": "бусина-оберег на одеяльце люльки", "class": "A", "cands": ["m01554"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41257", "word": "къууукъ. минчакъ", "def1": "бусина-оберег на колыбели", "class": "A", "cands": ["m01555"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41258", "word": "къууучу", "def1": "погонщик; преследователь", "class": "B", "cands": ["m01558"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41259", "word": "къууушлан", "def1": "вваливаться, впадать (о щеках)", "class": "B", "cands": ["m01559"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41260", "word": "къуягъ", "def1": "панцирь, кольчуга", "class": "B", "cands": ["m01563"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41261", "word": "къыбыла тенгиз пил", "def1": "южный морской слон", "class": "B", "cands": ["m01567"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41262", "word": "къызгъылдым чарлакъ", "def1": "розовая чайка", "class": "B", "cands": ["m01574"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41263", "word": "къызыл jабышмакъ", "def1": "боярышник согнутостолбиковый", "class": "A", "cands": ["m01581"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41264", "word": "къызыл къаин", "def1": "берёза Радде", "class": "A", "cands": ["m01582"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41265", "word": "къызыл от", "def1": "синяк обыкновенный; марена", "class": "A", "cands": ["m01589"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41266", "word": "къызыл тал", "def1": "краснотал, шелюга; ива трёхтычинковая", "class": "B", "cands": ["m01591", "u00530"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41267", "word": "къызыл таякъ", "def1": "волшебная палка нартов", "class": "B", "cands": ["m01593"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41268", "word": "къызылаякъ чаука", "def1": "клушица; альпийская галка", "class": "A", "cands": ["m01599"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41269", "word": "къызылбаш", "def1": "кровохлёбка; петух (разг.)", "class": "A", "cands": ["m01601"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41270", "word": "къыймач бёрк", "def1": "шапка из белой козьей шерсти", "class": "B", "cands": ["m01606"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41271", "word": "къыл jилян", "def1": "волосатик, живой волос", "class": "A", "cands": ["m01607"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41272", "word": "къыллеаякъ", "def1": "цапля", "class": "A", "cands": ["m01610"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41273", "word": "къыллыкъла", "def1": "колосовые злаки", "class": "A", "cands": ["m01611"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41274", "word": "къыракъ", "def1": "серушка", "class": "B", "cands": ["m01619"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41275", "word": "къырмачы", "def1": "мастер стрел и луков", "class": "B", "cands": ["m01625"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41276", "word": "къыртчыгъа уку", "def1": "ястребиная сова", "class": "B", "cands": ["m01628"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41277", "word": "къыртым", "def1": "сафлор", "class": "A", "cands": ["m01629"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41278", "word": "къырыкъ эрик", "def1": "слива венгерка", "class": "A", "cands": ["m01631"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41279", "word": "къырым тауукъ гура", "def1": "индюк", "class": "A", "cands": ["m01636"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41280", "word": "къысхакъуйрукъ индри", "def1": "короткохвостый индри", "class": "B", "cands": ["m01639"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41281", "word": "кыт", "def1": "сыч домовый", "class": "A", "cands": ["m01642"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41282", "word": "кытнай", "def1": "сыч домовый", "class": "A", "cands": ["m01643"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41283", "word": "кюе къурт", "def1": "личинка моли", "class": "A", "cands": ["m01647"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41284", "word": "кюнбатыш бууучу jилян", "def1": "западный удавчик", "class": "B", "cands": ["m01654"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41285", "word": "кючюк чапракъ", "def1": "подорожник", "class": "A", "cands": ["m01659"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41286", "word": "кёгет къамыjакъ", "def1": "жук-букарка", "class": "B", "cands": ["m01668"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41287", "word": "кёзсюзлюк", "def1": "отсутствие глаза", "class": "B", "cands": ["m01673"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41288", "word": "кёк гокка ханс", "def1": "василёк синий", "class": "A", "cands": ["m01676"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41289", "word": "кёк инjи", "def1": "незабудка; незабудка болотная", "class": "B", "cands": ["m01680", "u00577"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41290", "word": "кёк ишхилди", "def1": "голубика", "class": "B", "cands": ["m01681", "u00578"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41291", "word": "кёк кит", "def1": "синий кит", "class": "B", "cands": ["m01683"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41292", "word": "кёк назы", "def1": "голубая ель", "class": "A", "cands": ["m01687"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41293", "word": "кёк суусан", "def1": "касатик германский; ирис германский; касатик русский", "class": "B", "cands": ["m01690", "u00581"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41294", "word": "кёк чыпчыкъ", "def1": "синица", "class": "B", "cands": ["m01697"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41295", "word": "кёкбаш эмизик", "def1": "вероника лекарственная", "class": "B", "cands": ["m01701"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41296", "word": "кёксюл jилян", "def1": "оливковый полоз", "class": "B", "cands": ["m01703"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41297", "word": "кёксюлдюм тал", "def1": "ива серая", "class": "A", "cands": ["m01704"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41298", "word": "кёл макъа", "def1": "озёрная лягушка", "class": "A", "cands": ["m01707"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41299", "word": "кёлсюз3", "def1": "без озёр, безозёрный", "class": "B", "cands": ["k00344"], "homonym_of": ["кёлсюз1", "кёлсюз2"]}
+{"op": "new", "entry_id": "e_41300", "word": "кёмюрлю", "def1": "угленосный, богатый углём", "class": "B", "cands": ["k00346"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41301", "word": "кёпюрчюк", "def1": "мостик", "class": "B", "cands": ["m01710"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41302", "word": "кёргенлик", "def1": "подарок за смотрины", "class": "A", "cands": ["m01711"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41303", "word": "кёргюнчлюк", "def1": "подарок за смотрины", "class": "A", "cands": ["m01712"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41304", "word": "кёт агъач", "def1": "приклад", "class": "B", "cands": ["m01713"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41305", "word": "кётгут", "def1": "кетгут", "class": "B", "cands": ["m01714"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41306", "word": "лайпаз", "def1": "безвременник; безвременник осенний", "class": "A", "cands": ["k00352", "m01716"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41307", "word": "лама", "def1": "лама (животное)", "class": "B", "cands": ["m01720"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41308", "word": "лампочка", "def1": "лампочка", "class": "A", "cands": ["m01722"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41309", "word": "лаослу", "def1": "лаосцы", "class": "B", "cands": ["r00031"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41310", "word": "лейлек", "def1": "аист", "class": "A", "cands": ["m01729"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41311", "word": "локур", "def1": "сафлор красильный", "class": "A", "cands": ["m01736"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41312", "word": "маjар арба", "def1": "четырёхколёсная повозка", "class": "B", "cands": ["m01753"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41313", "word": "магал", "def1": "шакал", "class": "A", "cands": ["m01751"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41314", "word": "мазаллы гумулjукчу", "def1": "гигантский муравьед", "class": "B", "cands": ["m01754"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41315", "word": "макрурус", "def1": "макрурус (рыба)", "class": "B", "cands": ["m01764"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41316", "word": "мал губу", "def1": "клещ (скотный)", "class": "A", "cands": ["m01768"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41317", "word": "мамулес", "def1": "бегемот", "class": "B", "cands": ["m01780"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41318", "word": "мамыхты", "def1": "кладовая; перен. неволя", "class": "B", "cands": ["m01781"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41319", "word": "мане jиб", "def1": "длинный ремень", "class": "B", "cands": ["m01784"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41320", "word": "мартынгкал", "def1": "калмыцкий узел", "class": "B", "cands": ["m01798"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41321", "word": "махары", "def1": "конец, торец бревна", "class": "B", "cands": ["k00360"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41322", "word": "мачакъарс", "def1": "стрекоза", "class": "A", "cands": ["m01803"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41323", "word": "маячы", "def1": "хмель", "class": "B", "cands": ["m01805"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41324", "word": "мерген", "def1": "меткий стрелок", "class": "B", "cands": ["m01810"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41325", "word": "меркантилизм", "def1": "меркантилизм", "class": "B", "cands": ["m01811"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41326", "word": "мийиклиги-алашалыгъы", "def1": "размер по высоте", "class": "B", "cands": ["k00365"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41327", "word": "минjал", "def1": "хвоя", "class": "A", "cands": ["m01819"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41328", "word": "минг башы", "def1": "тысячник", "class": "B", "cands": ["m01818"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41329", "word": "мирзеу къамыjакъ", "def1": "амбарный жук", "class": "B", "cands": ["m01820"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41330", "word": "мирзеу кюе", "def1": "амбарная моль", "class": "B", "cands": ["m01821"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41331", "word": "мишаулулукъ", "def1": "апатия, безразличие", "class": "B", "cands": ["m01829"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41332", "word": "мойва", "def1": "мойва", "class": "B", "cands": ["m01831"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41333", "word": "музей-юй", "def1": "дом-музей", "class": "B", "cands": ["r00032"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41334", "word": "муруккуч", "def1": "запятая", "class": "B", "cands": ["r00033"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41335", "word": "мускус ёгюз неда къой-ёгюз", "def1": "овцебык", "class": "B", "cands": ["m01843"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41336", "word": "мушгери", "def1": "азалия", "class": "A", "cands": ["m01847"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41337", "word": "мыйыкълы кечеги биттиркоч", "def1": "усатая ночница", "class": "B", "cands": ["m01852"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41338", "word": "мыйыкълы кит", "def1": "усатый кит", "class": "B", "cands": ["m01853"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41339", "word": "мыйычыкъ", "def1": "мозжечок", "class": "B", "cands": ["m01855"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41340", "word": "мыккыланыу", "def1": "увядание, хирение", "class": "B", "cands": ["m01857"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41341", "word": "мырды къаншау", "def1": "пальчатокоренник пятнистый; ятрышник широколистный", "class": "A", "cands": ["m01861"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41342", "word": "мырды къундуз", "def1": "нутрия", "class": "A", "cands": ["m01864"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41343", "word": "мырды тал", "def1": "краснотал; ива трёхтычинковая", "class": "B", "cands": ["m01870", "u00650"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41344", "word": "мырды шкилди", "def1": "голубика (гонобобель); голубика", "class": "B", "cands": ["m01878", "u00655"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41345", "word": "мырсы", "def1": "кислый", "class": "B", "cands": ["k00374"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41346", "word": "мыртазакъ аскер", "def1": "княжеское войско", "class": "B", "cands": ["m01882"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41347", "word": "мюйюзбурун къамыjакъ", "def1": "жук-носорог", "class": "B", "cands": ["m01887"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41348", "word": "мёлек от", "def1": "дягиль лекарственный", "class": "A", "cands": ["m01892"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41349", "word": "мёлекей", "def1": "фиалка полевая", "class": "A", "cands": ["m01894"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41350", "word": "накъышлы jилян", "def1": "узорчатый полоз", "class": "B", "cands": ["m01900"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41351", "word": "налбурун биттиркоч", "def1": "подковонос (летучая мышь)", "class": "B", "cands": ["m01901"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41352", "word": "нарат чыгъанакъ", "def1": "сосна обыкновенная", "class": "B", "cands": ["m01905"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41353", "word": "науруз чечек", "def1": "первоцвет", "class": "B", "cands": ["m01915"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41354", "word": "науруз чичек", "def1": "первоцвет лекарственный", "class": "A", "cands": ["m01920"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41355", "word": "некях сын", "def1": "подарки жениха при помолвке", "class": "A", "cands": ["m01921"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41356", "word": "некях табакъ", "def1": "свадебный поднос с угощением", "class": "A", "cands": ["m01922"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41357", "word": "никарагуанлы", "def1": "никарагуанцы", "class": "B", "cands": ["r00034"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41358", "word": "нил сарыуек", "def1": "нильский крокодил", "class": "B", "cands": ["m01931"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41359", "word": "нитроглицерин", "def1": "нитроглицерин", "class": "B", "cands": ["r00035"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41360", "word": "обур суусар", "def1": "росомаха", "class": "A", "cands": ["m01941"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41361", "word": "озау", "def1": "состязание", "class": "B", "cands": ["m01944"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41362", "word": "озау сермеш", "def1": "турнир", "class": "B", "cands": ["m01945"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41363", "word": "окапи", "def1": "окапи", "class": "B", "cands": ["m01959"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41364", "word": "океан къалмар", "def1": "океанский кальмар", "class": "B", "cands": ["m01960"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41365", "word": "океан сельдь", "def1": "океаническая сельдь", "class": "B", "cands": ["m01961"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41366", "word": "океан чабакъ", "def1": "тунец", "class": "B", "cands": ["m01962"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41367", "word": "окълу кирпи", "def1": "дикобраз", "class": "A", "cands": ["m01966"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41368", "word": "оладийле", "def1": "оладьи", "class": "B", "cands": ["r00036"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41369", "word": "олукъ", "def1": "небольшая лодка", "class": "B", "cands": ["m01969"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41370", "word": "онгкёз", "def1": "камбала", "class": "B", "cands": ["m01971"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41371", "word": "орус мусхот", "def1": "горичник русский", "class": "B", "cands": ["m01985"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41372", "word": "от кели", "def1": "ступа для пороха", "class": "B", "cands": ["m01990"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41373", "word": "от къала", "def1": "пороховая башня", "class": "B", "cands": ["m01991"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41374", "word": "откъуйрукъ", "def1": "горихвостка", "class": "B", "cands": ["m01997"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41375", "word": "отлукъ таш", "def1": "кремень", "class": "B", "cands": ["m02000"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41376", "word": "оценка", "def1": "оценка, отметка", "class": "B", "cands": ["r00037"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41377", "word": "палестиналы", "def1": "палестинцы", "class": "B", "cands": ["r00038"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41378", "word": "палтус", "def1": "палтус", "class": "B", "cands": ["m02009"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41379", "word": "парпан", "def1": "колоквинт; колоцинт", "class": "B", "cands": ["m02014", "u00672"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41380", "word": "патчах питон", "def1": "королевский питон", "class": "B", "cands": ["m02023"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41381", "word": "пельмен", "def1": "пельмени", "class": "B", "cands": ["m02027"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41382", "word": "первенство", "def1": "первенство (спорт.)", "class": "B", "cands": ["r00040"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41383", "word": "пермяклы", "def1": "пермяки", "class": "B", "cands": ["r00041"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41384", "word": "пил таш макъа", "def1": "слоновая черепаха", "class": "B", "cands": ["m02034"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41385", "word": "плотва", "def1": "плотва", "class": "A", "cands": ["m02038"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41386", "word": "покъун", "def1": "козлёнок тура", "class": "A", "cands": ["m02046"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41387", "word": "полевод", "def1": "полевод", "class": "B", "cands": ["r00042"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41388", "word": "политеизм", "def1": "политеизм", "class": "B", "cands": ["m02051"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41389", "word": "полуфинал", "def1": "полуфинал", "class": "B", "cands": ["r00043"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41390", "word": "прjевальскийни аты", "def1": "лошадь Пржевальского", "class": "B", "cands": ["m02070"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41391", "word": "прейскурант", "def1": "прейскурант", "class": "B", "cands": ["r00044"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41392", "word": "пресс-атташе", "def1": "пресс-атташе", "class": "B", "cands": ["m02067"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41393", "word": "протекторат", "def1": "протекторат", "class": "B", "cands": ["m02077"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41394", "word": "публика", "def1": "публика", "class": "A", "cands": ["m02083"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41395", "word": "пуловер", "def1": "пуловер", "class": "B", "cands": ["r00045"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41396", "word": "радиочу", "def1": "радист", "class": "B", "cands": ["m02095"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41397", "word": "ракой", "def1": "енотовидная собака", "class": "B", "cands": ["m02100"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41398", "word": "ритуал", "def1": "ритуал", "class": "B", "cands": ["m02115"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41399", "word": "саамлы", "def1": "саамы", "class": "B", "cands": ["r00046"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41400", "word": "сабан ханс", "def1": "стальник пашенный; стальник полевой", "class": "A", "cands": ["m02127"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41401", "word": "сабан чыпчыкъ", "def1": "белая трясогузка; трясогузка", "class": "A", "cands": ["m02128"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41402", "word": "сабий-балий", "def1": "детвора, дети", "class": "A", "cands": ["m02129"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41403", "word": "сабур суусар", "def1": "соболь", "class": "B", "cands": ["m02131"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41404", "word": "сабыны башы", "def1": "навершие рукояти", "class": "B", "cands": ["m02133"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41405", "word": "сабыр от", "def1": "алоэ", "class": "A", "cands": ["m02134"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41406", "word": "садакъ къыл", "def1": "тетива лука; тетива", "class": "A", "cands": ["m02137"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41407", "word": "садакъ орун", "def1": "колчан", "class": "A", "cands": ["m02138"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41408", "word": "сазанакъ", "def1": "багульник", "class": "A", "cands": ["m02142"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41409", "word": "сакъаллы jерк", "def1": "ольха клейкая", "class": "A", "cands": ["m02144"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41410", "word": "сакъаллы къуш", "def1": "бородач (птица)", "class": "B", "cands": ["m02145"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41411", "word": "сал4", "def1": "плот (из бурдюков)", "class": "B", "cands": ["m02148"], "homonym_of": ["сал1", "сал2", "сал3"]}
+{"op": "new", "entry_id": "e_41412", "word": "саламандра", "def1": "саламандра", "class": "B", "cands": ["m02149"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41413", "word": "салим", "def1": "бессмертник песчаный; бессмертник", "class": "A", "cands": ["m02151"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41414", "word": "салма3", "def1": "кладбище (погост)", "class": "B", "cands": ["k00392"], "homonym_of": ["салма1", "салма2"]}
+{"op": "new", "entry_id": "e_41415", "word": "салмакълыкъ", "def1": "вес", "class": "B", "cands": ["m02152"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41416", "word": "салтанjая", "def1": "самострел, боевой лук", "class": "B", "cands": ["m02153"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41417", "word": "салунгу", "def1": "праща", "class": "B", "cands": ["m02154"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41418", "word": "салыб атыу", "def1": "вести прицельный огонь", "class": "B", "cands": ["m02155"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41419", "word": "салымчы2", "def1": "дружинник (древн.)", "class": "B", "cands": ["m02156"], "homonym_of": ["салымчы"]}
+{"op": "new", "entry_id": "e_41420", "word": "санjох уучу губу", "def1": "каёмчатый охотник (паук)", "class": "B", "cands": ["m02166"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41421", "word": "сангырау мурса", "def1": "яснотка белая; яснотка белая, глухая крапива", "class": "A", "cands": ["m02163"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41422", "word": "сангырау-тилсизлик", "def1": "глухонемота", "class": "B", "cands": ["k00394"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41423", "word": "сандал агъач", "def1": "сандаловое дерево", "class": "B", "cands": ["m02165", "u00691"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41424", "word": "сансабил", "def1": "имбирь", "class": "A", "cands": ["m02167"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41425", "word": "сант мурса", "def1": "яснотка белая, глухая крапива; яснотка белая", "class": "A", "cands": ["m02168", "u00693"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41426", "word": "санчгъакъ", "def1": "пика", "class": "B", "cands": ["m02169"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41427", "word": "сапран ханс", "def1": "зверобой продырявленный", "class": "B", "cands": ["m02170"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41428", "word": "сапын кырдык", "def1": "мыльнянка лекарственная", "class": "A", "cands": ["m02173"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41429", "word": "сапын ханс", "def1": "эспарцет; зорька обыкновенная", "class": "B", "cands": ["m02174", "u00695"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41430", "word": "сапыран макъа", "def1": "зелёная жаба", "class": "B", "cands": ["m02175"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41431", "word": "сапыран ханс", "def1": "зверобой продырявленный", "class": "A", "cands": ["m02176"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41432", "word": "сапыран чапыракъ", "def1": "шалфей лекарственный", "class": "A", "cands": ["m02177"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41433", "word": "сарайым", "def1": "служилый дворянин, гвардеец", "class": "B", "cands": ["m02178"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41434", "word": "сараспал", "def1": "ревень", "class": "B", "cands": ["k00396"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41435", "word": "сарбашлыкъ", "def1": "альбинизм", "class": "B", "cands": ["k00397"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41436", "word": "саргъалдакъ", "def1": "лютик", "class": "A", "cands": ["m02179"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41437", "word": "саргъылдым-къызыл", "def1": "оранжевый", "class": "B", "cands": ["r00047"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41438", "word": "сардина", "def1": "сардина", "class": "B", "cands": ["m02180"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41439", "word": "сары ауруу", "def1": "желтуха", "class": "A", "cands": ["m02183"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41440", "word": "сары барс", "def1": "пума", "class": "A", "cands": ["m02185"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41441", "word": "сары киштик аякъ", "def1": "бессмертник песчаный", "class": "B", "cands": ["m02195"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41442", "word": "сары киштикаякъ", "def1": "бессмертник песчаный", "class": "A", "cands": ["m02196"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41443", "word": "сары къурмачбаш ханс", "def1": "зверобой продырявленный", "class": "A", "cands": ["m02198", "u00714"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41444", "word": "сары къутукъ", "def1": "кубышка жёлтая", "class": "B", "cands": ["m02199", "u00715"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41445", "word": "сары садакъ", "def1": "вид лука", "class": "B", "cands": ["m02205"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41446", "word": "сары сыргъа", "def1": "первоцвет; первоцвет лекарственный", "class": "A", "cands": ["m02206", "u00724"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41447", "word": "сары тюйме ханс", "def1": "пижма обыкновенная", "class": "B", "cands": ["m02211"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41448", "word": "сары чибин", "def1": "оса", "class": "A", "cands": ["m02216"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41449", "word": "сары чибинчи", "def1": "осоед", "class": "B", "cands": ["m02217"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41450", "word": "сары чыгъана", "def1": "облепиха", "class": "A", "cands": ["m02220"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41451", "word": "сары чыгъанакъ", "def1": "облепиха", "class": "A", "cands": ["m02221"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41452", "word": "сары эрик", "def1": "алыча", "class": "A", "cands": ["m02226"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41453", "word": "сарыаякъ чаука", "def1": "альпийская галка", "class": "A", "cands": ["m02227"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41454", "word": "сарыбыдыр jилян", "def1": "желтобрюхий полоз", "class": "B", "cands": ["m02231"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41455", "word": "сарыбыдыр гургун", "def1": "желтопузик", "class": "B", "cands": ["m02230"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41456", "word": "сарыкъулакъ бычакъ", "def1": "вид сабли", "class": "B", "cands": ["m02234"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41457", "word": "сарымсах макъа", "def1": "чесночница обыкновенная", "class": "B", "cands": ["m02235"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41458", "word": "сарытюйме ханс", "def1": "пижма обыкновенная", "class": "A", "cands": ["m02238"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41459", "word": "сатанай сохан", "def1": "тюльпан", "class": "A", "cands": ["m02241"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41460", "word": "сатранч", "def1": "шахматы", "class": "B", "cands": ["r00049", "r00050"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41461", "word": "саф тутуу", "def1": "идти строем, цепью", "class": "B", "cands": ["m02244"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41462", "word": "сая", "def1": "колоть, вонзать", "class": "A", "cands": ["m02245"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41463", "word": "свиристель", "def1": "свиристель", "class": "B", "cands": ["m02246"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41464", "word": "себей ракой", "def1": "енот-полоскун", "class": "B", "cands": ["m02247"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41465", "word": "себей чабакъ", "def1": "брызгун (рыба)", "class": "B", "cands": ["m02248"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41466", "word": "себиучю", "def1": "сеялка", "class": "B", "cands": ["r00051"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41467", "word": "сегизjюзюнчю", "def1": "восьмисотый", "class": "A", "cands": ["m02252"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41468", "word": "сегизатар садакъ", "def1": "восьмистрельный лук", "class": "B", "cands": ["m02250"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41469", "word": "сезилирчалыкъ", "def1": "ощутимость, осязаемость", "class": "B", "cands": ["k00402"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41470", "word": "сексенчи", "def1": "восьмидесятый", "class": "B", "cands": ["m02253"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41471", "word": "селькуплу", "def1": "селькупы", "class": "B", "cands": ["r00052"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41472", "word": "семендер", "def1": "цитадель, главная крепость; саламандра", "class": "B", "cands": ["m02257"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41473", "word": "сенгилчек кёпюр", "def1": "верёвочный мост", "class": "B", "cands": ["m02261"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41474", "word": "сенеккъуйрукъ илячин", "def1": "вилохвостый коршун", "class": "B", "cands": ["m02264"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41475", "word": "сент-ментлик", "def1": "безразличие, апатия", "class": "B", "cands": ["k00403"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41476", "word": "сес2", "def1": "нерв", "class": "B", "cands": ["r00053"], "homonym_of": ["сес"]}
+{"op": "new", "entry_id": "e_41477", "word": "сибирткилик ханс", "def1": "полынь метельчатая", "class": "B", "cands": ["m02272"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41478", "word": "сибирь jур", "def1": "сибирская косуля", "class": "B", "cands": ["m02273"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41479", "word": "силегейлик", "def1": "усиленное слюнотечение", "class": "B", "cands": ["m02275"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41480", "word": "сима", "def1": "сима (рыба)", "class": "B", "cands": ["m02278"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41481", "word": "скумбрия", "def1": "скумбрия", "class": "B", "cands": ["m02284"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41482", "word": "скунс", "def1": "скунс", "class": "B", "cands": ["m02285"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41483", "word": "словенли", "def1": "словенцы", "class": "B", "cands": ["r00054"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41484", "word": "смарида", "def1": "смарида (рыба)", "class": "B", "cands": ["m02286"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41485", "word": "сноска", "def1": "сноска", "class": "B", "cands": ["r00055"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41486", "word": "сокъгъуч", "def1": "свистящий наконечник стрелы", "class": "B", "cands": ["m02289"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41487", "word": "сокъур саскы", "def1": "дождёвка, златоглазик", "class": "A", "cands": ["m02290"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41488", "word": "солагъайлыкъ", "def1": "леворукость", "class": "B", "cands": ["m02292"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41489", "word": "сослан чапыракъ", "def1": "бедренец камнеломка", "class": "A", "cands": ["m02295"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41490", "word": "стол ахчасы", "def1": "деньги на свадебные расходы", "class": "A", "cands": ["m02304"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41491", "word": "су ат", "def1": "место водопоя", "class": "B", "cands": ["k00405"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41492", "word": "суматра мюйюзбурун", "def1": "суматранский носорог", "class": "B", "cands": ["m02311"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41493", "word": "суу анасы мамметтир", "def1": "оляпка", "class": "A", "cands": ["m02314"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41494", "word": "суу бёрекле", "def1": "вареники", "class": "A", "cands": ["m02318"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41495", "word": "суу къуш", "def1": "пеликан", "class": "B", "cands": ["m02322"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41496", "word": "суу ушкок", "def1": "пневматическое ружьё", "class": "B", "cands": ["m02328"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41497", "word": "суу шибиjи", "def1": "горец перечный; горец перечный, водяной перец; водяной перец", "class": "A", "cands": ["m02336"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41498", "word": "суу шугут", "def1": "водяной уж", "class": "B", "cands": ["m02329"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41499", "word": "сууурулгъан бычакъ", "def1": "кривая сабля", "class": "B", "cands": ["m02334"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41500", "word": "сыбызгъы къаура", "def1": "дудник лесной; дудник", "class": "A", "cands": ["m02338"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41501", "word": "сызлыкъчыкъ", "def1": "полоска", "class": "B", "cands": ["m02341"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41502", "word": "сыйырылмазлыкъ", "def1": "неотъемлемый", "class": "B", "cands": ["k00412"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41503", "word": "сылгъан бычакъ", "def1": "кривой разделочный нож", "class": "B", "cands": ["m02345"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41504", "word": "сылтран", "def1": "чина лесная; чина (растение)", "class": "A", "cands": ["m02346"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41505", "word": "сын4", "def1": "послесвадебные дары невесте", "class": "A", "cands": ["m02347"], "homonym_of": ["сын1", "сын2", "сын3"]}
+{"op": "new", "entry_id": "e_41506", "word": "сынуучу веретеница", "def1": "ломкая веретеница", "class": "B", "cands": ["m02348"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41507", "word": "сынчыуукъ", "def1": "поползень", "class": "A", "cands": ["m02349"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41508", "word": "сырмачач", "def1": "альбинос", "class": "B", "cands": ["m02352"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41509", "word": "сырным", "def1": "меч, палаш", "class": "B", "cands": ["m02353"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41510", "word": "сю", "def1": "войско", "class": "B", "cands": ["m02356"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41511", "word": "сюлемен чабакъ", "def1": "лосось", "class": "B", "cands": ["m02359"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41512", "word": "сюлюг", "def1": "военный, воин", "class": "B", "cands": ["m02362"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41513", "word": "сюрюучю артмакъ", "def1": "пастушья сумка", "class": "A", "cands": ["m02365"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41514", "word": "сют башы къашыкъ", "def1": "ложка для снятия сливок", "class": "A", "cands": ["m02367"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41515", "word": "сютлю чыгъанакъ", "def1": "осот огородный", "class": "B", "cands": ["m02373"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41516", "word": "сюю", "def1": "войско", "class": "B", "cands": ["m02374"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41517", "word": "сёлешалмагъанлыкъ", "def1": "неспособность говорить, немота", "class": "B", "cands": ["k00418"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41518", "word": "таба гырjын", "def1": "чурек, печённый на сковороде", "class": "A", "cands": ["m02375"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41519", "word": "табасаранлы", "def1": "табасараны", "class": "B", "cands": ["r00056"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41520", "word": "табиб", "def1": "врач", "class": "B", "cands": ["m02376"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41521", "word": "табышлыкъ", "def1": "предприимчивость", "class": "B", "cands": ["m02377"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41522", "word": "табышма", "def1": "задача", "class": "B", "cands": ["m02378"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41523", "word": "тайм-аут", "def1": "тайм-аут", "class": "B", "cands": ["r00057"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41524", "word": "така балта", "def1": "плотницкий топор с плоской щекой", "class": "B", "cands": ["m02384"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41525", "word": "талакъ ауруу", "def1": "сибирская язва", "class": "A", "cands": ["m02387"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41526", "word": "талакъ чапыракъ", "def1": "шандра обыкновенная", "class": "A", "cands": ["m02389"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41527", "word": "талакъсызлыкъ", "def1": "отсутствие селезёнки", "class": "B", "cands": ["k00423"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41528", "word": "талгъанлыкъ", "def1": "усталость", "class": "A", "cands": ["m02391"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41529", "word": "талгъыр гургун", "def1": "полосатая ящерица", "class": "B", "cands": ["m02392"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41530", "word": "талкъы тал", "def1": "подвижная деталь кожемялки", "class": "A", "cands": ["m02393"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41531", "word": "талпан агъач", "def1": "чащоба, непроходимый лес", "class": "A", "cands": ["m02394"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41532", "word": "тамакъ ауруу", "def1": "ангина", "class": "A", "cands": ["m02396"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41533", "word": "тамакъ сюек", "def1": "кадык", "class": "A", "cands": ["m02397"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41534", "word": "тамгъалы буу", "def1": "пятнистый олень", "class": "B", "cands": ["m02402"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41535", "word": "тангла2", "def1": "встречать рассвет", "class": "B", "cands": ["m02408"], "homonym_of": ["тангла"]}
+{"op": "new", "entry_id": "e_41536", "word": "танкъы", "def1": "плёнка, корочка", "class": "B", "cands": ["m02411"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41537", "word": "таплыхан", "def1": "божья коровка", "class": "A", "cands": ["m02412"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41538", "word": "тар4", "def1": "тар (горный козёл)", "class": "B", "cands": ["m02414"], "homonym_of": ["тар1", "тар2", "тар3"]}
+{"op": "new", "entry_id": "e_41539", "word": "таракъ балта", "def1": "зубчатый топор", "class": "B", "cands": ["m02415"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41540", "word": "таракъ тюп", "def1": "очёски", "class": "A", "cands": ["m02416"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41541", "word": "тархун", "def1": "эстрагон", "class": "A", "cands": ["m02419"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41542", "word": "тат2", "def1": "таты (народ)", "class": "B", "cands": ["m02429"], "homonym_of": ["тат"]}
+{"op": "new", "entry_id": "e_41543", "word": "тати ушкок", "def1": "кремнёвое ружьё", "class": "B", "cands": ["m02428"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41544", "word": "татлытамыр мия", "def1": "солодка голая", "class": "A", "cands": ["m02434"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41545", "word": "татый", "def1": "пчелиное молочко", "class": "A", "cands": ["m02435"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41546", "word": "татыран ханс", "def1": "хрен", "class": "B", "cands": ["m02437"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41547", "word": "татыусуз ханс", "def1": "полынь горькая", "class": "A", "cands": ["m02439", "u00786"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41548", "word": "тау залыкъылды", "def1": "рододендрон кавказский", "class": "A", "cands": ["m02484"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41549", "word": "тау къумукъ", "def1": "аварец", "class": "A", "cands": ["m02443"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41550", "word": "тау къуш", "def1": "беркут, орёл", "class": "A", "cands": ["m02444"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41551", "word": "тау наныкъ", "def1": "дикая малина", "class": "A", "cands": ["m02446"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41552", "word": "тау чычхан", "def1": "снежная полёвка", "class": "A", "cands": ["m02450"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41553", "word": "тауболат", "def1": "эдельвейс; эдельвейс сибирский", "class": "B", "cands": ["m02452", "u00799"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41554", "word": "тауукъ бюртюк", "def1": "паслён чёрный", "class": "A", "cands": ["m02485"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41555", "word": "тауушла", "def1": "звучать", "class": "B", "cands": ["m02462"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41556", "word": "таучу", "def1": "егерь, горный стрелок", "class": "B", "cands": ["m02464"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41557", "word": "тахта бит", "def1": "постельный клоп", "class": "A", "cands": ["m02466"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41558", "word": "тахта кёгетле", "def1": "овощи", "class": "A", "cands": ["m02468"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41559", "word": "таш габу", "def1": "лишайник", "class": "A", "cands": ["m02470"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41560", "word": "таш макъа", "def1": "черепаха", "class": "A", "cands": ["m02471"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41561", "word": "таш ушкок", "def1": "кремнёвое ружьё", "class": "B", "cands": ["m02473"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41562", "word": "ташакъсызлыкъ", "def1": "отсутствие яичек", "class": "B", "cands": ["k00436"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41563", "word": "ташбаш чабакъ", "def1": "бычок (рыба)", "class": "B", "cands": ["m02474"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41564", "word": "ташгюл", "def1": "амарант, щирица", "class": "B", "cands": ["m02475"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41565", "word": "таякъ jесир", "def1": "палочный узел для пленного", "class": "B", "cands": ["m02482"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41566", "word": "таякъ бла байлау", "def1": "палочный узел для пленного", "class": "B", "cands": ["m02481"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41567", "word": "таянчакъ шинтик", "def1": "стул со спинкой; кресло", "class": "A", "cands": ["m02483"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41568", "word": "тебердичи", "def1": "житель Теберды, тебердинец", "class": "B", "cands": ["k00438"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41569", "word": "тейри jарыкъ", "def1": "заря", "class": "A", "cands": ["m02491"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41570", "word": "тели зыка", "def1": "желтушник седеющий; желтушник серый; глевик", "class": "A", "cands": ["m02500"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41571", "word": "тели зынтхы", "def1": "тимофеевка луговая; тимофеевка", "class": "A", "cands": ["m02501"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41572", "word": "тели мурса", "def1": "пустырник; вид крапивы", "class": "A", "cands": ["m02505"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41573", "word": "тели ханс", "def1": "белена (ядовитая трава)", "class": "A", "cands": ["m02506"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41574", "word": "тенгек сый", "def1": "приз победителю в стрельбе на свадьбе", "class": "A", "cands": ["m02509"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41575", "word": "тенгиз алабугъа", "def1": "морской окунь", "class": "B", "cands": ["m02510"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41576", "word": "тенгиз аслан", "def1": "сивуч; морской лев", "class": "B", "cands": ["m02512"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41577", "word": "тенгиз киштик", "def1": "морской котик", "class": "A", "cands": ["m02520"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41578", "word": "тенгиз къуш", "def1": "скопа", "class": "A", "cands": ["m02524"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41579", "word": "тенгиз леопард", "def1": "морской леопард", "class": "B", "cands": ["m02525"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41580", "word": "тенгирет", "def1": "сильно шатать; смутить", "class": "A", "cands": ["m02529"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41581", "word": "тепситюп", "def1": "объедки", "class": "A", "cands": ["m02534"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41582", "word": "терезечик", "def1": "окошко", "class": "B", "cands": ["m02536"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41583", "word": "терек макъа", "def1": "квакша", "class": "A", "cands": ["m02537"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41584", "word": "терек мыйыкълы чабакъ", "def1": "усач терский", "class": "B", "cands": ["m02538"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41585", "word": "терек пескарь", "def1": "пескарь терский", "class": "B", "cands": ["m02539"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41586", "word": "терек подуст", "def1": "подуст терский", "class": "B", "cands": ["m02540"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41587", "word": "теричик", "def1": "кожица", "class": "B", "cands": ["m02544"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41588", "word": "тешикчи губу", "def1": "воронковый паук", "class": "B", "cands": ["m02552"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41589", "word": "тибетли", "def1": "тибетец; тибетцы", "class": "B", "cands": ["m02555"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41590", "word": "тизгин атыу", "def1": "залповая стрельба, залп", "class": "B", "cands": ["m02556"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41591", "word": "тикрал", "def1": "едва, только что", "class": "B", "cands": ["m02564"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41592", "word": "тилче", "def1": "проказа, лепра", "class": "B", "cands": ["m02566"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41593", "word": "тип-тёпчек", "def1": "плоть", "class": "B", "cands": ["m02570"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41594", "word": "тишгел", "def1": "плетень", "class": "B", "cands": ["k00443"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41595", "word": "тишли кит", "def1": "зубатый кит", "class": "B", "cands": ["m02573"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41596", "word": "тобулгъу", "def1": "таволга", "class": "A", "cands": ["m02575"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41597", "word": "тобчукъ", "def1": "шарик", "class": "B", "cands": ["m02576"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41598", "word": "тогъайлы къурт", "def1": "кольчатый червь", "class": "B", "cands": ["m02579"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41599", "word": "той байракъ", "def1": "свадебный флаг", "class": "A", "cands": ["m02581"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41600", "word": "тойгъун2", "def1": "кречет", "class": "A", "cands": ["m02582"], "homonym_of": ["тойгъун"]}
+{"op": "new", "entry_id": "e_41601", "word": "тойча берю", "def1": "шакал", "class": "A", "cands": ["m02583"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41602", "word": "токъуш", "def1": "битва, сражение", "class": "B", "cands": ["m02587"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41603", "word": "толум2", "def1": "доспехи, снаряжение", "class": "B", "cands": ["m02588"], "homonym_of": ["толум"]}
+{"op": "new", "entry_id": "e_41604", "word": "тонгуз от", "def1": "рута душистая", "class": "A", "cands": ["m02590"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41605", "word": "тонгуз чыгъанакъ", "def1": "дурман обыкновенный", "class": "A", "cands": ["m02593"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41606", "word": "тонкъай", "def1": "опрокидываться, падать кувырком", "class": "A", "cands": ["m02594"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41607", "word": "тонкъу", "def1": "горб (верблюда)", "class": "B", "cands": ["m02595"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41608", "word": "тонкъулу", "def1": "горбатый", "class": "B", "cands": ["m02596"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41609", "word": "тор2", "def1": "сеть, тенёта", "class": "B", "cands": ["m02597"], "homonym_of": ["тор"]}
+{"op": "new", "entry_id": "e_41610", "word": "торий2", "def1": "верзила, дылда", "class": "B", "cands": ["m02598"], "homonym_of": ["торий"]}
+{"op": "new", "entry_id": "e_41611", "word": "тоуул", "def1": "барабан", "class": "B", "cands": ["m02600"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41612", "word": "тохтама", "def1": "стоянка, остановка", "class": "B", "cands": ["m02601"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41613", "word": "тошлакъ", "def1": "гриб", "class": "B", "cands": ["k00449"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41614", "word": "треугольник", "def1": "треугольник (чертёжный)", "class": "B", "cands": ["r00062"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41615", "word": "тугъ", "def1": "знамя, стяг", "class": "B", "cands": ["m02608"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41616", "word": "туз киштик", "def1": "лесной кот", "class": "A", "cands": ["m02609"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41617", "word": "тунец", "def1": "тунец", "class": "B", "cands": ["m02613"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41618", "word": "тургъакъ", "def1": "страж, часовой", "class": "A", "cands": ["m02619"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41619", "word": "турпан", "def1": "скат (рыба)", "class": "B", "cands": ["m02622"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41620", "word": "тутгъакъ", "def1": "конный дозор", "class": "B", "cands": ["m02627"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41621", "word": "тутуй", "def1": "попугай", "class": "A", "cands": ["m02629"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41622", "word": "тутуй къуш", "def1": "попугай", "class": "B", "cands": ["m02630"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41623", "word": "тылман", "def1": "болтушка, жидкая мазь", "class": "B", "cands": ["m02637"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41624", "word": "тынгылаууч", "def1": "стетоскоп, фонендоскоп", "class": "B", "cands": ["k00463"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41625", "word": "тынгылауучлукъ", "def1": "стетоскоп, фонендоскоп", "class": "B", "cands": ["k00464"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41626", "word": "тынчлыкълыкъ", "def1": "удобство", "class": "B", "cands": ["m02639"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41627", "word": "тырнакъсызлыкъ", "def1": "отсутствие ногтей", "class": "B", "cands": ["k00466"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41628", "word": "тырсул", "def1": "трезубец", "class": "B", "cands": ["m02643"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41629", "word": "тытыр эмен", "def1": "дуб известковый", "class": "A", "cands": ["m02645"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41630", "word": "тюк2", "def1": "знамя, бунчук", "class": "B", "cands": ["m02654"], "homonym_of": ["тюк"]}
+{"op": "new", "entry_id": "e_41631", "word": "тюккъанат биттиркоч", "def1": "шерстокрыл", "class": "B", "cands": ["m02655"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41632", "word": "тюклесин", "def1": "эхинококк", "class": "B", "cands": ["m02656"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41633", "word": "тюклю шаптал", "def1": "персик", "class": "A", "cands": ["m02663"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41634", "word": "тюлкю аякъ", "def1": "лапчатка прямостоячая; лапчатка прямостоячая, калган", "class": "A", "cands": ["m02665"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41635", "word": "тюнкесиз", "def1": "обессиленный, немощный", "class": "A", "cands": ["m02669"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41636", "word": "тюп юй", "def1": "нижний этаж", "class": "A", "cands": ["m02670"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41637", "word": "тюшлю", "def1": "сонный, связанный со сном", "class": "B", "cands": ["k00471"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41638", "word": "тёбен jан", "def1": "юбка", "class": "A", "cands": ["m02675"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41639", "word": "тёбен аякъгъа салыу", "def1": "ставить ружьё на предохранитель", "class": "B", "cands": ["m02674"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41640", "word": "тёгерек чыгъанакъ", "def1": "мордовник шароголовый; мордовник", "class": "A", "cands": ["m02676"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41641", "word": "тёгерекчик", "def1": "шарик", "class": "B", "cands": ["m02677"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41642", "word": "тёнке", "def1": "темя, макушка", "class": "B", "cands": ["r00063"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41643", "word": "тёрели дудакъ", "def1": "дрофа обыкновенная", "class": "B", "cands": ["m02680"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41644", "word": "тёрели лемур", "def1": "лемур обыкновенный", "class": "B", "cands": ["m02681"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41645", "word": "тёрели чаука", "def1": "галка", "class": "B", "cands": ["m02682"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41646", "word": "тёртгюл къаура", "def1": "пустырник; пустырник пятилопастный", "class": "B", "cands": ["m02683", "u00865"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41647", "word": "тёрткюл къаура", "def1": "пустырник", "class": "B", "cands": ["m02685"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41648", "word": "тёртызлыкъ jилян", "def1": "четырёхполосый полоз", "class": "B", "cands": ["m02687"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41649", "word": "угловой", "def1": "угловой (удар)", "class": "B", "cands": ["r00064"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41650", "word": "удэгейли", "def1": "удэгейцы", "class": "B", "cands": ["m02693"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41651", "word": "узгъатюй", "def1": "очищенное зерно", "class": "A", "cands": ["m02695"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41652", "word": "узунаякъ губу", "def1": "паук-сенокосец", "class": "A", "cands": ["m02698"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41653", "word": "укърукъ", "def1": "аркан", "class": "B", "cands": ["m02699"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41654", "word": "улан нёгер", "def1": "дружка жениха, шафер", "class": "A", "cands": ["m02700"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41655", "word": "уллу баклан", "def1": "большой баклан", "class": "B", "cands": ["m02702"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41656", "word": "уллу ит-тили чапыракъ", "def1": "подорожник большой", "class": "A", "cands": ["m02704"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41657", "word": "уллу кёк чыпчыкъ", "def1": "большая синица", "class": "B", "cands": ["m02708"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41658", "word": "уллу мант", "def1": "лопух большой; белокопытник", "class": "A", "cands": ["m02709"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41659", "word": "уллу сосланчапыракъ", "def1": "бедренец большой", "class": "A", "cands": ["m02711"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41660", "word": "уллукъулакъ уку", "def1": "ушастая сова", "class": "B", "cands": ["m02715"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41661", "word": "уллукъулакъ чапыракъ", "def1": "аронник пятнистый", "class": "A", "cands": ["m02716"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41662", "word": "уллулугъу-гитчелиги", "def1": "размер, величина", "class": "B", "cands": ["k00476"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41663", "word": "улун", "def1": "стрела без оперения", "class": "B", "cands": ["m02719"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41664", "word": "ун къамыjакъ", "def1": "мучной червь", "class": "B", "cands": ["m02721"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41665", "word": "унугъуулу", "def1": "подавленный, угнетённый", "class": "A", "cands": ["m02723"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41666", "word": "уран2", "def1": "боевой клич", "class": "A", "cands": ["m02725"], "homonym_of": ["уран"]}
+{"op": "new", "entry_id": "e_41667", "word": "урукъ", "def1": "верёвка, аркан", "class": "B", "cands": ["m02731"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41668", "word": "урум бабылаш", "def1": "римская ромашка; ромашка римская", "class": "B", "cands": ["m02732", "u00879"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41669", "word": "урунгу", "def1": "знамя", "class": "B", "cands": ["m02737"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41670", "word": "утилитаризм", "def1": "утилитаризм", "class": "B", "cands": ["m02741"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41671", "word": "уулу губу", "def1": "тарантул, ядовитый паук", "class": "B", "cands": ["m02747"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41672", "word": "уусуз", "def1": "неядовитый", "class": "B", "cands": ["k00481"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41673", "word": "уучу губу", "def1": "паук-охотник", "class": "B", "cands": ["m02750"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41674", "word": "уучу къуш", "def1": "беркут", "class": "A", "cands": ["m02751"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41675", "word": "учан", "def1": "двухпарусная лодка", "class": "B", "cands": ["m02752"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41676", "word": "учхаракъ", "def1": "скользкий", "class": "B", "cands": ["m02757"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41677", "word": "ушамагъанлыкъ", "def1": "неоднородность", "class": "B", "cands": ["m02758"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41678", "word": "ушамагъаплыкъ", "def1": "несходство, разнородность", "class": "B", "cands": ["k00484"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41679", "word": "фатар къытай тамыр", "def1": "каланхоэ перистое", "class": "B", "cands": ["m02764"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41680", "word": "фил къулакъ", "def1": "аронник; колоказия съедобная", "class": "B", "cands": ["m02767", "u00887"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41681", "word": "ханий от", "def1": "синяк обыкновенный", "class": "A", "cands": ["m02784"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41682", "word": "ханты", "def1": "ханты (народ)", "class": "A", "cands": ["r00067"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41683", "word": "хапизион", "def1": "халязион", "class": "B", "cands": ["m02790"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41684", "word": "харгар аскер", "def1": "народное ополчение", "class": "B", "cands": ["m02800"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41685", "word": "хардал", "def1": "горчица", "class": "A", "cands": ["m02801"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41686", "word": "харрала", "def1": "харры, мифические великаны", "class": "B", "cands": ["m02802"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41687", "word": "харягъа кириу", "def1": "броситься в рукопашную", "class": "B", "cands": ["m02803"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41688", "word": "хасхус", "def1": "небрежно, кое-как", "class": "B", "cands": ["m02804"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41689", "word": "хаугасин", "def1": "чабрец; тимьян узколистный; тимьян ползучий", "class": "A", "cands": ["m02806", "u00894"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41690", "word": "хаухазы", "def1": "чабрец", "class": "A", "cands": ["m02808"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41691", "word": "хогулт", "def1": "алыча", "class": "A", "cands": ["m02824"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41692", "word": "хомпутай", "def1": "боярышник", "class": "A", "cands": ["m02827"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41693", "word": "хоппак", "def1": "лилия кавказская", "class": "A", "cands": ["m02828"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41694", "word": "хуjу", "def1": "мучная подсыпка для теста", "class": "A", "cands": ["m02832"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41695", "word": "хумjу хычин", "def1": "хычин со свежим сыром", "class": "A", "cands": ["m02833"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41696", "word": "хурjук", "def1": "язычок мягкого нёба", "class": "B", "cands": ["m02835"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41697", "word": "хурjунлу jалман", "def1": "сумчатый тушканчик", "class": "B", "cands": ["m02844"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41698", "word": "хурjунлу бёрю", "def1": "сумчатый волк", "class": "B", "cands": ["m02843"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41699", "word": "хурмет къанга", "def1": "доска почёта", "class": "A", "cands": ["m02845"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41700", "word": "хурулдауукъ", "def1": "храп; храпун", "class": "B", "cands": ["k00493"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41701", "word": "хурулдауукъ макъа", "def1": "квакша", "class": "B", "cands": ["m02846"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41702", "word": "хыппилчик", "def1": "пузырёк", "class": "B", "cands": ["m02849"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41703", "word": "хырыулу", "def1": "слизистый", "class": "B", "cands": ["m02852"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41704", "word": "хычауман хычинле", "def1": "пироги в честь конца весенних работ", "class": "A", "cands": ["m02853"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41705", "word": "целакант", "def1": "целакант", "class": "B", "cands": ["m02857"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41706", "word": "чабакъ ёсдюрюучю", "def1": "рыбовод", "class": "A", "cands": ["m02863"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41707", "word": "чабдар", "def1": "клевер ползучий", "class": "A", "cands": ["m02864"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41708", "word": "чабхын ханс", "def1": "чабрец, тимьян ползучий", "class": "B", "cands": ["m02865"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41709", "word": "чагъый къамчи", "def1": "кнут", "class": "B", "cands": ["m02869"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41710", "word": "чакъын", "def1": "низкорослая лошадь", "class": "B", "cands": ["m02878"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41711", "word": "чалман юй", "def1": "плетёный дом", "class": "A", "cands": ["m02880"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41712", "word": "чалнан", "def1": "плетёная из прутьев постройка", "class": "A", "cands": ["m02881"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41713", "word": "чалыучу", "def1": "косилка", "class": "B", "cands": ["r00068"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41714", "word": "чанкъа", "def1": "ловушка (вид западни)", "class": "B", "cands": ["m02883"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41715", "word": "чарлакъ2", "def1": "чайка", "class": "A", "cands": ["m02887"], "homonym_of": ["чарлакъ"]}
+{"op": "new", "entry_id": "e_41716", "word": "чатхана", "def1": "уборная", "class": "B", "cands": ["m02893"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41717", "word": "чаууш", "def1": "десятник, младший командир", "class": "B", "cands": ["m02895"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41718", "word": "чаян", "def1": "скорпион", "class": "B", "cands": ["m02896"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41719", "word": "чегет тал", "def1": "осина", "class": "B", "cands": ["m02904", "u00914"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41720", "word": "чилийли", "def1": "чилийцы", "class": "B", "cands": ["r00069"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41721", "word": "чилим къоз", "def1": "водяной орех, чилим; чилим, водяной орех", "class": "B", "cands": ["m02919", "u00921"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41722", "word": "чиллебурун", "def1": "герань луговая; аистник; журавельник", "class": "A", "cands": ["m02920"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41723", "word": "чинар", "def1": "бук восточный", "class": "A", "cands": ["m02923"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41724", "word": "чирикли", "def1": "болотистое место", "class": "B", "cands": ["k00514"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41725", "word": "чолпу кюрек", "def1": "совковая лопата", "class": "B", "cands": ["m02926"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41726", "word": "чора", "def1": "дружинник", "class": "B", "cands": ["m02928"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41727", "word": "чорбат уку", "def1": "воробьиный сычик", "class": "B", "cands": ["m02929"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41728", "word": "чохбаш ханс", "def1": "кровохлёбка лекарственная; кровохлёбка", "class": "A", "cands": ["m02931"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41729", "word": "чур ат окъ", "def1": "лёгкая дальнобойная стрела", "class": "B", "cands": ["m02934"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41730", "word": "чыракъчыкъ", "def1": "лампочка", "class": "B", "cands": ["m02955"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41731", "word": "чыркъым", "def1": "недоразвитый", "class": "B", "cands": ["m02956"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41732", "word": "чырчачыкъ", "def1": "рюмка, чарочка", "class": "B", "cands": ["r00070"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41733", "word": "чырчыр", "def1": "засохший кустарник", "class": "B", "cands": ["k00539"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41734", "word": "чычханкъуйрукъ", "def1": "амарант, щирица; щирица хвостатая", "class": "B", "cands": ["k00540", "u00947"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41735", "word": "чычханкъулакъ", "def1": "незабудка; незабудка промежуточная; незабудка болотная", "class": "B", "cands": ["m02963", "u00948"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41736", "word": "чюгюндюр бычакъ", "def1": "садовый нож", "class": "B", "cands": ["m02965"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41737", "word": "чюйлюк", "def1": "конец тележной оси", "class": "B", "cands": ["k00542"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41738", "word": "шайтан чыгъанакъ", "def1": "золотистый чертополох; чертополох курчавый; чертополох поникающий", "class": "B", "cands": ["m02976", "u00956"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41739", "word": "шакъаякъ", "def1": "анемона, ветреница; прострел луговой", "class": "A", "cands": ["m02978", "u00961"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41740", "word": "шанбаргюл", "def1": "календула, ноготки; календула лекарственная", "class": "A", "cands": ["k00550", "m02986"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41741", "word": "шартсыз", "def1": "бессимптомный, скрытый", "class": "B", "cands": ["m02991"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41742", "word": "шаршам", "def1": "сурепица", "class": "B", "cands": ["m02992"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41743", "word": "шаушгют", "def1": "чёрная горная порода", "class": "B", "cands": ["m03000"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41744", "word": "шахбулут", "def1": "конский каштан", "class": "A", "cands": ["m03001"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41745", "word": "шедуга", "def1": "дикая черешня", "class": "A", "cands": ["m03004"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41746", "word": "шешаjух кит", "def1": "бутылконос (кит)", "class": "B", "cands": ["m03006"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41747", "word": "шибиjи дугъума", "def1": "мята перечная", "class": "B", "cands": ["m03007"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41748", "word": "шибиjили", "def1": "перченый", "class": "B", "cands": ["r00071"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41749", "word": "шимал буу", "def1": "северный олень", "class": "A", "cands": ["m03009"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41750", "word": "шимал кавказ уклейка", "def1": "уклейка северокавказская", "class": "B", "cands": ["m03010"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41751", "word": "шинjили акула", "def1": "колючая акула, катран", "class": "B", "cands": ["m03017"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41752", "word": "шлюпка", "def1": "шлюпка, лодка", "class": "B", "cands": ["r00072"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41753", "word": "шницель", "def1": "шницель", "class": "B", "cands": ["r00073"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41754", "word": "шокъашхи", "def1": "осока", "class": "A", "cands": ["m03019"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41755", "word": "шорлу", "def1": "шорец; шорцы; шорец", "class": "A", "cands": ["m03023", "r00074"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41756", "word": "шошла", "def1": "замедлять, утихомиривать", "class": "B", "cands": ["m03026"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41757", "word": "шубхалы", "def1": "сомнительный, подозрительный", "class": "B", "cands": ["m03027"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41758", "word": "шуртгу тал", "def1": "однолетний ивовый побег, лоза", "class": "A", "cands": ["m03028"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41759", "word": "шынтагъы", "def1": "пряжа из грубой шерсти", "class": "B", "cands": ["m03034"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41760", "word": "ызлыкълы бурундукъ", "def1": "полосатый бурундук", "class": "B", "cands": ["m03039"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41761", "word": "ызлыкълы сыртман", "def1": "полосатая гиена", "class": "B", "cands": ["m03040"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41762", "word": "ызчыкъ", "def1": "полоска, чёрточка", "class": "B", "cands": ["m03041"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41763", "word": "ылач", "def1": "кардамон", "class": "B", "cands": ["m03042", "u00975"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41764", "word": "ындыр той", "def1": "праздник молотьбы", "class": "A", "cands": ["m03044"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41765", "word": "ындырка", "def1": "пастушья сумка", "class": "A", "cands": ["m03045"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41766", "word": "ырахынлан", "def1": "недомогать, хворать", "class": "A", "cands": ["m03047"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41767", "word": "ышансыз", "def1": "бессимптомный, скрытый", "class": "B", "cands": ["m03054"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41768", "word": "ышыучу", "def1": "мочалка", "class": "B", "cands": ["r00075"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41769", "word": "эбзе балий", "def1": "черешня", "class": "B", "cands": ["m03059", "u00979"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41770", "word": "эгчи тал", "def1": "ива козья", "class": "A", "cands": ["m03068"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41771", "word": "эгчиаякъ", "def1": "бузина чёрная", "class": "A", "cands": ["m03069"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41772", "word": "эй-я", "def1": "неужели (межд.)", "class": "B", "cands": ["m03070"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41773", "word": "экиjан", "def1": "двухклинковый кинжал", "class": "B", "cands": ["m03077"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41774", "word": "экиjюзюнчю", "def1": "двухсотый", "class": "B", "cands": ["m03078"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41775", "word": "экитёшлю тюе", "def1": "двугорбый верблюд", "class": "A", "cands": ["m03081"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41776", "word": "экономия", "def1": "экономия", "class": "B", "cands": ["m03083"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41777", "word": "эксплуатация", "def1": "эксплуатация", "class": "B", "cands": ["m03085"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41778", "word": "элбрус jубуран", "def1": "эльбрусский суслик", "class": "B", "cands": ["m03089"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41779", "word": "электрлендириу", "def1": "электрификация", "class": "A", "cands": ["m03091"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41780", "word": "элеуюн", "def1": "спаржа; спаржа лекарственная", "class": "B", "cands": ["m03092", "u00985"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41781", "word": "элик", "def1": "косуля; мелкая антилопа; мелкая антилопа; косуля", "class": "A", "cands": ["m03093"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41782", "word": "эмизек", "def1": "грудное вскармливание", "class": "B", "cands": ["m03095"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41783", "word": "эмчекчик", "def1": "сосочек", "class": "B", "cands": ["m03097"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41784", "word": "эмчи", "def1": "врач, лекарь", "class": "B", "cands": ["r00076"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41785", "word": "эреjеб", "def1": "вид огнестрельного оружия", "class": "B", "cands": ["m03103"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41786", "word": "эримегенлик", "def1": "нерастворимость", "class": "B", "cands": ["k00578"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41787", "word": "эринмей-талмай", "def1": "неустанно, усердно", "class": "B", "cands": ["m03109"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41788", "word": "эркек-тиши", "def1": "половой", "class": "B", "cands": ["k00580"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41789", "word": "эркинле", "def1": "допускать, позволять", "class": "B", "cands": ["r00077"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41790", "word": "эркинсизлик", "def1": "бесправие; зависимость, несвобода", "class": "B", "cands": ["m03111"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41791", "word": "эрлен2", "def1": "возмужать", "class": "B", "cands": ["m03113"], "homonym_of": ["эрлен"]}
+{"op": "new", "entry_id": "e_41792", "word": "эрленген", "def1": "возмужалый", "class": "B", "cands": ["m03112"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41793", "word": "эррейчи", "def1": "дружинник", "class": "B", "cands": ["m03116"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41794", "word": "эрттеназы къ", "def1": "завтрак", "class": "A", "cands": ["m03117"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41795", "word": "эсдеги", "def1": "воспоминание, памятное", "class": "B", "cands": ["m03118"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41796", "word": "эскиси", "def1": "обух", "class": "B", "cands": ["m03120"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41797", "word": "эсленирчалыкъ", "def1": "заметность, ощутимость", "class": "B", "cands": ["k00584"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41798", "word": "эт ыргъакъ", "def1": "вилка для мяса из котла", "class": "A", "cands": ["m03124"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41799", "word": "эталыу", "def1": "способность что-либо сделать", "class": "B", "cands": ["k00585"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41800", "word": "эуюллю", "def1": "неприступный (о месте)", "class": "B", "cands": ["k00586"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41801", "word": "эчки аякъ", "def1": "подорожник средний; подорожник (вид)", "class": "A", "cands": ["m03128"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41802", "word": "эчки къулакъ", "def1": "козлятник восточный", "class": "B", "cands": ["m03130"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41803", "word": "эчки сийдик", "def1": "компонент для селитры (козья моча)", "class": "B", "cands": ["m03132"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41804", "word": "эчки ханс", "def1": "донник лекарственный; стальник", "class": "A", "cands": ["m03133"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41805", "word": "эчкиаякъ", "def1": "подорожник; подорожник большой; подорожник средний", "class": "A", "cands": ["m03134", "u00996"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41806", "word": "эшек гоккула", "def1": "гриб (общее название)", "class": "A", "cands": ["m03136"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41807", "word": "эшекмия", "def1": "дурман", "class": "A", "cands": ["m03141"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41808", "word": "эшикаллы", "def1": "преддверие, вестибюль", "class": "B", "cands": ["m03142"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41809", "word": "юзюлмей-бёлюнмей", "def1": "беспрерывный, непрерывно", "class": "B", "cands": ["m03145"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41810", "word": "юй байракъ", "def1": "семейный флаг", "class": "A", "cands": ["m03146"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41811", "word": "юй къарылгъач", "def1": "деревенская ласточка", "class": "B", "cands": ["m03148"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41812", "word": "юй чычхан", "def1": "домовая мышь", "class": "A", "cands": ["m03150"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41813", "word": "юйюг", "def1": "опаливать", "class": "A", "cands": ["m03152"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41814", "word": "юргюн", "def1": "актинидия", "class": "A", "cands": ["m03164"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41815", "word": "юч бетли дух ханс", "def1": "фиалка трёхцветная, анютины глазки", "class": "B", "cands": ["m03169"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41816", "word": "юч тюрсюнлю кечеги биттиркоч", "def1": "трёхцветная ночница", "class": "B", "cands": ["m03170"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41817", "word": "юч чапыракъ", "def1": "клевер луговой", "class": "B", "cands": ["m03171"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41818", "word": "юч чапыракъ суу ханс", "def1": "вахта трёхлистная", "class": "B", "cands": ["m03172"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41819", "word": "юч-бетли дух-ханс", "def1": "фиалка трёхцветная", "class": "A", "cands": ["m03173"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41820", "word": "ючjюзюнчю", "def1": "трёхсотый", "class": "B", "cands": ["m03174"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41821", "word": "ючучар садакъ", "def1": "трёхстрельный лук", "class": "B", "cands": ["m03185"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41822", "word": "юшча", "def1": "клевер", "class": "A", "cands": ["m03187"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41823", "word": "ядросуз", "def1": "безъядерный", "class": "B", "cands": ["m03188"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41824", "word": "ёгюзтил", "def1": "воловик (растение); огуречная трава; синяк обыкновенный", "class": "B", "cands": ["m03197", "u01005"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41825", "word": "ёзгентинде", "def1": "в составе (чего)", "class": "B", "cands": ["m03198"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41826", "word": "ёзекчик", "def1": "ядрышко", "class": "B", "cands": ["m03199"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41827", "word": "ёзен талгъыр jилян", "def1": "степная гадюка", "class": "B", "cands": ["m03200"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41828", "word": "ёзен тапир", "def1": "степной тапир", "class": "B", "cands": ["m03201"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41829", "word": "ёзенги айыл", "def1": "путлище", "class": "B", "cands": ["m03202"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41830", "word": "ёмюрот", "def1": "алоэ", "class": "A", "cands": ["m03208"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41831", "word": "ёпке ханс", "def1": "медуница лекарственная", "class": "A", "cands": ["m03210"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41832", "word": "ёткюр кюндюш", "def1": "горечавка жёлтая", "class": "B", "cands": ["m03220"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41833", "word": "ётюрюк алтын чач", "def1": "крестовник широколистный", "class": "B", "cands": ["m03221"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41834", "word": "ётюрюк къой jилян", "def1": "ложный уж", "class": "B", "cands": ["m03227"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41835", "word": "ёхтемгюр", "def1": "смелый, решительный", "class": "B", "cands": ["m03231"], "homonym_of": []}
+{"op": "new", "entry_id": "e_41836", "word": "ёчюнген", "def1": "злобный, мстительный", "class": "B", "cands": ["m03233"], "homonym_of": []}
+{"op": "sense", "entry_id": "e_01702", "word": "адеблик", "ru": "умеренность, воздержанность", "cand": "k00009", "class": "B"}
+{"op": "sense", "entry_id": "e_04346", "word": "ауруусузлукъ", "ru": "безболезненность", "cand": "k00046", "class": "B"}
+{"op": "sense", "entry_id": "e_04721", "word": "ашалыу1", "ru": "коррозия, разъедание", "cand": "k00052", "class": "B"}
+{"op": "sense", "entry_id": "e_13567", "word": "ишхилди", "ru": "можжевельник", "cand": "k00233", "class": "B"}
+{"op": "sense", "entry_id": "e_15790", "word": "къайракълыкъ", "ru": "точильный камень, материал для брусков", "cand": "k00259", "class": "B"}
+{"op": "sense", "entry_id": "e_16752", "word": "къатлау", "ru": "пласт, пластина, слой", "cand": "k00285", "class": "B"}
+{"op": "sense", "entry_id": "e_19491", "word": "кёз", "ru": "родник, источник", "cand": "k00343", "class": "B"}
+{"op": "sense", "entry_id": "e_21766", "word": "мырдылыкъ", "ru": "сырость, влажность", "cand": "k00373", "class": "B"}
+{"op": "sense", "entry_id": "e_22155", "word": "нафыс", "ru": "сперма, семенная жидкость", "cand": "k00379", "class": "B"}
+{"op": "sense", "entry_id": "e_23298", "word": "отлу", "ru": "травянистый, богатый травой", "cand": "k00384", "class": "B"}
+{"op": "sense", "entry_id": "e_25453", "word": "сарыубек", "ru": "дракон, сказочное чудовище", "cand": "k00399", "class": "B"}
+{"op": "sense", "entry_id": "e_26241", "word": "сингдиртиу", "ru": "усвоение, ассимиляция", "cand": "k00404", "class": "B"}
+{"op": "sense", "entry_id": "e_28805", "word": "тамгъалы", "ru": "пятнистый", "cand": "k00425", "class": "B"}
+{"op": "sense", "entry_id": "e_31278", "word": "тузлукъ", "ru": "солонец, солёный источник", "cand": "k00453", "class": "B"}
+{"op": "sense", "entry_id": "e_33159", "word": "уруучу", "ru": "загон для скота", "cand": "k00479", "class": "B"}
+{"op": "sense", "entry_id": "e_34667", "word": "хуру", "ru": "каменная осыпь", "cand": "k00492", "class": "B"}
+{"op": "sense", "entry_id": "e_35798", "word": "чирик1", "ru": "болотистый (о местности)", "cand": "k00513", "class": "B"}
+{"op": "sense", "entry_id": "e_36167", "word": "чыгъыш2", "ru": "подъём в гору", "cand": "k00529", "class": "B"}
+{"op": "sense", "entry_id": "e_37195", "word": "шхылды", "ru": "можжевельник; брусника", "cand": "k00561", "class": "B"}
+{"op": "sense", "entry_id": "e_37578", "word": "ыстым", "ru": "родничок (у младенца)", "cand": "k00570", "class": "B"}
+{"op": "sense", "entry_id": "e_01616", "word": "агъач1", "ru": "кавказский тетерев", "cand": "m00024", "class": "A"}
+{"op": "sense", "entry_id": "e_01661", "word": "адай", "ru": "алтей лекарственный; алтей", "cand": "m00032", "class": "A"}
+{"op": "sense", "entry_id": "e_01736", "word": "адетли1", "ru": "обычный, привычный; традиционный, обычный", "cand": "m00037", "class": "A"}
+{"op": "sense", "entry_id": "e_02080", "word": "айгъырлыкъ", "ru": "жеребец-производитель", "cand": "m00055", "class": "A"}
+{"op": "sense", "entry_id": "e_02333", "word": "айырыучу", "ru": "разделитель, сепаратор", "cand": "m00066", "class": "B"}
+{"op": "sense", "entry_id": "e_02345", "word": "айютабан", "ru": "борец, аконит; аконит; аконит (растение)", "cand": "m00080", "class": "A"}
+{"op": "sense", "entry_id": "e_02362", "word": "акка", "ru": "обращение старшего к девочке", "cand": "m00082", "class": "B"}
+{"op": "sense", "entry_id": "e_02495", "word": "акъсат", "ru": "расстраивать, подрывать (дело)", "cand": "m00150", "class": "A"}
+{"op": "sense", "entry_id": "e_02515", "word": "акътуякъ", "ru": "белокопытник; белокопытник (растение)", "cand": "m00156", "class": "A"}
+{"op": "sense", "entry_id": "e_02956", "word": "алтыхыр", "ru": "нарезное ружьё, винтовка", "cand": "m00201", "class": "B"}
+{"op": "sense", "entry_id": "e_03587", "word": "ариулаучу", "ru": "чистотел", "cand": "m00260", "class": "A"}
+{"op": "sense", "entry_id": "e_03685", "word": "арслан", "ru": "леопард", "cand": "m00265", "class": "A"}
+{"op": "sense", "entry_id": "e_04190", "word": "атчы", "ru": "ординарец", "cand": "m00288", "class": "B"}
+{"op": "sense", "entry_id": "e_04344", "word": "ауруусуз", "ru": "безболезненный", "cand": "m00295", "class": "B"}
+{"op": "sense", "entry_id": "e_04751", "word": "ашау-ичиу", "ru": "еда, приём пищи", "cand": "m00316", "class": "B"}
+{"op": "sense", "entry_id": "e_05042", "word": "багъындырыу", "ru": "внушение надежды", "cand": "m00330", "class": "B"}
+{"op": "sense", "entry_id": "e_05044", "word": "багъыныу", "ru": "надежда, упование", "cand": "m00331", "class": "B"}
+{"op": "sense", "entry_id": "e_05048", "word": "багъырбаш", "ru": "уж", "cand": "m00332", "class": "A"}
+{"op": "sense", "entry_id": "e_05159", "word": "байкъуш", "ru": "филин; сипуха (сова); сова, сипуха", "cand": "m00352", "class": "A"}
+{"op": "sense", "entry_id": "e_05312", "word": "балдыргъан", "ru": "дягиль; борщевик; дудник, дягиль", "cand": "m00382", "class": "A"}
+{"op": "sense", "entry_id": "e_06253", "word": "билдириучю", "ru": "показатель, индикатор", "cand": "m00447", "class": "B"}
+{"op": "sense", "entry_id": "e_06750", "word": "болсун", "ru": "-угодно (ким болсун — кто угодно)", "cand": "m00484", "class": "B"}
+{"op": "sense", "entry_id": "e_40046", "word": "бусхул2", "ru": "пелёнка", "cand": "m00522", "class": "A"}
+{"op": "sense", "entry_id": "e_07429", "word": "бууунлукъ", "ru": "наручи, защита запястий", "cand": "m00528", "class": "B"}
+{"op": "sense", "entry_id": "e_07722", "word": "бюрче", "ru": "тмин; клоп", "cand": "m00545", "class": "B"}
+{"op": "sense", "entry_id": "e_08421", "word": "гедигин", "ru": "анис", "cand": "m00594", "class": "A"}
+{"op": "sense", "entry_id": "e_09347", "word": "гёзетчи", "ru": "караульный, часовой; сторож, караульщик", "cand": "m00694", "class": "A"}
+{"op": "sense", "entry_id": "e_14745", "word": "киштик", "ru": "лесной кот; выдра; бобр; хорёк", "cand": "m00739", "class": "B"}
+{"op": "sense", "entry_id": "e_11498", "word": "jаракъ1", "ru": "хилый, тонкий, нежный", "cand": "m00772", "class": "B"}
+{"op": "sense", "entry_id": "e_00466", "word": "jасау1", "ru": "вывешивание родовых знамён", "cand": "m00778", "class": "B"}
+{"op": "sense", "entry_id": "e_00564", "word": "jая1", "ru": "связка (анат.)", "cand": "m00794", "class": "B"}
+{"op": "sense", "entry_id": "e_00745", "word": "jизги1", "ru": "едкий, резкий (на вкус)", "cand": "m00834", "class": "B"}
+{"op": "sense", "entry_id": "e_00779", "word": "jити1", "ru": "лезвие, остриё", "cand": "m00839", "class": "B"}
+{"op": "sense", "entry_id": "e_01087", "word": "jыгырык1", "ru": "лебёдка, ворот", "cand": "m00856", "class": "B"}
+{"op": "sense", "entry_id": "e_01155", "word": "jылан", "ru": "очиток едкий; душица", "cand": "m00861", "class": "A"}
+{"op": "sense", "entry_id": "e_01253", "word": "jюзjыллыкъ1", "ru": "алоэ (столетник)", "cand": "m00877", "class": "B"}
+{"op": "sense", "entry_id": "e_10855", "word": "дорбасын", "ru": "метательное орудие, катапульта", "cand": "m00905", "class": "B"}
+{"op": "sense", "entry_id": "e_10857", "word": "дорбункъул", "ru": "дрозд; летучая мышь", "cand": "m00907", "class": "A"}
+{"op": "sense", "entry_id": "e_00024", "word": "jабышмакъ1", "ru": "слизень", "cand": "m00929", "class": "B"}
+{"op": "sense", "entry_id": "e_00224", "word": "jалпакъ", "ru": "мелкий, неглубокий; плоский", "cand": "m00933", "class": "B"}
+{"op": "sense", "entry_id": "e_11986", "word": "jылмы", "ru": "сосновая поросль", "cand": "m00972", "class": "A"}
+{"op": "sense", "entry_id": "e_16142", "word": "къамыжакъ", "ru": "жук-бронзовка", "cand": "m00975", "class": "B"}
+{"op": "sense", "entry_id": "e_39849", "word": "заба1", "ru": "мох", "cand": "m00982", "class": "A"}
+{"op": "sense", "entry_id": "e_12545", "word": "зыка", "ru": "свербига", "cand": "m01007", "class": "A"}
+{"op": "sense", "entry_id": "e_12677", "word": "иги2", "ru": "конечно, а как же", "cand": "m01014", "class": "A"}
+{"op": "sense", "entry_id": "e_12868", "word": "ийисли", "ru": "вех ядовитый (растение)", "cand": "m01023", "class": "B"}
+{"op": "sense", "entry_id": "e_13051", "word": "илишан1", "ru": "расстрелять (илишаннга сал)", "cand": "m01042", "class": "A"}
+{"op": "sense", "entry_id": "e_39510", "word": "ёрме", "ru": "плеть, нагайка", "cand": "m01101", "class": "A"}
+{"op": "sense", "entry_id": "e_13940", "word": "кез", "ru": "хвостовая часть стрелы", "cand": "m01145", "class": "B"}
+{"op": "sense", "entry_id": "e_14147", "word": "кендир", "ru": "кендырь", "cand": "m01163", "class": "A"}
+{"op": "sense", "entry_id": "e_14817", "word": "кокайчыкъ1", "ru": "лапчатка весенняя", "cand": "m01236", "class": "A"}
+{"op": "sense", "entry_id": "e_16221", "word": "къанджыгъа", "ru": "тороки (ремешки у седла)", "cand": "m01315", "class": "A"}
+{"op": "sense", "entry_id": "e_16336", "word": "къаптал", "ru": "женское платье", "cand": "m01325", "class": "A"}
+{"op": "sense", "entry_id": "e_16416", "word": "къарамыйыкъ", "ru": "паслён чёрный", "cand": "m01412", "class": "A"}
+{"op": "sense", "entry_id": "e_16462", "word": "къараханс", "ru": "бодяк; медуница", "cand": "m01416", "class": "A"}
+{"op": "sense", "entry_id": "e_16913", "word": "къахауа", "ru": "кофейное дерево; кофе", "cand": "m01450", "class": "B"}
+{"op": "sense", "entry_id": "e_16933", "word": "къачхылыкъ", "ru": "безвременник", "cand": "m01452", "class": "B"}
+{"op": "sense", "entry_id": "e_17453", "word": "къошхасалмаз", "ru": "крушина ломкая", "cand": "m01507", "class": "B"}
+{"op": "sense", "entry_id": "e_17472", "word": "къоянкъулакъ", "ru": "ландыш майский; ландыш; дряква (растение)", "cand": "m01509", "class": "A"}
+{"op": "sense", "entry_id": "e_17502", "word": "къудас", "ru": "ковыль", "cand": "m01512", "class": "A"}
+{"op": "sense", "entry_id": "e_17547", "word": "къулакъ1", "ru": "боковые кожаные щитки", "cand": "m01519", "class": "B"}
+{"op": "sense", "entry_id": "e_18112", "word": "къушкъонмаз", "ru": "крушина ломкая; таволга", "cand": "m01561", "class": "B"}
+{"op": "sense", "entry_id": "e_23260", "word": "от4", "ru": "наперстянка", "cand": "m01590", "class": "B"}
+{"op": "sense", "entry_id": "e_18544", "word": "къылыкълы", "ru": "нравственный, благонравный", "cand": "m01612", "class": "B"}
+{"op": "sense", "entry_id": "e_18586", "word": "къымса", "ru": "позолота", "cand": "m01615", "class": "B"}
+{"op": "sense", "entry_id": "e_18689", "word": "къыргъый", "ru": "чибис", "cand": "m01620", "class": "A"}
+{"op": "sense", "entry_id": "e_18692", "word": "къыргъыч", "ru": "тёрка", "cand": "m01621", "class": "A"}
+{"op": "sense", "entry_id": "e_18741", "word": "къыртчыгъа", "ru": "сокол", "cand": "m01627", "class": "A"}
+{"op": "sense", "entry_id": "e_18823", "word": "къысха1", "ru": "полушубок", "cand": "m01638", "class": "B"}
+{"op": "sense", "entry_id": "e_19095", "word": "кюбетюб", "ru": "поддоспешник, подкольчужник", "cand": "m01644", "class": "B"}
+{"op": "sense", "entry_id": "e_19467", "word": "кёгала", "ru": "лаванда; лаванда (растение)", "cand": "m01666", "class": "A"}
+{"op": "sense", "entry_id": "e_19591", "word": "кёлден1", "ru": "искренне, от души", "cand": "m01708", "class": "B"}
+{"op": "sense", "entry_id": "e_19937", "word": "лапча", "ru": "голомень, плоская сторона клинка", "cand": "m01724", "class": "B"}
+{"op": "sense", "entry_id": "e_20208", "word": "лячин", "ru": "ястреб", "cand": "m01749", "class": "A"}
+{"op": "sense", "entry_id": "e_20431", "word": "мамметтир", "ru": "оляпка", "cand": "m01776", "class": "A"}
+{"op": "sense", "entry_id": "e_21642", "word": "мыга", "ru": "коростель; вальдшнеп", "cand": "m01848", "class": "A"}
+{"op": "sense", "entry_id": "e_21758", "word": "мырды2", "ru": "отава", "cand": "m01859", "class": "A"}
+{"op": "sense", "entry_id": "e_21780", "word": "мырхык", "ru": "липучка (растение)", "cand": "m01883", "class": "A"}
+{"op": "sense", "entry_id": "e_22379", "word": "ныгъыш", "ru": "место сбора стариков в ауле", "cand": "m01937", "class": "A"}
+{"op": "sense", "entry_id": "e_39773", "word": "ойт-ойт", "ru": "возглас удивления", "cand": "m01954", "class": "A"}
+{"op": "sense", "entry_id": "e_22802", "word": "олтан", "ru": "боковая доска ленчика седла", "cand": "m01968", "class": "B"}
+{"op": "sense", "entry_id": "e_22900", "word": "онгла", "ru": "налаживать, чинить", "cand": "m01972", "class": "B"}
+{"op": "sense", "entry_id": "e_23299", "word": "отлукъ", "ru": "селитра (для пороха)", "cand": "m01999", "class": "B"}
+{"op": "sense", "entry_id": "e_23471", "word": "палахлы", "ru": "пагубный, гибельный", "cand": "m02007", "class": "B"}
+{"op": "sense", "entry_id": "e_24767", "word": "сабалыкъ", "ru": "бузина чёрная; бузина", "cand": "m02125", "class": "A"}
+{"op": "sense", "entry_id": "e_24993", "word": "сакълан", "ru": "ожидаться", "cand": "m02147", "class": "B"}
+{"op": "sense", "entry_id": "e_25114", "word": "салыу", "ru": "расстрел", "cand": "m02157", "class": "B"}
+{"op": "sense", "entry_id": "e_25450", "word": "сарытамыр", "ru": "гидрастис канадский; куркума", "cand": "m02208", "class": "A"}
+{"op": "sense", "entry_id": "e_25453", "word": "сарыубек", "ru": "дракон (в эпосе)", "cand": "m02239", "class": "B"}
+{"op": "sense", "entry_id": "e_25990", "word": "серил1", "ru": "кокетничать; хвастаться", "cand": "m02267", "class": "A"}
+{"op": "sense", "entry_id": "e_26123", "word": "сибирткилик", "ru": "полынь горькая", "cand": "m02271", "class": "A"}
+{"op": "sense", "entry_id": "e_27014", "word": "субайлан", "ru": "наряжаться", "cand": "m02305", "class": "A"}
+{"op": "sense", "entry_id": "e_03162", "word": "ана", "ru": "ламантин", "cand": "m02313", "class": "B"}
+{"op": "sense", "entry_id": "e_27341", "word": "сыбызгъылыкъ", "ru": "дудник лесной; дудник лесной (растение)", "cand": "m02339", "class": "A"}
+{"op": "sense", "entry_id": "e_28746", "word": "тамакълыкъ", "ru": "обоймица ножен; подбородник (шлема)", "cand": "m02398", "class": "B"}
+{"op": "sense", "entry_id": "e_28865", "word": "тамырчыкъ", "ru": "корешок (нерва, зуба)", "cand": "m02405", "class": "B"}
+{"op": "sense", "entry_id": "e_29200", "word": "тат1", "ru": "есть, кушать", "cand": "m02424", "class": "A"}
+{"op": "sense", "entry_id": "e_29231", "word": "татлытамыр", "ru": "солодка", "cand": "m02432", "class": "A"}
+{"op": "sense", "entry_id": "e_29299", "word": "таурух", "ru": "огласка (таурух эт — разглашать)", "cand": "m02455", "class": "A"}
+{"op": "sense", "entry_id": "e_29329", "word": "тауусум", "ru": "соглашение, договорённость", "cand": "m02461", "class": "A"}
+{"op": "sense", "entry_id": "e_29921", "word": "терк2", "ru": "часто, то и дело", "cand": "m02546", "class": "B"}
+{"op": "sense", "entry_id": "e_31711", "word": "тыйын1", "ru": "соня (зверёк)", "cand": "m02561", "class": "A"}
+{"op": "sense", "entry_id": "e_30543", "word": "тишли", "ru": "зубатка (рыба)", "cand": "m02574", "class": "B"}
+{"op": "sense", "entry_id": "e_31402", "word": "тура", "ru": "крепость, башня (уст.)", "cand": "m02617", "class": "B"}
+{"op": "sense", "entry_id": "e_31513", "word": "тутуучу", "ru": "держатель; пинцет", "cand": "m02631", "class": "B"}
+{"op": "sense", "entry_id": "e_32073", "word": "тыякъ", "ru": "луч (солнца)", "cand": "m02647", "class": "B"}
+{"op": "sense", "entry_id": "e_32310", "word": "тюлкюкъуйрукъ", "ru": "тысячелистник; порода овец с длинным курдюком", "cand": "m02666", "class": "A"}
+{"op": "sense", "entry_id": "e_32319", "word": "тюмен", "ru": "тьма, войско в 10 000 (ист.)", "cand": "m02668", "class": "B"}
+{"op": "sense", "entry_id": "e_32703", "word": "тёш3", "ru": "вид шашлыка", "cand": "m02688", "class": "A"}
+{"op": "sense", "entry_id": "e_32931", "word": "улоу", "ru": "вьючное животное", "cand": "m02718", "class": "A"}
+{"op": "sense", "entry_id": "e_34249", "word": "хара1", "ru": "атака, клич «в атаку!»", "cand": "m02791", "class": "B"}
+{"op": "sense", "entry_id": "e_35023", "word": "чабакъ", "ru": "сом; кубанская форель", "cand": "m02797", "class": "A"}
+{"op": "sense", "entry_id": "e_34928", "word": "хырыу", "ru": "слизь; мокрота", "cand": "m02851", "class": "B"}
+{"op": "sense", "entry_id": "e_35054", "word": "чабыш", "ru": "бег, бега (состязание); бег, состязание в беге", "cand": "m02868", "class": "A"}
+{"op": "sense", "entry_id": "e_35285", "word": "чалы", "ru": "плетёная постройка (кошара)", "cand": "m02882", "class": "A"}
+{"op": "sense", "entry_id": "e_35388", "word": "чапхын", "ru": "чабрец; мигрень", "cand": "m02884", "class": "B"}
+{"op": "sense", "entry_id": "e_35394", "word": "чапыракъ", "ru": "с эт: распускаться, зеленеть", "cand": "m02885", "class": "A"}
+{"op": "sense", "entry_id": "e_35418", "word": "чардакъ", "ru": "потолок", "cand": "m02886", "class": "A"}
+{"op": "sense", "entry_id": "e_35435", "word": "чарлау", "ru": "осечка (ружья)", "cand": "m02889", "class": "B"}
+{"op": "sense", "entry_id": "e_36288", "word": "чынты1", "ru": "настоящий, истинный", "cand": "m02950", "class": "B"}
+{"op": "sense", "entry_id": "e_36535", "word": "чёпле", "ru": "лузгать семечки", "cand": "m02969", "class": "A"}
+{"op": "sense", "entry_id": "e_37317", "word": "шытылы", "ru": "неряшливый", "cand": "m03036", "class": "A"}
+{"op": "sense", "entry_id": "e_37438", "word": "ылышык", "ru": "щука", "cand": "m03043", "class": "A"}
+{"op": "sense", "entry_id": "e_37529", "word": "ырнык", "ru": "прошлогодний", "cand": "m03049", "class": "A"}
+{"op": "sense", "entry_id": "e_37699", "word": "ышхылды", "ru": "вереск", "cand": "m03058", "class": "A"}
+{"op": "sense", "entry_id": "e_38076", "word": "элкъыргъан", "ru": "крушина ломкая", "cand": "m03094", "class": "B"}
+{"op": "sense", "entry_id": "e_38271", "word": "энчилен", "ru": "выделяться, блистать", "cand": "m03099", "class": "B"}
+{"op": "sense", "entry_id": "e_38371", "word": "эритме", "ru": "раствор", "cand": "m03110", "class": "B"}
+{"op": "sense", "entry_id": "e_36128", "word": "чыгъана", "ru": "синеголовник; череда; осот полевой", "cand": "m03140", "class": "A"}
+{"op": "sense", "entry_id": "e_39484", "word": "ёресине", "ru": "вертикально, стоймя", "cand": "m03215", "class": "B"}
+{"op": "sense", "entry_id": "e_05382", "word": "бара-бара", "ru": "по пути, проездом", "cand": "r00010", "class": "B"}
+{"op": "sense", "entry_id": "e_06145", "word": "бетсиз", "ru": "бледный, бесцветный", "cand": "r00013", "class": "B"}
+{"op": "sense", "entry_id": "e_23626", "word": "парча", "ru": "ситец, хлопчатая ткань", "cand": "r00039", "class": "B"}
+{"op": "sense", "entry_id": "e_28805", "word": "тамгъалы", "ru": "пятнистый", "cand": "r00058", "class": "B"}
+{"op": "sense", "entry_id": "e_29674", "word": "телче", "ru": "рак (болезнь человека)", "cand": "r00059", "class": "B"}
+{"op": "sense", "entry_id": "e_29921", "word": "терк2", "ru": "часто, то и дело", "cand": "r00060", "class": "B"}
+{"op": "sense", "entry_id": "e_30350", "word": "тилчилик", "ru": "языкознание, лингвистика", "cand": "r00061", "class": "B"}
+{"op": "sense", "entry_id": "e_33221", "word": "утуру2", "ru": "навстречу", "cand": "r00065", "class": "B"}

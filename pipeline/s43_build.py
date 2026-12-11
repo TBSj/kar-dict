@@ -387,6 +387,7 @@ def pairmerge(a):
     ps = {p["pid"]: p for p in _all_pairs()}
     out, st = [], Counter()
     fixed = {e["entry_id"] for e in load_jsonl(F06) if TYPO_FLAG in (e.get("flags") or [])}
+    nd = norm_decisions()                       # the likely right spelling (2026-12-11), when the readers are done
     for f in sorted(PAIR_IN.glob("P*.json")):
         name = f.stem
         try:
@@ -414,9 +415,13 @@ def pairmerge(a):
                 rows.append({"side": side, "src": o["src"], "book": o["book"], "printed": x["printed"][str(k)], "page": o["page"]})
             note = "; ".join(t for t in (("наше написание — ошибка корпуса" if x["v"] == "corpus_typo" else ""),
                                          x.get("note", "")) if t)
+            d = nd.get(p["pid"])
             out.append({"pid": p["pid"], "corpus": [{"entry_id": c["entry_id"], "word": c["word"]} for c in p["corpus"]],
                         "books": rows, "checked": how, **({"corpus_typo": True} if x["v"] == "corpus_typo" else {}),
-                        **({"note": note} if note else {})})
+                        **({"note": note} if note else {}),
+                        **({"norm": d["pick"], "norm_why": d["why"], "norm_how": d["how"]} if d else {})})
+            if d:
+                st[f"norm: {d['pick']}"] += 1
     save_jsonl(CK / "spelling_pairs.jsonl", out)
     print(json.dumps(dict(st), ensure_ascii=False))
 
@@ -450,13 +455,15 @@ TYPO_FIX = [  # (pid, entry_id, kind, what the scan shows, [(field, old, new, co
     ("q00262", "e_11187", "typo", "ТСКБЯ т. 1 с. 706: «▲ДЫППЫДЫГЫЛЫК: Дыппыдыгылык бол» (рядом «ДЫППЫЛЛЫКЪ»); к/къ",
      [("word_base", "дыппыдыгылык", "дыппыдыгылыкъ", 1), ("word2_orig", "дыппыдыгылык", "дыппыдыгылыкъ", 1),
       ("misc2", "◊ Дыппыдыгылык бол", "◊ Дыппыдыгылыкъ бол", 1), ("misc2_phras", "Дыппыдыгылык бол.", "Дыппыдыгылыкъ бол.", 1)]),
-    ("q00332", "e_07509", "typo", "ТСКБЯ т. 1 с. 541: «БЫДЫРКАЙ сыф.» (и в примерах); к/къ",
-     [("word_base", "быдыркай", "быдыркъай", 1), ("word2_orig", "быдыркай", "быдыркъай", 1)]),
     ("q00330", "e_06461", "typo", "ТСКБЯ т. 1 с. 443: заголовок «БИТЕУРОСЕЙ», в примерах «битеуроссей» и «битеуросей»",
      [("word_base", "битеуросей", "битеуроссей", 1), ("word2_orig", "битеуросей", "битеуроссей", 1)]),
 ]
+# q00332 быдыркай: fixed to «быдыркъай» by the к/къ rule at first; the linguist (2026-12-11, on the two borderline fixes:
+# «дыппыдыгылыкъ и быдыркай») kept the book's spelling — out of TYPO_FIX, the entry restored, the pair back on the sheet.
 PAIR_LEAD = {"q00254": ("variant", "ТСКБЯ (т. 1 с. 604) печатает «ГОПХУУУУРТ»: у ТСКБЯ «ууурт» с тремя «у» во всех статьях "
-                                   "(уууртланы, уууртлары) — написание книги, не ошибка корпуса (скан проверен 11 декабря)")}
+                                   "(уууртланы, уууртлары) — написание книги, не ошибка корпуса (скан проверен 11 декабря)"),
+             "q00332": ("variant", "ТСКБЯ (т. 1 с. 541) печатает «БЫДЫРКАЙ» и в заголовке, и в примерах; лингвист 11 декабря: "
+                                   "верно «быдыркай», как в книге; #22 печатает «быдыркъай»")}
 
 
 def _wsub(v, old, new):
@@ -1011,9 +1018,94 @@ def toponyms(a):
     print(json.dumps(dict(sorted(st.items())), ensure_ascii=False, indent=1))
 
 
+# ------------------------------------------------------------------ the sheet «написания»: which spelling is likely right
+# The linguist 2026-12-11 on В4 (no norm chosen): «выдели наиболее вероятное и правильное».  Two readers (prompt
+# pipeline/prompts/s43_norm.md) pick for every pair of spelling_pairs.jsonl the spelling of the literary norm — by the
+# linguist's rule (Til, RULES_alternations.md: the literary form is the Karachay one), the newer orthographic
+# dictionary, the books that agree; an arbiter decides where they differ.  pairmerge writes the pick into the pairs
+# (fields norm, norm_why), s7_xlsx fills the picked cell green.  Files in checkpoints/shards/s43/ (our decisions).
+S43 = CK / "shards" / "s43"
+NORM_PICKS = ("ours", "other", "both")
+
+
+def normin(a):
+    """spelling_pairs.jsonl + the corpus entries -> checkpoints/shards/s43/norm_in.json (every pair once)"""
+    es = {e["entry_id"]: e for e in load_jsonl(F06)}
+    out = []
+    for r in load_jsonl(CK / "spelling_pairs.jsonl"):
+        side = {"ours": {}, "other": {}}
+        for b in r["books"]:
+            side[b["side"]].setdefault(b["printed"], []).append(f"{b['book']} с. {b['page']}")
+        out.append({"pid": r["pid"],
+                    "corpus": [{"word": es[c["entry_id"]]["word"] if c["entry_id"] in es else c["word"],
+                                "def1": (es.get(c["entry_id"], {}).get("def1") or "")[:160],
+                                "def2": (es.get(c["entry_id"], {}).get("def2") or "")[:160],
+                                "labels": es.get(c["entry_id"], {}).get("tags", ""),
+                                "dialect": es.get(c["entry_id"], {}).get("dialect", [])} for c in r["corpus"]],
+                    "ours": [{"spelling": k, "books": v} for k, v in side["ours"].items()] or
+                            [{"spelling": r["corpus"][0]["word"].rstrip("0123456789"), "books": ["только корпус (КБРС-1989 / ТСКБЯ)"]}],
+                    "other": [{"spelling": k, "books": v} for k, v in side["other"].items()],
+                    "note": r.get("note", "")})
+    S43.mkdir(parents=True, exist_ok=True)
+    json.dump(out, open(S43 / "norm_in.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(out)} pairs -> checkpoints/shards/s43/norm_in.json")
+
+
+def _norm_load(name):
+    return {x["pid"]: x for x in json.load(open(S43 / f"norm_out_{name}.json", encoding="utf-8"))["items"]}
+
+
+def normcheck(a):
+    """normcheck A | B | adj: every pid of norm_in.json once (adj: the pids of norm_cmp.json), pick one of ours,
+    other, both, a reason"""
+    name = a.arg
+    want = [x["pid"] for x in json.load(open(S43 / "norm_in.json", encoding="utf-8"))]
+    if name == "adj":
+        want = json.load(open(S43 / "norm_cmp.json", encoding="utf-8"))["pids"]
+    try:
+        items = json.load(open(S43 / f"norm_out_{name}.json", encoding="utf-8"))["items"]
+    except (OSError, ValueError, KeyError, TypeError) as e:
+        print(f"ERROR: {e}")
+        return
+    errs = []
+    got = [x.get("pid") for x in items]
+    if sorted(got) != sorted(want):
+        miss, extra = set(want) - set(got), set(got) - set(want)
+        errs.append(f"the pids must be those of the input, each once (missing {sorted(miss)[:10]}, extra "
+                    f"{sorted(extra)[:10]}, twice {sorted(p for p in set(got) if got.count(p) > 1)[:10]})")
+    errs += [f"{x.get('pid')}: «pick» must be one of {', '.join(NORM_PICKS)}" for x in items if x.get("pick") not in NORM_PICKS]
+    errs += [f"{x.get('pid')}: «why» is empty" for x in items if not str(x.get("why", "")).strip()]
+    print("OK" if not errs else "ERRORS:\n" + "\n".join(errs[:40]))
+
+
+def normcompare(a):
+    """the readers A and B -> checkpoints/shards/s43/norm_cmp.json: the pids where their picks differ"""
+    A, B = _norm_load("A"), _norm_load("B")
+    diff = sorted(p for p in A if A[p]["pick"] != B[p]["pick"])
+    json.dump({"pids": diff}, open(S43 / "norm_cmp.json", "w", encoding="utf-8"), ensure_ascii=False)
+    print(f"{len(A)} pairs, the readers differ on {len(diff)}: {', '.join(diff)}")
+
+
+def norm_decisions():
+    """{pid: {pick, why, how}}: the readers' common pick, the arbiter's where they differ; {} before the readers"""
+    try:
+        A, B = _norm_load("A"), _norm_load("B")
+    except OSError:
+        return {}
+    adj = _norm_load("adj") if (S43 / "norm_out_adj.json").exists() else {}
+    out = {}
+    for p, x in A.items():
+        if x["pick"] == B[p]["pick"]:
+            out[p] = {"pick": x["pick"], "why": x["why"], "how": "два чтеца"}
+        elif p in adj:
+            out[p] = {"pick": adj[p]["pick"], "why": adj[p]["why"], "how": "арбитр"}
+    return out
+
+
 PHASES = {"orth": orth, "orthpairs": orthpairs, "orthpairs22": orthpairs22, "pairimg": pairimg, "pairprep": pairprep, "paircheck": paircheck,
           "pairsecond": pairsecond, "paircompare": paircompare, "pairmerge": pairmerge, "typofix": typofix, "etym": etym, "hqprep": hqprep, "hqcheck": hqcheck,
-          "hqcompare": hqcompare, "names": names, "toponyms": toponyms}
+          "hqcompare": hqcompare, "names": names, "toponyms": toponyms, "normin": normin, "normcheck": normcheck,
+          "normcompare": normcompare}
 
 
 def main():
